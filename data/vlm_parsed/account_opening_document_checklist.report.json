@@ -1,0 +1,546 @@
+{
+  "source_filename": "account_opening_document_checklist.pdf",
+  "source_sha256": "ced4af4f8470b78355c4153480e3db821337fbbcd46c35658b8b430c3fe0516c",
+  "model": "gpt-6.1-sol",
+  "prompt_version": "1",
+  "schema_version": "1",
+  "page_count": 3,
+  "accounted_pages": [
+    1,
+    2,
+    3
+  ],
+  "unreadable_pages": [],
+  "blank_pages": [],
+  "section_count": 7,
+  "note_count": 9,
+  "unresolved_notes": [
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p1-b11",
+      "text": "Member HSBC Group",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p1-b12",
+      "text": "PUBLIC",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p2-b3",
+      "text": "Member HSBC Group",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p2-b4",
+      "text": "PUBLIC",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    }
+  ],
+  "assembly_issues": [],
+  "verification_findings": [
+    {
+      "block_id": "account_opening_document_checklist-ced4af4f8470-p2-b2",
+      "kind": "other",
+      "explanation": "The uncertainty states that no corresponding note text for marker ( a ) is visible on the supplied pages. Original page 3 contains Remarks a), beginning “We accept a printout of item 1-6 electronic document (electronic statement / notification) stated above as the address proof.” It also contains the signature condition. The supplied links to the header and items 1–6 are supported. Item 7's printed ✔ remains present, but the note expressly states “item 1-6”; this difference must not be silently resolved.",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "block_id": "account_opening_document_checklist-ced4af4f8470-p1-b6",
+      "kind": "note_scope",
+      "explanation": "The supplied section-level link from note account_opening_document_checklist-ced4af4f8470-p3-b3 (Remarks b)) to “Documents and Information Required” is overbroad. The note begins “If your address proof is not in English or Chinese” and belongs to the residential-address-proof Remarks. The separate supplied link to account_opening_document_checklist-ced4af4f8470-p2-b1-section is supported; the parent-section link incorrectly extends the assigned scope beyond Section II.",
+      "source_pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "block_id": "account_opening_document_checklist-ced4af4f8470-p1-b6",
+      "kind": "note_scope",
+      "explanation": "The supplied section-level link from note account_opening_document_checklist-ced4af4f8470-p3-b4 (Remarks c)) to “Documents and Information Required” is overbroad. “Address proof with a \"c/o company address\", \"c/o personal address\", commercial address or PO box is not acceptable.” restricts residential address proof, not the entire parent document-requirements section. The separate supplied link to account_opening_document_checklist-ced4af4f8470-p2-b1-section is supported.",
+      "source_pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "block_id": "account_opening_document_checklist-ced4af4f8470-p1-b6",
+      "kind": "note_scope",
+      "explanation": "The supplied section-level link from note account_opening_document_checklist-ced4af4f8470-p3-b5 (Remarks d)) to “Documents and Information Required” is overbroad. “Address printed on envelopes is not acceptable.” is an address-proof restriction within Section II's Remarks. The separate supplied link to account_opening_document_checklist-ced4af4f8470-p2-b1-section is supported; the parent-section link does not preserve that limited scope.",
+      "source_pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "block_id": "account_opening_document_checklist-ced4af4f8470-p3-b7",
+      "kind": "other",
+      "explanation": "“III. Others” is the third subsection of “Documents and Information Required,” parallel to Sections I and II. It is assigned heading_level 1 with no parent, and blocks p3-b8 through p3-b12 consequently omit “Documents and Information Required” from their section ancestry.",
+      "source_pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "block_id": "account_opening_document_checklist-ced4af4f8470-p3-b2",
+      "kind": "note_scope",
+      "explanation": "Remark a) is present on page 3, but no supplied link connects it to the “Printed electronic documents ( a )” header in p2-b2. The uncertainty in p2-b2 stating that no corresponding note text is visible is contradicted by this remark. The note explicitly covers item 1-6 electronic documents and requires signing the printout; its stated scope must not be extended to item 7 merely because that row also displays a tick.",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "block_id": "account_opening_document_checklist-ced4af4f8470-p3-b3",
+      "kind": "note_scope",
+      "explanation": "The link to p1-b6-section assigns the translation condition to the broader “Documents and Information Required” section, although the note expressly concerns address proof. The supplied link to p2-b1-section captures the supported residential-address-proof scope; the additional broader section link does not preserve that limitation structurally.",
+      "source_pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "block_id": "account_opening_document_checklist-ced4af4f8470-p3-b4",
+      "kind": "note_scope",
+      "explanation": "The link to p1-b6-section assigns the unacceptable-address restriction to the broader “Documents and Information Required” section, although the note expressly concerns address proof. The supplied link to p2-b1-section captures the supported residential-address-proof scope; the additional broader section link does not preserve that limitation structurally.",
+      "source_pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "block_id": "account_opening_document_checklist-ced4af4f8470-p3-b5",
+      "kind": "note_scope",
+      "explanation": "The link to p1-b6-section assigns the envelope-address restriction to the broader “Documents and Information Required” section. Its placement and wording support the residential-address-proof scope already represented by the supplied link to p2-b1-section, not an additional restriction across all document categories.",
+      "source_pages": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "unresolved_links": [
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p1-b11",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“Member HSBC Group” is printed in the page footer. No explicit marker or supported contextual scope links it to the supplied section or target blocks.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p1-b12",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“PUBLIC” is printed in the page footer. No explicit marker or supported contextual scope links it to the supplied section or target blocks.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p2-b3",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“Member HSBC Group” is repeated in the page footer. No explicit marker or supported contextual scope links it to the supplied section or target blocks.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p2-b4",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“PUBLIC” is repeated in the page footer. No explicit marker or supported contextual scope links it to the supplied section or target blocks.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b2",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The note explicitly refers to \"item 1-6 electronic document (electronic statement / notification) stated above\". Those items are not supplied targets. The reference does not support applying this item-specific provision to the entire supplied section.",
+      "source_pages": [
+        1,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p1-b11",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b9-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“Member HSBC Group” appears as a page footer. No explicit printed marker or supported contextual scope links it to the supplied identification-proof targets or section.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p1-b12",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b9-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“PUBLIC” appears as a page footer. No explicit printed marker or supported contextual scope links it to the supplied identification-proof targets or section.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p2-b3",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“Member HSBC Group” is footer text; no printed marker or contextual condition supports a relationship to the supplied address-proof targets.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p2-b4",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“PUBLIC” is footer text; no printed marker or contextual condition supports a relationship to the supplied address-proof targets.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b6",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“e) Personal account(s) should only be used for personal banking services only.” The note concerns personal-account use and business account opening procedures, rather than residential address proof. No printed reference or supported contextual scope connects it to a supplied target; placement under Remarks alone does not establish that relationship.",
+      "source_pages": [
+        2,
+        3
+      ]
+    }
+  ],
+  "extraction_uncertainties": [
+    {
+      "block_id": "account_opening_document_checklist-ced4af4f8470-p2-b2",
+      "page": 2,
+      "issues": [
+        "The header contains note marker ( a ), but no corresponding note text is visible on the supplied pages."
+      ]
+    }
+  ],
+  "review_sections": [
+    "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+    "account_opening_document_checklist-ced4af4f8470-p1-b9-section",
+    "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+    "account_opening_document_checklist-ced4af4f8470-p3-b1-section",
+    "account_opening_document_checklist-ced4af4f8470-p3-b7-section"
+  ],
+  "review_required": true,
+  "calls": [
+    {
+      "stage": "extract",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 7422,
+        "input_tokens_details": {
+          "cache_write_tokens": 7419,
+          "cached_tokens": 0
+        },
+        "output_tokens": 3061,
+        "output_tokens_details": {
+          "reasoning_tokens": 48
+        },
+        "total_tokens": 10483
+      }
+    },
+    {
+      "stage": "extract",
+      "pages": [
+        2,
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 7573,
+        "input_tokens_details": {
+          "cache_write_tokens": 7570,
+          "cached_tokens": 0
+        },
+        "output_tokens": 1451,
+        "output_tokens_details": {
+          "reasoning_tokens": 29
+        },
+        "total_tokens": 9024
+      }
+    },
+    {
+      "stage": "table_continuation",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 8529,
+        "input_tokens_details": {
+          "cache_write_tokens": 8526,
+          "cached_tokens": 0
+        },
+        "output_tokens": 149,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8678
+      }
+    },
+    {
+      "stage": "table_continuation",
+      "pages": [
+        2,
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 11079,
+        "input_tokens_details": {
+          "cache_write_tokens": 11076,
+          "cached_tokens": 0
+        },
+        "output_tokens": 144,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 11223
+      }
+    },
+    {
+      "stage": "heading_boundary",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 10689,
+        "input_tokens_details": {
+          "cache_write_tokens": 10686,
+          "cached_tokens": 0
+        },
+        "output_tokens": 119,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 10808
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 8159,
+        "input_tokens_details": {
+          "cache_write_tokens": 8156,
+          "cached_tokens": 0
+        },
+        "output_tokens": 476,
+        "output_tokens_details": {
+          "reasoning_tokens": 123
+        },
+        "total_tokens": 8635
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": false,
+      "attempt": 2,
+      "usage": {
+        "input_tokens": 8178,
+        "input_tokens_details": {
+          "cache_write_tokens": 8175,
+          "cached_tokens": 0
+        },
+        "output_tokens": 521,
+        "output_tokens_details": {
+          "reasoning_tokens": 88
+        },
+        "total_tokens": 8699
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1,
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 8731,
+        "input_tokens_details": {
+          "cache_write_tokens": 8728,
+          "cached_tokens": 0
+        },
+        "output_tokens": 891,
+        "output_tokens_details": {
+          "reasoning_tokens": 229
+        },
+        "total_tokens": 9622
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 8521,
+        "input_tokens_details": {
+          "cache_write_tokens": 8518,
+          "cached_tokens": 0
+        },
+        "output_tokens": 257,
+        "output_tokens_details": {
+          "reasoning_tokens": 34
+        },
+        "total_tokens": 8778
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        2,
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 11149,
+        "input_tokens_details": {
+          "cache_write_tokens": 11146,
+          "cached_tokens": 0
+        },
+        "output_tokens": 1802,
+        "output_tokens_details": {
+          "reasoning_tokens": 95
+        },
+        "total_tokens": 12951
+      }
+    },
+    {
+      "stage": "verify",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 21306,
+        "input_tokens_details": {
+          "cache_write_tokens": 21303,
+          "cached_tokens": 0
+        },
+        "output_tokens": 679,
+        "output_tokens_details": {
+          "reasoning_tokens": 77
+        },
+        "total_tokens": 21985
+      }
+    },
+    {
+      "stage": "verify",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 19972,
+        "input_tokens_details": {
+          "cache_write_tokens": 19969,
+          "cached_tokens": 0
+        },
+        "output_tokens": 651,
+        "output_tokens_details": {
+          "reasoning_tokens": 103
+        },
+        "total_tokens": 20623
+      }
+    }
+  ],
+  "verification_is_model_assisted": true,
+  "review_guidance": "Compare important ticks, fees and conditions with original pages. Model verification is not independent proof of correctness."
+}

@@ -21,26 +21,36 @@ def connect(path: Path = DEFAULT_DB):
 
 
 def prepare_database(path: Path = DEFAULT_DB) -> bool:
-    """Explicit setup only: create the existing curated view if missing."""
+    """Explicit setup: upgrade the view and import searchable place coordinates."""
+    from branch_finder.places import import_places
     with connect(path) as db:
         present = db.execute(
             "SELECT 1 FROM sqlite_master WHERE type='view' AND name='branch_service_summary'"
         ).fetchone()
-    if present:
-        return False
-    script = (ROOT / "scripts" / "branch_service_summary.sql").read_text()
-    with closing(sqlite3.connect(path)) as db:
-        with db:
-            db.executescript(script)
-    return True
+        current = present and any(row[1] == "search_text_en" for row in db.execute(
+                "PRAGMA table_info(branch_service_summary)"))
+    if not current:
+        script = (ROOT / "scripts" / "branch_service_summary.sql").read_text()
+        with closing(sqlite3.connect(path)) as db:
+            with db:
+                db.executescript(script)
+    places_changed = import_places(path)
+    return bool(not current or places_changed)
 
 
-def catalog(path: Path = DEFAULT_DB) -> dict:
+def currency_codes(db) -> list[str]:
+    return [r[0] for r in db.execute(
+        "SELECT code FROM lookup_entries WHERE category='CurrencyType/Currency' AND code IS NOT NULL"
+    )]
+
+
+def currency_catalog(path: Path = DEFAULT_DB) -> dict:
     with connect(path) as db:
-        districts = [r[0] for r in db.execute(
+        return {"currencies": currency_codes(db)}
+
+
+def district_names(path: Path = DEFAULT_DB) -> list[str]:
+    with connect(path) as db:
+        return [r[0] for r in db.execute(
             "SELECT name_en FROM lookup_entries WHERE category='DistrictGroup/SubDistrict' AND name_en IS NOT NULL"
         )]
-        currencies = [r[0] for r in db.execute(
-            "SELECT code FROM lookup_entries WHERE category='CurrencyType/Currency' AND code IS NOT NULL"
-        )]
-    return {"districts": districts, "currencies": currencies}

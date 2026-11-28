@@ -14,6 +14,28 @@ Where the source does not establish a meaning, it is marked unclear.
 - Hours, notifications, and remarks must be considered together. Published
   availability does not establish live status or customer eligibility.
 
+## places
+
+Imported from `data/hk_places_coord.csv` by `scripts/setup_branch_finder.py`.
+These are search-origin points, separate from the Hang Seng branch snapshot.
+
+| Column | Meaning |
+| --- | --- |
+| `geoname_id` | Unique CSV source ID and primary key. |
+| `place` | Original CSV place name; only this name is used for place matching. |
+| `normalized_name` | Name after configured aliases, case folding, and whitespace normalization; indexed for exact lookup. |
+| `latitude`, `longitude` | Numeric REAL coordinates, validated for finite values and geographic range. |
+| `csv_order` | Original row order; the first row wins when multiple names match. |
+| `feature_class`, `feature_code`, `admin1_code` | Source feature classification and administrative code, retained for inspection. |
+
+`place_import_metadata` contains a single row with `id=1`, CSV `sha256`,
+`normalization_hash`, `imported_at_utc`, and `row_count`. Import and active
+normalization hashes are included in retrieval evidence to detect changed data.
+
+Branch results additionally carry computed `distance_m` and `match_reason`
+(`text`, `nearby`, or `both`). These are derived at retrieval time, not stored
+source facts. Distances use Haversine with a 6,371,000-metre Earth radius.
+
 ## locations
 
 One record per location, including self-service sites, not just staffed branches.
@@ -122,6 +144,13 @@ Codes are scoped to their category. Do not join on `code` alone.
 | `location_count` | Number of imported location records. |
 
 ## Most useful fields for the assistant
+
+The `branch_service_summary` view exposes `search_text_en`, a computed
+concatenation of the English address, site name, district label, and sub-district
+label separated by ` | `. NULL values become empty strings. This field supports
+free-text location searches; it is not an enriched postal address and does not
+infer missing localities. Its definition lives in
+`scripts/branch_service_summary.sql`.
 
 Start with location names, addresses, `sub_district`, coordinates, service
 flags, currency fields, branch/self-service hours, accessibility, and remarks.

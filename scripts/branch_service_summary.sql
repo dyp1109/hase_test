@@ -20,6 +20,11 @@ SELECT
     d.name_en AS district_name,
     l.sub_district AS sub_district_code,
     sd.name_en AS sub_district_name,
+    -- Reusable free-text location search; NULL labels must not null the whole value.
+    coalesce(l.site_address_en, '') || ' | ' ||
+    coalesce(l.site_name_en, '') || ' | ' ||
+    coalesce(d.name_en, '') || ' | ' ||
+    coalesce(sd.name_en, '') AS search_text_en,
     -- Source coordinates are TEXT. Preserve them to avoid silently converting
     -- invalid values to zero; consumers can validate and cast for distance use.
     l.lat AS latitude,

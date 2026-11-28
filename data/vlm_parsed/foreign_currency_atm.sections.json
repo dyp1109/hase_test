@@ -1,0 +1,4934 @@
+{
+  "document_id": "foreign_currency_atm-121c1015bd57",
+  "sections": [
+    {
+      "id": "foreign_currency_atm-121c1015bd57-p1-b0-preamble",
+      "heading_id": null,
+      "title": "Preamble",
+      "level": 1,
+      "path": [
+        "Preamble"
+      ],
+      "ancestor_ids": [],
+      "block_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b0"
+      ],
+      "pages": [
+        1
+      ],
+      "review_required": true
+    },
+    {
+      "id": "foreign_currency_atm-121c1015bd57-p1-b1-section",
+      "heading_id": "foreign_currency_atm-121c1015bd57-p1-b1",
+      "title": "Self-service Banking",
+      "level": 1,
+      "path": [
+        "Self-service Banking"
+      ],
+      "ancestor_ids": [],
+      "block_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b1",
+        "foreign_currency_atm-121c1015bd57-p1-b2",
+        "foreign_currency_atm-121c1015bd57-p1-b3",
+        "foreign_currency_atm-121c1015bd57-p1-b4"
+      ],
+      "pages": [
+        1
+      ],
+      "review_required": true
+    },
+    {
+      "id": "foreign_currency_atm-121c1015bd57-p1-b5-section",
+      "heading_id": "foreign_currency_atm-121c1015bd57-p1-b5",
+      "title": "Self-service Banking",
+      "level": 2,
+      "path": [
+        "Self-service Banking",
+        "Self-service Banking"
+      ],
+      "ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b1-section"
+      ],
+      "block_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b5",
+        "foreign_currency_atm-121c1015bd57-p1-b6"
+      ],
+      "pages": [
+        1
+      ],
+      "review_required": true
+    },
+    {
+      "id": "foreign_currency_atm-121c1015bd57-p1-b7-section",
+      "heading_id": "foreign_currency_atm-121c1015bd57-p1-b7",
+      "title": "Foreign Currency ATMs",
+      "level": 1,
+      "path": [
+        "Foreign Currency ATMs"
+      ],
+      "ancestor_ids": [],
+      "block_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7",
+        "foreign_currency_atm-121c1015bd57-p1-b8",
+        "foreign_currency_atm-121c1015bd57-p1-b9"
+      ],
+      "pages": [
+        1
+      ],
+      "review_required": true
+    },
+    {
+      "id": "foreign_currency_atm-121c1015bd57-p1-b10-section",
+      "heading_id": "foreign_currency_atm-121c1015bd57-p1-b10",
+      "title": "Cash withdrawal",
+      "level": 2,
+      "path": [
+        "Foreign Currency ATMs",
+        "Cash withdrawal"
+      ],
+      "ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ],
+      "block_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b10",
+        "foreign_currency_atm-121c1015bd57-p1-b11",
+        "foreign_currency_atm-121c1015bd57-p1-b12"
+      ],
+      "pages": [
+        1
+      ],
+      "review_required": true
+    },
+    {
+      "id": "foreign_currency_atm-121c1015bd57-p1-b13-section",
+      "heading_id": "foreign_currency_atm-121c1015bd57-p1-b13",
+      "title": "Daily Withdrawal Limit (to be shared with HKD withdrawal limit)",
+      "level": 2,
+      "path": [
+        "Foreign Currency ATMs",
+        "Daily Withdrawal Limit (to be shared with HKD withdrawal limit)"
+      ],
+      "ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ],
+      "block_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b13",
+        "foreign_currency_atm-121c1015bd57-p1-b14"
+      ],
+      "pages": [
+        1
+      ],
+      "review_required": true
+    },
+    {
+      "id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_id": "foreign_currency_atm-121c1015bd57-p1-b15",
+      "title": "Other functions",
+      "level": 2,
+      "path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ],
+      "block_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b15",
+        "foreign_currency_atm-121c1015bd57-p1-b16",
+        "foreign_currency_atm-121c1015bd57-p1-b17",
+        "foreign_currency_atm-121c1015bd57-p1-b18",
+        "foreign_currency_atm-121c1015bd57-p2-b0",
+        "foreign_currency_atm-121c1015bd57-p2-b1",
+        "foreign_currency_atm-121c1015bd57-p2-b2",
+        "foreign_currency_atm-121c1015bd57-p3-b0",
+        "foreign_currency_atm-121c1015bd57-p3-b1",
+        "foreign_currency_atm-121c1015bd57-p3-b2",
+        "foreign_currency_atm-121c1015bd57-p4-b0",
+        "foreign_currency_atm-121c1015bd57-p4-b1",
+        "foreign_currency_atm-121c1015bd57-p4-b2",
+        "foreign_currency_atm-121c1015bd57-p4-b3",
+        "foreign_currency_atm-121c1015bd57-p4-b4",
+        "foreign_currency_atm-121c1015bd57-p4-b5"
+      ],
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "review_required": true
+    },
+    {
+      "id": "foreign_currency_atm-121c1015bd57-p4-b6-section",
+      "heading_id": "foreign_currency_atm-121c1015bd57-p4-b6",
+      "title": "Foreign Currency Risk",
+      "level": 1,
+      "path": [
+        "Foreign Currency Risk"
+      ],
+      "ancestor_ids": [],
+      "block_ids": [
+        "foreign_currency_atm-121c1015bd57-p4-b6",
+        "foreign_currency_atm-121c1015bd57-p4-b7"
+      ],
+      "pages": [
+        4
+      ],
+      "review_required": true
+    },
+    {
+      "id": "foreign_currency_atm-121c1015bd57-p4-b8-section",
+      "heading_id": "foreign_currency_atm-121c1015bd57-p4-b8",
+      "title": "Useful Information",
+      "level": 1,
+      "path": [
+        "Useful Information"
+      ],
+      "ancestor_ids": [],
+      "block_ids": [
+        "foreign_currency_atm-121c1015bd57-p4-b8",
+        "foreign_currency_atm-121c1015bd57-p4-b9"
+      ],
+      "pages": [
+        4
+      ],
+      "review_required": false
+    },
+    {
+      "id": "foreign_currency_atm-121c1015bd57-p4-b10-section",
+      "heading_id": "foreign_currency_atm-121c1015bd57-p4-b10",
+      "title": "Contact Us",
+      "level": 1,
+      "path": [
+        "Contact Us"
+      ],
+      "ancestor_ids": [],
+      "block_ids": [
+        "foreign_currency_atm-121c1015bd57-p4-b10",
+        "foreign_currency_atm-121c1015bd57-p4-b11",
+        "foreign_currency_atm-121c1015bd57-p4-b12",
+        "foreign_currency_atm-121c1015bd57-p4-b13",
+        "foreign_currency_atm-121c1015bd57-p4-b14",
+        "foreign_currency_atm-121c1015bd57-p5-b0",
+        "foreign_currency_atm-121c1015bd57-p5-b1",
+        "foreign_currency_atm-121c1015bd57-p5-b2"
+      ],
+      "pages": [
+        4,
+        5
+      ],
+      "review_required": true
+    },
+    {
+      "id": "foreign_currency_atm-121c1015bd57-p5-b3-section",
+      "heading_id": "foreign_currency_atm-121c1015bd57-p5-b3",
+      "title": "Manage your finances on the go",
+      "level": 1,
+      "path": [
+        "Manage your finances on the go"
+      ],
+      "ancestor_ids": [],
+      "block_ids": [
+        "foreign_currency_atm-121c1015bd57-p5-b3",
+        "foreign_currency_atm-121c1015bd57-p5-b4",
+        "foreign_currency_atm-121c1015bd57-p5-b5",
+        "foreign_currency_atm-121c1015bd57-p5-b6",
+        "foreign_currency_atm-121c1015bd57-p5-b7"
+      ],
+      "pages": [
+        5
+      ],
+      "review_required": true
+    }
+  ],
+  "blocks": [
+    {
+      "page": 1,
+      "order": 0,
+      "kind": "remark",
+      "text": "Foreign Currency ATM - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed URL is truncated."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b0",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b0-preamble",
+      "heading_path": [
+        "Preamble"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 1,
+      "kind": "heading",
+      "text": "Self-service Banking",
+      "heading_level": 1,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b1",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b1-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 2,
+      "kind": "paragraph",
+      "text": "Manage your day-to-day finances easily",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b2",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b1-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 3,
+      "kind": "remark",
+      "text": "恒生歡迎你\nWelcome",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "Additional small lettering within the banner photograph is not fully legible."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b3",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b1-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 4,
+      "kind": "paragraph",
+      "text": "Personal > Banking Services > Self Service Banking > Foreign Currency ATMs",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b4",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b1-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 5,
+      "kind": "heading",
+      "text": "Self-service Banking",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b5",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b5-section",
+      "heading_path": [
+        "Self-service Banking",
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b1-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 6,
+      "kind": "list",
+      "text": "ATM Cards\nOverseas ATM withdrawal limit\nATMs\nRMB ATMs\nForeign Currency ATMs\nVoice Navigation ATMs\nQuick Cash Deposit Machines/ Quick Cheque Deposit Machines\nFAQs",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b6",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b5-section",
+      "heading_path": [
+        "Self-service Banking",
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b1-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 7,
+      "kind": "heading",
+      "text": "Foreign Currency ATMs",
+      "heading_level": 1,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b7",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b7-section",
+      "heading_path": [
+        "Foreign Currency ATMs"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 8,
+      "kind": "paragraph",
+      "text": "With your Hang Seng ATM Card/ credit card with SAN account(s), you can now enjoy our foreign currency withdrawal service, and withdraw up to 12 currencies notes*, including AUD, CAD, CHF, EUR, GBP, JPY, KRW, NZD, SGD, THB, TWD and USD.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [
+        "*"
+      ],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b8",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b7-section",
+      "heading_path": [
+        "Foreign Currency ATMs"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 9,
+      "kind": "note",
+      "text": "*Some service sites only provide a total of 4 (USD, GBP, AUD, JPY) or 8 currencies notes withdrawal services (AUD,CAD,EUR,GBP,JPY,TWD,THB,USD)",
+      "heading_level": null,
+      "table": null,
+      "note_marker": "*",
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b9",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b7-section",
+      "heading_path": [
+        "Foreign Currency ATMs"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 10,
+      "kind": "heading",
+      "text": "Cash withdrawal",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b10",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b10-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Cash withdrawal"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 11,
+      "kind": "paragraph",
+      "text": "You can directly withdraw cash in the desired foreign currency from your Integrated Account or exchange the sum from your HKD Deposit Account",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b11",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b10-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Cash withdrawal"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 12,
+      "kind": "paragraph",
+      "text": "Please note that the withdrawal of foreign currencies including KRW, SGD and TWD Notes is not applicable to any Integrated Account, and can only be done through exchanging from your HKD deposit account",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b12",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b10-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Cash withdrawal"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 13,
+      "kind": "heading",
+      "text": "Daily Withdrawal Limit (to be shared with HKD withdrawal limit)",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b13",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b13-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Daily Withdrawal Limit (to be shared with HKD withdrawal limit)"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 14,
+      "kind": "paragraph",
+      "text": "The maximum ATM daily withdrawal limit is HKD80,000 or equivalent per day.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b14",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b13-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Daily Withdrawal Limit (to be shared with HKD withdrawal limit)"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 15,
+      "kind": "heading",
+      "text": "Other functions",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b15",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 16,
+      "kind": "list",
+      "text": "Account balance enquiry\nChange PIN\nMaintain overseas ATM daily withdrawal limit\nHKD Cash deposit\nHKD Transfer",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b16",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 17,
+      "kind": "table",
+      "text": "Foreign Currency ATM Locations",
+      "heading_level": null,
+      "table": {
+        "rows": 2,
+        "columns": 6,
+        "header_rows": [
+          0,
+          1
+        ],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 2,
+            "column_span": 1,
+            "text": "Districts"
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 2,
+            "column_span": 1,
+            "text": "Foreign Currency ATM Locations"
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 2,
+            "column_span": 1,
+            "text": "24 hours"
+          },
+          {
+            "row": 0,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 3,
+            "text": "Available types of currency"
+          },
+          {
+            "row": 1,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "4"
+          },
+          {
+            "row": 1,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "8"
+          },
+          {
+            "row": 1,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "12"
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b17",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 18,
+      "kind": "remark",
+      "text": "1 of 5\n28/11/2026, 6:44 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p1-b18",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 0,
+      "kind": "remark",
+      "text": "Foreign Currency ATM - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed URL is truncated."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p2-b0",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 1,
+      "kind": "table",
+      "text": "",
+      "heading_level": null,
+      "table": {
+        "rows": 30,
+        "columns": 6,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 6,
+            "column_span": 1,
+            "text": "Central & Western"
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Shek Tong Tsui Automated Banking Centre (Shop 4, G/F, 363 Des Voeux Road West)"
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 0,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 0,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 0,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Sheung Wan (Central) Station (Concourse) *"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 1,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Central Station (near Exit A) *"
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Hong Kong Main Branch (83 Des Voeux Road Central)"
+          },
+          {
+            "row": 3,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 3,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 4,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Hong Kong Station (L2 Concourse towards Airport)*"
+          },
+          {
+            "row": 4,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 4,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 4,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 4,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 5,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Admiralty Station (near Exit E)*"
+          },
+          {
+            "row": 5,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 5,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 5,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 5,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 6,
+            "column": 0,
+            "row_span": 3,
+            "column_span": 1,
+            "text": "Wanchai"
+          },
+          {
+            "row": 6,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Wan Chai Station (Concourse)*"
+          },
+          {
+            "row": 6,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 6,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 6,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 6,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 7,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Hysan Avenue Branch (Shop D & E, G/F & 1/F, Eton Tower, No.8 Hysan Avenue)"
+          },
+          {
+            "row": 7,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 7,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 7,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 7,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 8,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Causeway Bay Station (near Exit F)*"
+          },
+          {
+            "row": 8,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 8,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 8,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 8,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 9,
+            "column": 0,
+            "row_span": 8,
+            "column_span": 1,
+            "text": "Eastern"
+          },
+          {
+            "row": 9,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Fortress Hil Station (Exit A)*"
+          },
+          {
+            "row": 9,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 9,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 9,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 9,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 10,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "North Point Branch (335 King's Road)"
+          },
+          {
+            "row": 10,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 10,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 10,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 10,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 11,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Quarry Bay Station (East) (near Exit A)*"
+          },
+          {
+            "row": 11,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 11,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 11,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 11,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 12,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Tai Koo Station (near Exit C)*"
+          },
+          {
+            "row": 12,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 12,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 12,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 12,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 13,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Taikoo Shing Branch (Shop 601 - 602, 6/F, No. 1111 King's Road, Taikoo Shing)^"
+          },
+          {
+            "row": 13,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 13,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 13,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 13,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 14,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Shau Kei Wan Station (Exit D)*"
+          },
+          {
+            "row": 14,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 14,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 14,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 14,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 15,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Chai Wan Station (Exit D)*"
+          },
+          {
+            "row": 15,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 15,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 15,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 15,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 16,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Cheerful Garden Automated Banking Centre (Shop 6, G/F, Cheerful Garden, Siu Sai Wan)"
+          },
+          {
+            "row": 16,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 16,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 16,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 16,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 17,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Southern"
+          },
+          {
+            "row": 17,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Aberdeen Centre Automated Banking Centre (Shop 8, G/F, Site 2, Aberdeen Centre)"
+          },
+          {
+            "row": 17,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 17,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 17,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 17,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 18,
+            "column": 0,
+            "row_span": 12,
+            "column_span": 1,
+            "text": "Yau Tsim Mong"
+          },
+          {
+            "row": 18,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Tsimshatsui Station (near Exit H)*"
+          },
+          {
+            "row": 18,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 18,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 18,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 18,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 19,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Tsimshatsui Branch (18 Carnarvon Road)^"
+          },
+          {
+            "row": 19,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 19,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 19,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 19,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 20,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Jordan Station (near Exit A/B)*"
+          },
+          {
+            "row": 20,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 20,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 20,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 20,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 21,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Yaumati Branch (363 Nathan Road)^"
+          },
+          {
+            "row": 21,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 21,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 21,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 21,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 22,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Yau Ma Tei Station (near Exit D)*"
+          },
+          {
+            "row": 22,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 22,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 22,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 22,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 23,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Kowloon Main Branch (618 Nathan Road)^"
+          },
+          {
+            "row": 23,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 23,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 23,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 23,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 24,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Mongkok Branch (677 Nathan Road)^"
+          },
+          {
+            "row": 24,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 24,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 24,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 24,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 25,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Mong Kok Station (near Exit D)*"
+          },
+          {
+            "row": 25,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 25,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 25,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 25,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 26,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Prince Edward Station (near Exit A)*"
+          },
+          {
+            "row": 26,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 26,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 26,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 26,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 27,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Kowloon Station (near Exit A)*"
+          },
+          {
+            "row": 27,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 27,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 27,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 27,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 28,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Olympic Station (near Exit E)*"
+          },
+          {
+            "row": 28,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 28,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 28,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 28,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 29,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR West Kowloon Station (Arrival Concourse)*"
+          },
+          {
+            "row": 29,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 29,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 29,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 29,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [
+        "*",
+        "^"
+      ],
+      "continued": true,
+      "uncertainties": [
+        "Explanations for the location markers * and ^ are not present on the supplied pages; the * note on page 1 describes currency service counts and is not explicitly linked to these location markers.",
+        "The Yau Tsim Mong district cell reaches the bottom page boundary; its span is recorded only for the 12 rows visible on this page."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 2,
+      "kind": "remark",
+      "text": "2 of 5\n28/11/2026, 6:44 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p2-b2",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 0,
+      "kind": "paragraph",
+      "text": "Foreign Currency ATM - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed URL is truncated."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p3-b0",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 1,
+      "kind": "table",
+      "text": "",
+      "heading_level": null,
+      "table": {
+        "rows": 28,
+        "columns": 6,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Polytechnic University (Room VA207, The HK Polytechnic University)^"
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 0,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 0,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 0,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 6,
+            "column_span": 1,
+            "text": "Sham Shui Po"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Cheung Sha Wan Plaza Branch (Shop M02, Cheung Sha Wan Plaza)^"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 1,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "City University Branch (Level 3, Yeung Kin Man Academic Building, City University of Hong Kong, Tat Chee Avenue)"
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 2,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 2,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Cheung Sha Wan Station (near Exit B)*"
+          },
+          {
+            "row": 3,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 3,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 4,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Mei Foo Sun Chuen (Nassau Street) Branch (10 Nassau Street)"
+          },
+          {
+            "row": 4,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 4,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 4,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 4,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 5,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Sham Shui Po Station (near Exit A)*"
+          },
+          {
+            "row": 5,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 5,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 5,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 5,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 6,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Nam Cheong Staion (Paid Concourse)*"
+          },
+          {
+            "row": 6,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 6,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 6,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 6,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 7,
+            "column": 0,
+            "row_span": 4,
+            "column_span": 1,
+            "text": "Kowloon City"
+          },
+          {
+            "row": 7,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Whampoa Station (near Exit D)*"
+          },
+          {
+            "row": 7,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 7,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 7,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 7,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 8,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "To Kwa Wan Branch (33 To Kwa Wan Road)^"
+          },
+          {
+            "row": 8,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 8,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 8,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 8,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 9,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Tam Kung Road Automated Banking Centre (38 Tam Kung Road)"
+          },
+          {
+            "row": 9,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 9,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 9,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 9,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 10,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Sung Wong Toi Station (Paid Concourse near Exit D)*"
+          },
+          {
+            "row": 10,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 10,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 10,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 10,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 11,
+            "column": 0,
+            "row_span": 5,
+            "column_span": 1,
+            "text": "Wong Tai Sin"
+          },
+          {
+            "row": 11,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Choi Hung Station (near Exit C)*"
+          },
+          {
+            "row": 11,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 11,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 11,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 11,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 12,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "San Po Kong Branch (Shop Nos. 103, 103A, 105 and 106, 1/F, PORT 33, 33 Tseuk Luk Street, San Po Kong)"
+          },
+          {
+            "row": 12,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 12,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 12,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 12,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 13,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Temple North Mall Automated Banking Centre (Shop G01A, Temple Mall North)"
+          },
+          {
+            "row": 13,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 13,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 13,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 13,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 14,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Wong Tai Sin Station (Exit C)*"
+          },
+          {
+            "row": 14,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 14,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 14,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 14,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 15,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Lok Fu Station (near Exit A)*"
+          },
+          {
+            "row": 15,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 15,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 15,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 15,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 16,
+            "column": 0,
+            "row_span": 5,
+            "column_span": 1,
+            "text": "Kwun Tong"
+          },
+          {
+            "row": 16,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Laguna Plaza Automated Banking Centre (Shop 50A, 1/F, Laguna Plaza, Lam Tin)"
+          },
+          {
+            "row": 16,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 16,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 16,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 16,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 17,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Lam Tin Station (near Exit D)*"
+          },
+          {
+            "row": 17,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 17,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 17,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 17,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 18,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Hoi Yuen Road Branch (55 Hoi Yuen Road)"
+          },
+          {
+            "row": 18,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 18,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 18,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 18,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 19,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Kwun Tong Station (Concourse)*"
+          },
+          {
+            "row": 19,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 19,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 19,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 19,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 20,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Kowloon Bay Station (near Exit A)*"
+          },
+          {
+            "row": 20,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 20,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 20,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 20,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 21,
+            "column": 0,
+            "row_span": 4,
+            "column_span": 1,
+            "text": "Tsuen Wan"
+          },
+          {
+            "row": 21,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Tai Ho Road Branch (30 Tai Ho Road)^"
+          },
+          {
+            "row": 21,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 21,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 21,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 21,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 22,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Tsuen Wan KOLOUR Automated Banking Centre (Shop No. 1008, 1/F, KOLOUR Tsuen Wan I, 68 Chung On Street)"
+          },
+          {
+            "row": 22,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 22,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 22,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 22,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 23,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Panda Place Automated Banking Centre (Shop G36, G/F., Panda Place, 3 Tsuen Wah Street, Tsuen Wan)"
+          },
+          {
+            "row": 23,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 23,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 23,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 23,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 24,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Tsuen Wan Station (Paid concourse)*"
+          },
+          {
+            "row": 24,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 24,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 24,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 24,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 25,
+            "column": 0,
+            "row_span": 2,
+            "column_span": 1,
+            "text": "Tuen Mun"
+          },
+          {
+            "row": 25,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Tuen Mun Town Plaza Automated Banking Centre (Shops 23-28, Shops 29-36, UG/F, Tuen Mun Town Plaza, Phase 2)"
+          },
+          {
+            "row": 25,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 25,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 25,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 25,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 26,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Heung Sze Wui Road Automated Banking Centre (Shops 6 & 7, Ming Wai Building, Nos. 4-26 Tuen Mun Heung Sze Wui Road)"
+          },
+          {
+            "row": 26,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 26,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 26,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 26,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 27,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Yuen Long"
+          },
+          {
+            "row": 27,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Tin Shui Wai Branch (Shop 122, 1/F, +WOO (Phase 2), 12-18 Tin Yan Road)"
+          },
+          {
+            "row": 27,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 27,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 27,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 27,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [
+        "^",
+        "*"
+      ],
+      "continued": true,
+      "uncertainties": [
+        "Column headings and any table caption are not visible on this page. The first district cell is blank in this continuation; no previous-page text has been copied."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 2,
+      "kind": "paragraph",
+      "text": "3 of 5\n28/11/2026, 6:44 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p3-b2",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 0,
+      "kind": "paragraph",
+      "text": "Foreign Currency ATM - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed URL is truncated."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b0",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 1,
+      "kind": "table",
+      "text": "",
+      "heading_level": null,
+      "table": {
+        "rows": 15,
+        "columns": 6,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 2,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Yuen Long (Kau Yuk Road) Branch (Fu Ho Building, 5 Kau Yuk Road)"
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 0,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 0,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 0,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Yuen Long Branch (93 Castle Peak Road - Yuen Long)"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 1,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 1,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 3,
+            "column_span": 1,
+            "text": "Kwai Tsing"
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Kwai Fong Station (near Exit B)*"
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 2,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Tsing Yi Station (near Exit A1)*"
+          },
+          {
+            "row": 3,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 4,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Kwai Hing Station (Exit B)*"
+          },
+          {
+            "row": 4,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 4,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 4,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 4,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 5,
+            "column": 0,
+            "row_span": 2,
+            "column_span": 1,
+            "text": "North"
+          },
+          {
+            "row": 5,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "San Hong Street Automated Banking Centre (G/F, 5 San Hong Street, Sheung Shui)"
+          },
+          {
+            "row": 5,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 5,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 5,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 5,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 6,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "San Fung Avenue Automated Banking Centre (51 & 53 San Fung Avenue)"
+          },
+          {
+            "row": 6,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 6,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 6,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 6,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 7,
+            "column": 0,
+            "row_span": 4,
+            "column_span": 1,
+            "text": "Shatin"
+          },
+          {
+            "row": 7,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Hin Keng Station (near Exit A)*"
+          },
+          {
+            "row": 7,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 7,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 7,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 7,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 8,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MOSTown Branch (Shop Nos. 3221-3223, Level 3, MOSTown Branch)"
+          },
+          {
+            "row": 8,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 8,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 8,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 8,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 9,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Shatin Branch (Shop Nos. 16A, 16B, 16C and 18, Lucky Plaza, 1-15 Wang Pok Street, Shatin)"
+          },
+          {
+            "row": 9,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 9,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 9,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 9,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 10,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "The Hang Seng University of Hong Kong (G/F, S H Ho Academic Building (Block A), The Hang Seng University of Hong Kong)^"
+          },
+          {
+            "row": 10,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 10,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 10,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 10,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 11,
+            "column": 0,
+            "row_span": 4,
+            "column_span": 1,
+            "text": "Sai Kung"
+          },
+          {
+            "row": 11,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Tiu Keng Leng Station (near Exit A1)*"
+          },
+          {
+            "row": 11,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 11,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 11,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 11,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 12,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Tseung Kwan O Station (near Exit B)*"
+          },
+          {
+            "row": 12,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 12,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 12,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 12,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 13,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR LOHAS Park Station (near Exit C)*"
+          },
+          {
+            "row": 13,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 13,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 13,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          },
+          {
+            "row": 13,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 14,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "MTR Po Lam Station (near Exit A1)*"
+          },
+          {
+            "row": 14,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 14,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 14,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 14,
+            "column": 5,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✓"
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [
+        "*",
+        "^"
+      ],
+      "continued": true,
+      "uncertainties": [
+        "Column headings and any table caption are not visible on this page. The district cell spanning the first two rows is blank in this continuation; no previous-page text has been copied."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b1",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 2,
+      "kind": "note",
+      "text": "* Around 06:00 - midnight 01:00 (Follows Station First/Last Trains Service Hours)",
+      "heading_level": null,
+      "table": null,
+      "note_marker": "*",
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 3,
+      "kind": "note",
+      "text": "^ For details of ATM service hours, please refer to Branch & Self-service Banking Addresses",
+      "heading_level": null,
+      "table": null,
+      "note_marker": "^",
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 4,
+      "kind": "paragraph",
+      "text": "恒生銀行\nHANG SENG BANK\nCHUBB\n安達保險\nApply Travelsure Single Trip Cover before you fly\nEnjoy 25% premium discount\nTerms and Conditions apply. Underwritten by Chubb Insurance Hong Kong Limited.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The advertisement's logo lettering and bottom terms line are very small; their transcription is less certain than the main advertisement text."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b4",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 5,
+      "kind": "paragraph",
+      "text": "Exchange designated currencies\nto enjoy 1-week time deposit\ninterest rate of up to 17% p.a.\n¥ $ € £\nView details\nForeign exchange involves exchange rate risk.\nTerms and Conditions apply.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The advertisement's bottom risk and terms lines are very small."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b5",
+      "section_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "heading_path": [
+        "Foreign Currency ATMs",
+        "Other functions"
+      ],
+      "section_ancestor_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 6,
+      "kind": "heading",
+      "text": "Foreign Currency Risk",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b6",
+      "section_id": "foreign_currency_atm-121c1015bd57-p4-b6-section",
+      "heading_path": [
+        "Foreign Currency Risk"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 4,
+      "order": 7,
+      "kind": "paragraph",
+      "text": "Foreign Exchange involves Exchange Rate Risk. Fluctuations in the exchange rate of a foreign currency may result in gains or loss of principal in the event that the customer converts the deposits from Hong Kong Dollar or foreign currency to another currency, and/or in the event that the customer converts a foreign currency time deposit to another currency (including Hong Kong Dollar) upon maturity.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b7",
+      "section_id": "foreign_currency_atm-121c1015bd57-p4-b6-section",
+      "heading_path": [
+        "Foreign Currency Risk"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 4,
+      "order": 8,
+      "kind": "heading",
+      "text": "Useful Information",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b8",
+      "section_id": "foreign_currency_atm-121c1015bd57-p4-b8-section",
+      "heading_path": [
+        "Useful Information"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 4,
+      "order": 9,
+      "kind": "paragraph",
+      "text": "Self Service Terminal System Maintenance Schedule",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b9",
+      "section_id": "foreign_currency_atm-121c1015bd57-p4-b8-section",
+      "heading_path": [
+        "Useful Information"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 4,
+      "order": 10,
+      "kind": "heading",
+      "text": "Contact Us",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b10",
+      "section_id": "foreign_currency_atm-121c1015bd57-p4-b10-section",
+      "heading_path": [
+        "Contact Us"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 4,
+      "order": 11,
+      "kind": "paragraph",
+      "text": "Visit our branches",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b11",
+      "section_id": "foreign_currency_atm-121c1015bd57-p4-b10-section",
+      "heading_path": [
+        "Contact Us"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 4,
+      "order": 12,
+      "kind": "paragraph",
+      "text": "About Hang Seng",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b12",
+      "section_id": "foreign_currency_atm-121c1015bd57-p4-b10-section",
+      "heading_path": [
+        "Contact Us"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 4,
+      "order": 13,
+      "kind": "paragraph",
+      "text": "Security Information Centre",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b13",
+      "section_id": "foreign_currency_atm-121c1015bd57-p4-b10-section",
+      "heading_path": [
+        "Contact Us"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 4,
+      "order": 14,
+      "kind": "paragraph",
+      "text": "4 of 5\n28/11/2026, 6:44 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p4-b14",
+      "section_id": "foreign_currency_atm-121c1015bd57-p4-b10-section",
+      "heading_path": [
+        "Contact Us"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 0,
+      "kind": "paragraph",
+      "text": "Foreign Currency ATM - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed URL is truncated."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p5-b0",
+      "section_id": "foreign_currency_atm-121c1015bd57-p4-b10-section",
+      "heading_path": [
+        "Contact Us"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 1,
+      "kind": "list",
+      "text": "Hang Seng Subsidiaries\nContact Us\nCareers\nSite Map\nImportant Documents\nImportant Notices\nRegulatory Disclosures\nOnline Terms & Conditions\nPrivacy",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [
+        "The first item is partially clipped in the page image; its wording is available in the supplied parsed text."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p5-b1",
+      "section_id": "foreign_currency_atm-121c1015bd57-p4-b10-section",
+      "heading_path": [
+        "Contact Us"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 2,
+      "kind": "list",
+      "text": "Service Charges\nRates Information\nSystem Maintenance Schedule",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [
+        "The first item is partially clipped in the page image; its wording is available in the supplied parsed text."
+      ],
+      "id": "foreign_currency_atm-121c1015bd57-p5-b2",
+      "section_id": "foreign_currency_atm-121c1015bd57-p4-b10-section",
+      "heading_path": [
+        "Contact Us"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 3,
+      "kind": "heading",
+      "text": "Manage your finances on the go",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p5-b3",
+      "section_id": "foreign_currency_atm-121c1015bd57-p5-b3-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 4,
+      "kind": "list",
+      "text": "Download on the App Store\nGET IT ON Google Play\nDownload for APK File",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p5-b4",
+      "section_id": "foreign_currency_atm-121c1015bd57-p5-b3-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 5,
+      "kind": "paragraph",
+      "text": "© Hang Seng Bank Limited",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p5-b5",
+      "section_id": "foreign_currency_atm-121c1015bd57-p5-b3-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 6,
+      "kind": "paragraph",
+      "text": "This website is intended for Hong Kong customers. Cross-border disclaimer",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p5-b6",
+      "section_id": "foreign_currency_atm-121c1015bd57-p5-b3-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 7,
+      "kind": "paragraph",
+      "text": "5 of 5\n28/11/2026, 6:44 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "foreign_currency_atm-121c1015bd57-p5-b7",
+      "section_id": "foreign_currency_atm-121c1015bd57-p5-b3-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    }
+  ],
+  "table_groups": [
+    {
+      "block_ids": [
+        "foreign_currency_atm-121c1015bd57-p1-b17",
+        "foreign_currency_atm-121c1015bd57-p2-b1",
+        "foreign_currency_atm-121c1015bd57-p3-b1",
+        "foreign_currency_atm-121c1015bd57-p4-b1"
+      ],
+      "header_source_id": "foreign_currency_atm-121c1015bd57-p1-b17",
+      "decisions": [
+        {
+          "previous_id": "foreign_currency_atm-121c1015bd57-p1-b17",
+          "current_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+          "status": "continuation",
+          "inherit_headers": true,
+          "explanation": "Original PDF page 1 ends with the header-only Foreign Currency ATM Locations table. Original PDF page 2 begins with district and ATM-location rows, without repeated headers or an intervening heading. The visible column boundaries align across the page break, and the location text and checkmarks occupy the corresponding Districts, Foreign Currency ATM Locations, 24 hours, and 4/8/12 currency columns. Page 2 visibly inherits the missing headers from page 1."
+        },
+        {
+          "previous_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+          "current_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+          "status": "continuation",
+          "inherit_headers": true,
+          "explanation": "The table on original page 2 ends within the Yau Tsim Mong district cell. Original page 3 starts with a blank district cell beside the Polytechnic University entry, then begins Sham Shui Po. The aligned grid, uninterrupted district grouping, and consistent location/checkmark layout visibly establish continuation. No new headers appear; the current table inherits the supplied header source through the previous continuation."
+        },
+        {
+          "previous_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+          "current_id": "foreign_currency_atm-121c1015bd57-p4-b1",
+          "status": "continuation",
+          "inherit_headers": true,
+          "explanation": "Original PDF page 3 ends within the Yuen Long district group; page 4 begins with two Yuen Long branch rows beside a blank district cell, then proceeds to Kwai Tsing. The aligned grid, district grouping, location wording and checkmark columns visibly continue across the page break without a new table heading. Page 4 omits headers and continues the same table associated with the supplied header source."
+        }
+      ]
+    }
+  ],
+  "note_links": [
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b1-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“恒生歡迎你\nWelcome” appears within the banner photograph. No explicit printed marker or supported contextual scope links it to either supplied target or establishes it as a section-wide note. Additional small lettering within the banner photograph is not fully legible.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b6",
+      "scope": "block",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The banner photograph text “恒生歡迎你\nWelcome” has no explicit printed marker or supported contextual scope linking it to the supplied navigation list or section. Additional small lettering within the banner photograph is not fully legible.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b9",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b8",
+      "scope": "sentence",
+      "sentence_quote": "With your Hang Seng ATM Card/ credit card with SAN account(s), you can now enjoy our foreign currency withdrawal service, and withdraw up to 12 currencies notes*, including AUD, CAD, CHF, EUR, GBP, JPY, KRW, NZD, SGD, THB, TWD and USD.",
+      "row": null,
+      "column": null,
+      "status": "linked",
+      "evidence": "The printed * after “12 currencies notes” explicitly matches the note's leading *. The note qualifies the number of currencies available at some service sites.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b18",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b7-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed page counter and timestamp have no explicit marker or supported contextual condition linking them to the supplied target or section.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p2-b0",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b7-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The running title and truncated URL identify the document but provide no explicit marker or supported contextual condition linking this remark to the supplied target or section.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p2-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b7-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed page counter and timestamp have no explicit marker or supported contextual condition linking them to the supplied target or section.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b8",
+      "scope": "sentence",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The target's “12 currencies notes*” refers to the page 1 note “*Some service sites only provide a total of 4 (USD, GBP, AUD, JPY) or 8 currencies notes withdrawal services (AUD,CAD,EUR,GBP,JPY,TWD,THB,USD)”, not the candidate service-hours note. The page 4 “*” marks MTR station locations, which are not supplied targets; no section-wide scope is supported.",
+      "source_pages": [
+        1,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b8",
+      "scope": "block",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The supplied target has no “^” marker. The page 4 “^” marks “The Hang Seng University of Hong Kong (G/F, S H Ho Academic Building (Block A), The Hang Seng University of Hong Kong)^”, which is not a supplied target. No relationship to the supplied paragraph or section-wide scope is supported.",
+      "source_pages": [
+        1,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b9",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b10-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed marker \"*\" appears in \"12 currencies notes*\" in the introductory paragraph, which is not a supplied target. Neither supplied Cash withdrawal paragraph has that marker, and the note does not establish a condition applying to the Cash withdrawal section as a whole.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b9",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b14",
+      "scope": "block",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed * marker appears in “withdraw up to 12 currencies notes*”, which is not a supplied target. Neither the supplied paragraph nor the supplied Daily Withdrawal Limit section has a matching marker or contextual scope supporting this note about available currencies.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b9",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b17",
+      "scope": "table",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "linked",
+      "evidence": "Supported contextual scope: the note specifies 4 (USD, GBP, AUD, JPY) and 8 (AUD,CAD,EUR,GBP,JPY,TWD,THB,USD) currencies notes withdrawal services; the table's “Available types of currency” header contains “4”, “8” and “12”.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b9",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "table",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "linked",
+      "evidence": "Supported contextual scope: this table continues the “Foreign Currency ATM Locations” table and records service availability under its currency-count columns. The note explains the 4- and 8-currency services. This does not establish that the repeated * markers in location names refer to this note; explanations for those markers and ^ are absent from the supplied pages.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b18",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“1 of 5\n28/11/2026, 6:44 pm” is a printed page footer. No marker or contextual condition supports its attachment to a supplied target or the section.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p2-b0",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed document title and truncated URL are page-header content. No marker or contextual condition supports their attachment to a supplied target or the section.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p2-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“2 of 5\n28/11/2026, 6:44 pm” is a printed page footer. No marker or contextual condition supports its attachment to a supplied target or the section.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 1,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Sheung Wan (Central) Station (Concourse) *\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 2,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Central Station (near Exit A) *\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 4,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Hong Kong Station (L2 Concourse towards Airport)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 5,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Admiralty Station (near Exit E)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 6,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Wan Chai Station (Concourse)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 8,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Causeway Bay Station (near Exit F)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 9,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Fortress Hil Station (Exit A)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 11,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Quarry Bay Station (East) (near Exit A)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 12,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Tai Koo Station (near Exit C)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 14,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Shau Kei Wan Station (Exit D)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 15,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Chai Wan Station (Exit D)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 18,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Tsimshatsui Station (near Exit H)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 20,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Jordan Station (near Exit A/B)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 22,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Yau Ma Tei Station (near Exit D)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 25,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Mong Kok Station (near Exit D)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 26,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Prince Edward Station (near Exit A)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 27,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Kowloon Station (near Exit A)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 28,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR Olympic Station (near Exit E)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 29,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed * in \"MTR West Kowloon Station (Arrival Concourse)*\" matches the * ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 13,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed ^ in \"Taikoo Shing Branch (Shop 601 - 602, 6/F, No. 1111 King's Road, Taikoo Shing)^\" matches the ^ ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 19,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed ^ in \"Tsimshatsui Branch (18 Carnarvon Road)^\" matches the ^ ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 21,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed ^ in \"Yaumati Branch (363 Nathan Road)^\" matches the ^ ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 23,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed ^ in \"Kowloon Main Branch (618 Nathan Road)^\" matches the ^ ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 24,
+      "column": 1,
+      "status": "linked",
+      "evidence": "Printed ^ in \"Mongkok Branch (677 Nathan Road)^\" matches the ^ ATM service-hours note.",
+      "source_pages": [
+        2,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b9",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "linked",
+      "evidence": "The condition “*Some service sites only provide a total of 4 (USD, GBP, AUD, JPY) or 8 currencies notes withdrawal services (AUD,CAD,EUR,GBP,JPY,TWD,THB,USD)” contextually qualifies the Foreign Currency ATM Locations currency-availability listings continued in the supplied section. The table headings on the note page identify available currency types as 4, 8 and 12. It does not explain the repeated “*” markers attached to MTR locations, which have a separate printed service-hours note.",
+      "source_pages": [
+        1,
+        3
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 3,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 5,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 6,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 7,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 10,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 11,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 14,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 15,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 17,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 19,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 20,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 24,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p4-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 2,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p4-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 3,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p4-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 4,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p4-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 7,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p4-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 11,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p4-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 12,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p4-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 13,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p4-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 14,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '*', matching the note marker '*'.",
+      "source_pages": [
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 0,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '^', matching the note marker '^'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 1,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '^', matching the note marker '^'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 8,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '^', matching the note marker '^'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 21,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '^', matching the note marker '^'.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p4-b1",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 10,
+      "column": 1,
+      "status": "linked",
+      "evidence": "The target cell ends with the printed marker '^', matching the note marker '^'.",
+      "source_pages": [
+        4
+      ]
+    }
+  ],
+  "unresolved_notes": [
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b0",
+      "text": "Foreign Currency ATM - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b3",
+      "text": "恒生歡迎你\nWelcome",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b18",
+      "text": "1 of 5\n28/11/2026, 6:44 pm",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p2-b0",
+      "text": "Foreign Currency ATM - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p2-b2",
+      "text": "2 of 5\n28/11/2026, 6:44 pm",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    }
+  ]
+}

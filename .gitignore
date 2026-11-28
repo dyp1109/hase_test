@@ -6,3 +6,7 @@ logs/
 
 .streamlit/secrets.toml
 .DS_Store
+data/vlm_parsed/.cache/
+
+data/vlm_parsed/tariff*
+data/unstructured_doc/tariff*

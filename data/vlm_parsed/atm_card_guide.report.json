@@ -1,0 +1,525 @@
+{
+  "source_filename": "atm_card_guide.pdf",
+  "source_sha256": "4a4d07065874d59954d7ffd443f93c0633fe9249a300722c6c68eb019b90e8d8",
+  "model": "gpt-6.1-sol",
+  "prompt_version": "1",
+  "schema_version": "1",
+  "page_count": 4,
+  "accounted_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "unreadable_pages": [],
+  "blank_pages": [],
+  "section_count": 24,
+  "note_count": 9,
+  "unresolved_notes": [
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p1-b0",
+      "text": "ATM card | Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p1-b3",
+      "text": "自助理財中心 Automated Banking Centre\n恒生歡迎你\nWelcome",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p1-b7",
+      "text": "【Only applicable to personal cards】Increase the daily local ATM withdrawal limit up to HKD80,000 per card through Hang Seng and HSBC ATMs in Hong Kong, enjoying extra convenience with enhanced self-served banking experience.",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p1-b25",
+      "text": "1 of 4\n28/11/2026, 6:43 pm",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p2-b0",
+      "text": "ATM card | Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p2-b25",
+      "text": "2 of 4\n28/11/2026, 6:43 pm",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    }
+  ],
+  "assembly_issues": [],
+  "verification_findings": [
+    {
+      "block_id": "atm_card_guide-4a4d07065874-p1-b7",
+      "kind": "other",
+      "explanation": "The boxed personal-card withdrawal-limit notice is in the main content column above “ATM Cards”, not within the left-hand “Self-service Banking” navigation section. Its supplied section_id associates it with the sidebar heading p1-b5.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "block_id": "atm_card_guide-4a4d07065874-p2-b20",
+      "kind": "note_scope",
+      "explanation": "The * note is assigned to the “Other limits” section, but its printed marker and content apply to the HKD400,000* sentence under “Transfer limit” (p2-b10). The supplied sentence-level note link is supported by the page; the note's section assignment is inconsistent with that scope.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "block_id": "atm_card_guide-4a4d07065874-p3-b16",
+      "kind": "other",
+      "explanation": "The footer navigation lists in blocks p3-b16 and p3-b17 are assigned to \"ATM Cards > Contact Us\". In the original page, these lists are outside the bordered Useful Information / Contact Us panel; they are not content under its Contact Us heading.",
+      "source_pages": [
+        3
+      ]
+    },
+    {
+      "block_id": "atm_card_guide-4a4d07065874-p3-b0",
+      "kind": "other",
+      "explanation": "Running page headers and print footers are assigned to content sections: p3-b0 to Lost Card Reporting, p3-b18 and p4-b0 to Contact Us, and p4-b5 to Manage your finances on the go. Their original placement identifies them as page-level print elements, not content belonging to those headings.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "block_id": "atm_card_guide-4a4d07065874-p4-b3",
+      "kind": "other",
+      "explanation": "The copyright in p4-b3 and website audience/disclaimer text in p4-b4 are assigned to \"Manage your finances on the go\". The original page places these as separate website footer material below the download badges, rather than content of the app-download heading.",
+      "source_pages": [
+        4
+      ]
+    }
+  ],
+  "unresolved_links": [
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p1-b3",
+      "target_id": "atm_card_guide-4a4d07065874-p1-b1-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The note contains banner photograph lettering: \"自助理財中心 Automated Banking Centre\\n恒生歡迎你\\nWelcome\". No explicit printed marker or supported contextual scope links this lettering to the supplied section or target paragraphs. Placement in the banner alone does not establish a relationship.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p1-b7",
+      "target_id": "atm_card_guide-4a4d07065874-p1-b6",
+      "scope": "block",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "No printed marker or supported contextual scope links the remark to the supplied navigation list. “【Only applicable to personal cards】” qualifies the withdrawal-limit announcement within the remark; it does not establish a condition for the list or the entire “Self-service Banking” section.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p1-b25",
+      "target_id": "atm_card_guide-4a4d07065874-p1-b8-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed page count and timestamp are footer content. No printed marker or contextual condition supports a link to the supplied targets or section.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p2-b0",
+      "target_id": "atm_card_guide-4a4d07065874-p1-b8-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The document title and truncated URL are header content, not a condition on the supplied targets or section. No supported note relationship is indicated.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p2-b20",
+      "target_id": "atm_card_guide-4a4d07065874-p1-b8-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed * marker refers to “Daily transfer limit is up to HKD400,000* per customer for transfers to other Hang Seng accounts / HSBC accounts” on page 2, which is not a supplied target. None of the supplied targets bears this marker, and the note does not establish a section-wide condition.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p2-b21",
+      "target_id": "atm_card_guide-4a4d07065874-p1-b8-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed ^ marker refers to “Daily bill payment limit is up to HKD500,000^ per customer” on page 2, which is not a supplied target. None of the supplied targets bears this marker, and the note does not establish a section-wide condition.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p2-b25",
+      "target_id": "atm_card_guide-4a4d07065874-p1-b8-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed page count and timestamp are footer content. No printed marker or contextual condition supports a link to the supplied targets or section.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p3-b6",
+      "target_id": "atm_card_guide-4a4d07065874-p1-b8-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed marker [1] appears after “Integrated accounts and deposit accounts” in Phone Banking Hotlines on page 3 and supports the note “For deposit account customers who have activated Phone Banking Service”. That target is not supplied. No printed marker or contextual scope supports applying this note to the supplied paragraphs or the ATM Cards section as a whole.",
+      "source_pages": [
+        1,
+        3
+      ]
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p1-b25",
+      "target_id": "atm_card_guide-4a4d07065874-p1-b24-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“1 of 4\n28/11/2026, 6:43 pm” is a printed page footer. No explicit marker or contextual condition supports linking it to the Network section or either supplied target block.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p2-b0",
+      "target_id": "atm_card_guide-4a4d07065874-p1-b24-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“ATM card | Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...” is a printed page header with a truncated URL. No explicit marker or contextual condition supports linking it to the Network section or either supplied target block.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p2-b20",
+      "target_id": "atm_card_guide-4a4d07065874-p2-b16-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed * marker refers to “Daily transfer limit is up to HKD400,000* per customer for transfers to other Hang Seng accounts / HSBC accounts”, which is not a supplied target. None of the supplied targets has a * marker, and the note does not support a section-wide condition for Other limits.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "note_id": "atm_card_guide-4a4d07065874-p2-b25",
+      "target_id": "atm_card_guide-4a4d07065874-p2-b22-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“2 of 4” and “28/11/2026, 6:43 pm” are printed page-footer content. No explicit marker or supported contextual scope links this content to the supplied targets or the Lost Card Reporting section.",
+      "source_pages": [
+        2
+      ]
+    }
+  ],
+  "extraction_uncertainties": [
+    {
+      "block_id": "atm_card_guide-4a4d07065874-p1-b0",
+      "page": 1,
+      "issues": [
+        "The printed URL is truncated."
+      ]
+    },
+    {
+      "block_id": "atm_card_guide-4a4d07065874-p1-b3",
+      "page": 1,
+      "issues": [
+        "Additional small lettering on the machines in the banner photograph is not fully legible."
+      ]
+    },
+    {
+      "block_id": "atm_card_guide-4a4d07065874-p2-b0",
+      "page": 2,
+      "issues": [
+        "The printed URL is truncated."
+      ]
+    },
+    {
+      "block_id": "atm_card_guide-4a4d07065874-p3-b0",
+      "page": 3,
+      "issues": [
+        "The printed header URL is truncated; its unseen remainder is not transcribed."
+      ]
+    },
+    {
+      "block_id": "atm_card_guide-4a4d07065874-p4-b0",
+      "page": 4,
+      "issues": [
+        "The printed header URL is truncated; its unseen remainder is not transcribed."
+      ]
+    }
+  ],
+  "review_sections": [
+    "atm_card_guide-4a4d07065874-p1-b0-preamble",
+    "atm_card_guide-4a4d07065874-p1-b1-section",
+    "atm_card_guide-4a4d07065874-p1-b5-section",
+    "atm_card_guide-4a4d07065874-p1-b8-section",
+    "atm_card_guide-4a4d07065874-p1-b12-section",
+    "atm_card_guide-4a4d07065874-p1-b13-section",
+    "atm_card_guide-4a4d07065874-p1-b15-section",
+    "atm_card_guide-4a4d07065874-p1-b17-section",
+    "atm_card_guide-4a4d07065874-p1-b18-section",
+    "atm_card_guide-4a4d07065874-p1-b20-section",
+    "atm_card_guide-4a4d07065874-p1-b22-section",
+    "atm_card_guide-4a4d07065874-p1-b24-section",
+    "atm_card_guide-4a4d07065874-p2-b3-section",
+    "atm_card_guide-4a4d07065874-p2-b4-section",
+    "atm_card_guide-4a4d07065874-p2-b5-section",
+    "atm_card_guide-4a4d07065874-p2-b8-section",
+    "atm_card_guide-4a4d07065874-p2-b14-section",
+    "atm_card_guide-4a4d07065874-p2-b16-section",
+    "atm_card_guide-4a4d07065874-p2-b22-section",
+    "atm_card_guide-4a4d07065874-p3-b2-section",
+    "atm_card_guide-4a4d07065874-p3-b9-section",
+    "atm_card_guide-4a4d07065874-p3-b12-section",
+    "atm_card_guide-4a4d07065874-p3-b14-section",
+    "atm_card_guide-4a4d07065874-p4-b1-section"
+  ],
+  "review_required": true,
+  "calls": [
+    {
+      "stage": "extract",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": true
+    },
+    {
+      "stage": "extract",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "cached": true
+    },
+    {
+      "stage": "heading_boundary",
+      "pages": [
+        1
+      ],
+      "cached": true
+    },
+    {
+      "stage": "heading_boundary",
+      "pages": [
+        3,
+        4
+      ],
+      "cached": true
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1
+      ],
+      "cached": true
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1
+      ],
+      "cached": true
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": true
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1,
+        3
+      ],
+      "cached": true
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": true
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 5413,
+        "input_tokens_details": {
+          "cache_write_tokens": 5410,
+          "cached_tokens": 0
+        },
+        "output_tokens": 193,
+        "output_tokens_details": {
+          "reasoning_tokens": 34
+        },
+        "total_tokens": 5606
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 5200,
+        "input_tokens_details": {
+          "cache_write_tokens": 5197,
+          "cached_tokens": 0
+        },
+        "output_tokens": 293,
+        "output_tokens_details": {
+          "reasoning_tokens": 25
+        },
+        "total_tokens": 5493
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        2,
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 8272,
+        "input_tokens_details": {
+          "cache_write_tokens": 8269,
+          "cached_tokens": 0
+        },
+        "output_tokens": 162,
+        "output_tokens_details": {
+          "reasoning_tokens": 29
+        },
+        "total_tokens": 8434
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 5313,
+        "input_tokens_details": {
+          "cache_write_tokens": 5310,
+          "cached_tokens": 0
+        },
+        "output_tokens": 118,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5431
+      }
+    },
+    {
+      "stage": "verify",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 17137,
+        "input_tokens_details": {
+          "cache_write_tokens": 17134,
+          "cached_tokens": 0
+        },
+        "output_tokens": 502,
+        "output_tokens_details": {
+          "reasoning_tokens": 303
+        },
+        "total_tokens": 17639
+      }
+    },
+    {
+      "stage": "verify",
+      "pages": [
+        3,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 11179,
+        "input_tokens_details": {
+          "cache_write_tokens": 11176,
+          "cached_tokens": 0
+        },
+        "output_tokens": 445,
+        "output_tokens_details": {
+          "reasoning_tokens": 147
+        },
+        "total_tokens": 11624
+      }
+    }
+  ],
+  "verification_is_model_assisted": true,
+  "review_guidance": "Compare important ticks, fees and conditions with original pages. Model verification is not independent proof of correctness."
+}

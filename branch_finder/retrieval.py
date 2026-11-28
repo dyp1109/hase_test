@@ -1,8 +1,12 @@
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Literal
 
-from branch_finder.database import DEFAULT_DB, catalog, connect
+from branch_finder.database import DEFAULT_DB, currency_codes, connect
 from branch_finder.models import QueryIntent
+from branch_finder.locations import load_normalization, normalize_intent, location_words
+from branch_finder.places import RADIUS_M, distance_m, place_metadata, resolve_place, valid_coordinates
+from branch_finder.logging_utils import log_event
 
 SERVICE_PREDICATES = {
     "account_opening": "personal_accounts_opening = 'Y'",
@@ -23,7 +27,10 @@ cheque_deposit_status_or_cutoff, atm_type_code, atm_type_name, passbook_update_m
 wealth_management, securities_service, safe_deposit_box_service,
 cash_deposit_currency, cash_withdrawal_currency, branch_hours_weekdays,
 branch_hours_saturday, branch_hours_sunday, self_service_hours_en,
-service_hour_remark_en, notification_en, remark_en"""
+service_hour_remark_en, notification_en, remark_en, latitude, longitude"""
+
+
+MatchMode = Literal["phrase", "words", "all_locations"]
 
 
 @dataclass
@@ -33,45 +40,93 @@ class SQLResult:
     sql: str
     params: list
     metadata: dict
-    page: int
+    match_mode: MatchMode
+    intent: QueryIntent
+    origin: dict | None = None
+    place_metadata: dict | None = None
+    radius_m: int = RADIUS_M
+    text_sql: str | None = None
+    text_params: list | None = None
 
 
-def build_filters(intent: QueryIntent, available: dict) -> tuple[str, list]:
-    if intent.district and intent.district not in available["districts"]:
-        raise ValueError("District not recognized. Choose a district from the catalog.")
+def _build_filters(intent: QueryIntent, currencies: list[str], match_mode: MatchMode = "phrase") -> tuple[str, list]:
     clauses, params = [], []
-    for field, column in [("district", "sub_district_name"), ("branch_name", "site_name_en"), ("address", "site_address_en")]:
-        value = getattr(intent, field)
-        if value is not None:
-            if not value.strip():
-                raise ValueError("Location filters cannot be blank.")
-            if field == "district":
-                clauses.append(f"{column} = ? COLLATE NOCASE")
-            else:
-                clauses.append(f"instr(lower({column}), lower(?)) > 0")
-            params.append(value)
+    if intent.location is not None:
+        words = location_words(intent.location)
+        if not words:
+            raise ValueError("Enter a location containing letters or numbers.")
+        terms = words if match_mode == "words" else [intent.location]
+        for term in terms:
+            clauses.append("instr(lower(search_text_en), lower(?)) > 0")
+            params.append(term)
     for service in dict.fromkeys(intent.services):
         clauses.append("(" + SERVICE_PREDICATES[service] + ")")
     for field, column in [("deposit_currency", "cash_deposit_currency"), ("withdrawal_currency", "cash_withdrawal_currency")]:
         value = getattr(intent, field)
         if value is not None:
-            if value not in available["currencies"]:
+            if value not in currencies:
                 raise ValueError("Currency not recognized. Use a published currency from the catalog.")
             clauses.append(f"instr(',' || replace({column}, ' ', '') || ',', ',' || ? || ',') > 0")
             params.append(value)
     return " AND ".join(clauses) or "1=1", params
 
 
-def retrieve(intent: QueryIntent, path: Path = DEFAULT_DB, page: int = 1) -> SQLResult:
-    if page < 1:
-        raise ValueError("Page must be positive.")
-    where, params = build_filters(intent, catalog(path))
-    sql = f"SELECT {COLUMNS} FROM branch_service_summary WHERE {where} ORDER BY location_id LIMIT ? OFFSET ?"
+def _select_query(db, intent: QueryIntent, currencies: list[str], *, include_ids: bool):
+    """Choose matching before limiting rows; proximity needs IDs rather than counts."""
+    def matches(where, params):
+        projection = "location_id" if include_ids else "count(*)"
+        order = " ORDER BY location_id" if include_ids else ""
+        cursor = db.execute(f"SELECT {projection} FROM branch_service_summary WHERE {where}{order}", params)
+        return {row[0] for row in cursor} if include_ids else cursor.fetchone()[0]
+
+    mode: MatchMode = "all_locations" if intent.location is None else "phrase"
+    where, params = _build_filters(intent, currencies, mode)
+    selected = matches(where, params)
+    if mode == "phrase" and not selected:
+        mode = "words"
+        where, params = _build_filters(intent, currencies, mode)
+        selected = matches(where, params)
+    return where, params, selected, mode
+
+
+def retrieve(intent: QueryIntent, path: Path = DEFAULT_DB) -> SQLResult:
+    snapshot = load_normalization()
+    intent = normalize_intent(intent, snapshot=snapshot)
     with connect(path) as db:
+        currencies = currency_codes(db) if intent.deposit_currency is not None or intent.withdrawal_currency is not None else []
         metadata = dict(db.execute("SELECT * FROM source_metadata").fetchone())
-        total = db.execute(f"SELECT count(*) FROM branch_service_summary WHERE {where}", params).fetchone()[0]
-        rows = [dict(r) for r in db.execute(sql, [*params, 20, (page - 1) * 20])]
-    return SQLResult(rows, total, sql, [*params, 20, (page - 1) * 20], metadata, page)
+        places_snapshot = place_metadata(db, snapshot=snapshot)
+        origin = resolve_place(db, intent.location, places_snapshot, snapshot=snapshot)
+        where, params, selected, mode = _select_query(db, intent, currencies, include_ids=bool(origin))
+        text_sql = f"SELECT location_id FROM branch_service_summary WHERE {where} ORDER BY location_id"
+        if origin:
+            text_ids = selected
+            eligible_where, eligible_params = _build_filters(intent.model_copy(update={"location": None}), currencies)
+            sql = f"SELECT {COLUMNS} FROM branch_service_summary WHERE {eligible_where} ORDER BY location_id"
+            rows = []
+            for source in db.execute(sql, eligible_params):
+                row = dict(source)
+                coordinates = valid_coordinates(row["latitude"], row["longitude"])
+                distance = distance_m(origin["latitude"], origin["longitude"], *coordinates) if coordinates else None
+                text = row["location_id"] in text_ids
+                nearby = distance is not None and distance <= RADIUS_M
+                if text or nearby:
+                    rows.append({**row, "distance_m": distance,
+                                 "match_reason": "both" if text and nearby else "text" if text else "nearby"})
+            rows.sort(key=lambda row: (row["distance_m"] if row["distance_m"] is not None else float("inf"), row["location_id"]))
+            total = len(rows)
+            rows = rows[:20]
+            query_params = eligible_params
+        else:
+            total = selected
+            sql = f"SELECT {COLUMNS} FROM branch_service_summary WHERE {where} ORDER BY location_id LIMIT ?"
+            query_params = [*params, 20]
+            rows = [{**dict(r), "distance_m": None, "match_reason": "text"} for r in db.execute(sql, query_params)]
+    log_event("geographic_filter", origin=origin, radius_m=RADIUS_M, total=total, displayed_count=len(rows),
+              text_match_mode=mode, text_sql=text_sql, text_parameters=params)
+    return SQLResult(rows=rows, total=total, sql=sql, params=query_params, metadata=metadata,
+                     match_mode=mode, intent=intent, origin=origin, place_metadata=places_snapshot,
+                     radius_m=RADIUS_M, text_sql=text_sql, text_params=params)
 
 
 def evidence_id(metadata: dict, location_id: int) -> str:
@@ -79,35 +134,7 @@ def evidence_id(metadata: dict, location_id: int) -> str:
 
 
 def validate(result: SQLResult, intent: QueryIntent, path: Path = DEFAULT_DB) -> bool:
-    """Recheck the complete fact payload, requested filters, and snapshot provenance."""
-    where, params = build_filters(intent, catalog(path))
-    with connect(path) as db:
-        metadata = dict(db.execute("SELECT * FROM source_metadata").fetchone())
-        if metadata != result.metadata:
-            return False
-        total = db.execute(f"SELECT count(*) FROM branch_service_summary WHERE {where}", params).fetchone()[0]
-        expected = [dict(r) for r in db.execute(
-            f"SELECT {COLUMNS} FROM branch_service_summary WHERE {where} ORDER BY location_id LIMIT ? OFFSET ?",
-            [*params, 20, (result.page - 1) * 20],
-        )]
-    return total == result.total and expected == result.rows
-
-
-def location_details(location_id: int, snapshot: str, path: Path = DEFAULT_DB) -> dict:
-    """Read and independently recheck a referenced branch within its snapshot."""
-    sql = f"SELECT {COLUMNS} FROM branch_service_summary WHERE location_id = ?"
-    with connect(path) as db:
-        metadata = dict(db.execute("SELECT * FROM source_metadata").fetchone())
-        if metadata["sha256"] != snapshot:
-            raise ValueError("The snapshot changed. Refresh your search before asking about an earlier branch.")
-        source = db.execute(sql, [location_id]).fetchone()
-        if source is None:
-            raise ValueError("That branch is no longer in the snapshot. Refresh your search.")
-        row = dict(source)
-    with connect(path) as db:
-        checked = db.execute(sql, [location_id]).fetchone()
-        checked_metadata = dict(db.execute("SELECT * FROM source_metadata").fetchone())
-    if checked is None or dict(checked) != row or checked_metadata != metadata:
-        raise ValueError("Branch evidence changed during validation. Refresh your search.")
-    return {"row": row, "metadata": metadata, "citation": evidence_id(metadata, location_id),
-            "sql": {"statement": sql, "parameters": [location_id]}, "validation": "passed"}
+    """Recheck facts, query selection, requested filters, and snapshot provenance."""
+    # Re-read both snapshots and recompute membership/distances before rendering.
+    expected = retrieve(intent, path)
+    return expected == result

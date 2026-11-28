@@ -1,0 +1,2860 @@
+{
+  "document_id": "atm_card_guide-4a4d07065874",
+  "source_sha256": "4a4d07065874d59954d7ffd443f93c0633fe9249a300722c6c68eb019b90e8d8",
+  "pages": [
+    {
+      "page": 1,
+      "status": "content",
+      "explanation": "",
+      "blocks": [
+        {
+          "page": 1,
+          "order": 0,
+          "kind": "remark",
+          "text": "ATM card | Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The printed URL is truncated."
+          ]
+        },
+        {
+          "page": 1,
+          "order": 1,
+          "kind": "heading",
+          "text": "Self-service Banking",
+          "heading_level": 1,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 2,
+          "kind": "paragraph",
+          "text": "Manage your day-to-day finances easily",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 3,
+          "kind": "remark",
+          "text": "自助理財中心 Automated Banking Centre\n恒生歡迎你\nWelcome",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "Additional small lettering on the machines in the banner photograph is not fully legible."
+          ]
+        },
+        {
+          "page": 1,
+          "order": 4,
+          "kind": "paragraph",
+          "text": "Personal > Banking Service > Self Service Banking > ATM Cards",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 5,
+          "kind": "heading",
+          "text": "Self-service Banking",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 6,
+          "kind": "list",
+          "text": "ATM Cards\nOverseas ATM withdrawal limit\nATMs\nRMB ATMs\nForeign Currency ATMs\nVoice Navigation ATMs\nQuick Cash Deposit Machines/ Quick Cheque Deposit Machines\nFAQs",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 7,
+          "kind": "remark",
+          "text": "【Only applicable to personal cards】Increase the daily local ATM withdrawal limit up to HKD80,000 per card through Hang Seng and HSBC ATMs in Hong Kong, enjoying extra convenience with enhanced self-served banking experience.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 8,
+          "kind": "heading",
+          "text": "ATM Cards",
+          "heading_level": 1,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 9,
+          "kind": "paragraph",
+          "text": "With your Hang Seng ATM Card, you can access up to 3 Hang Seng HKD accounts at over 1,000 Hang Seng Bank and HSBC ATMs across Hong Kong.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 10,
+          "kind": "paragraph",
+          "text": "Services include cash withdrawal, account enquiry, credit card payment and more. You can also transfer funds between Hang Seng Bank and HSBC accounts as well as pay selected bills through our ATMs.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 11,
+          "kind": "paragraph",
+          "text": "Outside the Hong Kong Special Administrative Region, you can get cash directly from your accounts at ATMs worldwide through the HSBC and UnionPay ATM networks.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 12,
+          "kind": "heading",
+          "text": "Service Scope",
+          "heading_level": 2,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 13,
+          "kind": "heading",
+          "text": "Apple Pay",
+          "heading_level": 3,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 14,
+          "kind": "paragraph",
+          "text": "Hang Seng ATM Card can now provision to Apple Pay. Please click here for details.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 15,
+          "kind": "heading",
+          "text": "UnionPay QuickPass",
+          "heading_level": 3,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 16,
+          "kind": "paragraph",
+          "text": "New “UnionPay QuickPass” payment function of Hang Seng ATM card. Please click here for details.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 17,
+          "kind": "heading",
+          "text": "EPS / PPS",
+          "heading_level": 3,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 18,
+          "kind": "heading",
+          "text": "EPS",
+          "heading_level": 4,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 19,
+          "kind": "paragraph",
+          "text": "Make payments through EPS terminals at participating retailers.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 20,
+          "kind": "heading",
+          "text": "PPS",
+          "heading_level": 4,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 21,
+          "kind": "paragraph",
+          "text": "Register for PPS services with your ATM Card at any PPS Registration Terminal to settle Hang Seng Credit Card payments and other bill payments around the clock.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 22,
+          "kind": "heading",
+          "text": "Cash / Cheque Deposit",
+          "heading_level": 3,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 23,
+          "kind": "paragraph",
+          "text": "Deposit cash / cheques with your Hang Seng ATM Card or Credit Card via any Hang Seng Quick Cash / Cheque Deposit Machine and your HKD account will be credited instantly. Please click here for details.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 24,
+          "kind": "heading",
+          "text": "Network",
+          "heading_level": 3,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 25,
+          "kind": "remark",
+          "text": "1 of 4\n28/11/2026, 6:43 pm",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "status": "content",
+      "explanation": "",
+      "blocks": [
+        {
+          "page": 2,
+          "order": 0,
+          "kind": "remark",
+          "text": "ATM card | Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The printed URL is truncated."
+          ]
+        },
+        {
+          "page": 2,
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Hong Kong\n恒生銀行\nHANG SENG BANK\nHSBC\n滙豐\nUnionPay\n銀聯",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 2,
+          "kind": "paragraph",
+          "text": "Worldwide\nHSBC\nUnionPay\n銀聯",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 3,
+          "kind": "heading",
+          "text": "Other information",
+          "heading_level": 2,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 4,
+          "kind": "heading",
+          "text": "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+          "heading_level": 3,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 5,
+          "kind": "heading",
+          "text": "Withdrawal limit",
+          "heading_level": 4,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 6,
+          "kind": "paragraph",
+          "text": "The daily local ATM withdrawal limit and daily overseas withdrawal limit are up to HKD80,000 or equivalent per card.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 7,
+          "kind": "paragraph",
+          "text": "You can change the daily local ATM withdrawal limit through Hang Seng and HSBC ATMs in Hong Kong or at our Bank.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 8,
+          "kind": "heading",
+          "text": "Transfer limit",
+          "heading_level": 4,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 9,
+          "kind": "paragraph",
+          "text": "Daily transfer limit is up to HKD999,000 for accounts that are linked to the same account card (Please click here to download an Adjust Transfer Limit form)",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 10,
+          "kind": "paragraph",
+          "text": "Daily transfer limit is up to HKD400,000* per customer for transfers to other Hang Seng accounts / HSBC accounts",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [
+            "*"
+          ],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 11,
+          "kind": "paragraph",
+          "text": "You may change daily transfer limit by the following channels:",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 12,
+          "kind": "list",
+          "text": "1. Hang Seng Personal e-Banking\n2. Phone Banking (Phone banking PIN required. For more information, please call (852) 2822 0228)\n3. Any of our branches (Download the Adjust Transfer Limit Form)",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 13,
+          "kind": "paragraph",
+          "text": "If you wish to update other transfer and payment related settings, please visit Manage your banking profile.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 14,
+          "kind": "heading",
+          "text": "Deposit limit",
+          "heading_level": 4,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 15,
+          "kind": "paragraph",
+          "text": "Daily deposit limit is HKD200,000",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 16,
+          "kind": "heading",
+          "text": "Other limits",
+          "heading_level": 4,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 17,
+          "kind": "paragraph",
+          "text": "Daily transaction limit per card for EPS is HKD50,000",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 18,
+          "kind": "paragraph",
+          "text": "Daily transaction limit for PPS is HKD100,000",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 19,
+          "kind": "paragraph",
+          "text": "Daily bill payment limit is up to HKD500,000^ per customer",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [
+            "^"
+          ],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 20,
+          "kind": "note",
+          "text": "* The default daily transfer limit is HKD50,000 and could be adjusted to maximum HKD400,000 by application. The daily transfer limit is also shared by e-Banking and Phone Banking for transfers to non-registered third party accounts.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": "*",
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 21,
+          "kind": "note",
+          "text": "^ The daily bill payment limit is shared by e-Banking, Phone Banking and ATM. From 9 Dec 2018, ATM cardholders without Sports & Leisure bill payment limit can daily transfer HKD50,000 to Betting Account at Jockey Club vending terminals. The Sports & Leisure bill payment limit can be adjusted to maximum HKD500,000 by application. (Please click here to download an Adjust Transfer Limit form)",
+          "heading_level": null,
+          "table": null,
+          "note_marker": "^",
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 22,
+          "kind": "heading",
+          "text": "Lost Card Reporting",
+          "heading_level": 3,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 23,
+          "kind": "procedure",
+          "text": "Hang Seng Mobile App:\n\"Cards\" > \"My Debit / ATM Cards\" > \"ATM Card\" > \"Manage ATM card\" > \"Report lost / replace damaged card\" > \"Report & replace lost card\"",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 24,
+          "kind": "procedure",
+          "text": "Personal e-Banking:\n\"Account Services\" > \"Other Related Services\" > \"ATM Services\" > \"Report Lost of ATM Card\"",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 25,
+          "kind": "remark",
+          "text": "2 of 4\n28/11/2026, 6:43 pm",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "status": "content",
+      "explanation": "",
+      "blocks": [
+        {
+          "page": 3,
+          "order": 0,
+          "kind": "paragraph",
+          "text": "ATM card | Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The printed header URL is truncated; its unseen remainder is not transcribed."
+          ]
+        },
+        {
+          "page": 3,
+          "order": 1,
+          "kind": "paragraph",
+          "text": "24-hour Card Lost Reporting Hotline: (852) 2836 0838",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 2,
+          "kind": "heading",
+          "text": "ATM Card Replacement and ATM Card PIN Reset",
+          "heading_level": 2,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 3,
+          "kind": "procedure",
+          "text": "Hang Seng Mobile App:\n\"Cards\" > \"My Debit / ATM Cards\" > \"ATM Card\" > \"Manage ATM card\" > \"Report lost / replace damaged card\" or \"Reset card PIN\"",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 4,
+          "kind": "procedure",
+          "text": "Personal e-Banking:\n\"Account Services\" > \"Other Related Services\" > \"ATM Services\" > \"Request ATM Card Replacement\" or \"Reset card PIN\"",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 5,
+          "kind": "table",
+          "text": "Phone Banking Hotlines",
+          "heading_level": null,
+          "table": {
+            "rows": 4,
+            "columns": 3,
+            "header_rows": [],
+            "cells": [
+              {
+                "row": 0,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "Prestige Banking"
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "24-Hour Prestige Manned Phone Banking Hotline"
+              },
+              {
+                "row": 0,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "2998 9188"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "Preferred Banking"
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "24-Hour Manned Phone Banking Hotline"
+              },
+              {
+                "row": 1,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "2822 8228"
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "Integrated accounts and deposit accounts[1]"
+              },
+              {
+                "row": 2,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "24-Hour Automated Phone Banking Hotline"
+              },
+              {
+                "row": 2,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "2912 3456"
+              },
+              {
+                "row": 3,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "Other customer or general enquiries"
+              },
+              {
+                "row": 3,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "Customer Service Hotline"
+              },
+              {
+                "row": 3,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "2822 0228"
+              }
+            ]
+          },
+          "note_marker": null,
+          "note_refs": [
+            "[1]"
+          ],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 6,
+          "kind": "note",
+          "text": "For deposit account customers who have activated Phone Banking Service",
+          "heading_level": null,
+          "table": null,
+          "note_marker": "[1]",
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 7,
+          "kind": "paragraph",
+          "text": "You can reset card PIN instantly or request a replacement card at any of our branches. Please note, PIN reset service is not available at MTR station office",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 8,
+          "kind": "paragraph",
+          "text": "If you wish to update other security settings, please visit Manage your banking profile.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 9,
+          "kind": "heading",
+          "text": "Service Charge",
+          "heading_level": 2,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 10,
+          "kind": "paragraph",
+          "text": "A service charge of HKD50 will apply for lost card replacement.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 11,
+          "kind": "paragraph",
+          "text": "A service charge of HKD20 will apply for local ATM cash withdrawal using UnionPay network. Please refer to Bank tariff for overseas ATM cash withdrawal service charge.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 12,
+          "kind": "heading",
+          "text": "Useful Information",
+          "heading_level": 2,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 13,
+          "kind": "paragraph",
+          "text": "Self Service Terminal System Maintenance Schedule",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 14,
+          "kind": "heading",
+          "text": "Contact Us",
+          "heading_level": 2,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 15,
+          "kind": "paragraph",
+          "text": "Visit our branches",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 16,
+          "kind": "list",
+          "text": "About Hang Seng\nHang Seng Subsidiaries\nContact Us\nCareers\nSite Map\nImportant Documents\nImportant Notices\nRegulatory Disclosures\nOnline Terms & Conditions\nPrivacy",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 17,
+          "kind": "list",
+          "text": "Security Information Centre\nService Charges\nRates Information\nSystem Maintenance Schedule",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 18,
+          "kind": "paragraph",
+          "text": "3 of 4\n28/11/2026, 6:43 pm",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "status": "content",
+      "explanation": "",
+      "blocks": [
+        {
+          "page": 4,
+          "order": 0,
+          "kind": "paragraph",
+          "text": "ATM card | Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The printed header URL is truncated; its unseen remainder is not transcribed."
+          ]
+        },
+        {
+          "page": 4,
+          "order": 1,
+          "kind": "heading",
+          "text": "Manage your finances on the go",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 2,
+          "kind": "list",
+          "text": "Download on the App Store\nGET IT ON Google Play\nDownload for APK File",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 3,
+          "kind": "paragraph",
+          "text": "© Hang Seng Bank Limited",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 4,
+          "kind": "paragraph",
+          "text": "This website is intended for Hong Kong customers. Cross-border disclaimer",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 5,
+          "kind": "paragraph",
+          "text": "4 of 4\n28/11/2026, 6:43 pm",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "page": 1,
+      "order": 0,
+      "kind": "remark",
+      "text": "ATM card | Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed URL is truncated."
+      ],
+      "id": "atm_card_guide-4a4d07065874-p1-b0",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b0-preamble",
+      "heading_path": [
+        "Preamble"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 1,
+      "kind": "heading",
+      "text": "Self-service Banking",
+      "heading_level": 1,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b1",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b1-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 2,
+      "kind": "paragraph",
+      "text": "Manage your day-to-day finances easily",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b2",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b1-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 3,
+      "kind": "remark",
+      "text": "自助理財中心 Automated Banking Centre\n恒生歡迎你\nWelcome",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "Additional small lettering on the machines in the banner photograph is not fully legible."
+      ],
+      "id": "atm_card_guide-4a4d07065874-p1-b3",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b1-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 4,
+      "kind": "paragraph",
+      "text": "Personal > Banking Service > Self Service Banking > ATM Cards",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b4",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b1-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 5,
+      "kind": "heading",
+      "text": "Self-service Banking",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b5",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b5-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 6,
+      "kind": "list",
+      "text": "ATM Cards\nOverseas ATM withdrawal limit\nATMs\nRMB ATMs\nForeign Currency ATMs\nVoice Navigation ATMs\nQuick Cash Deposit Machines/ Quick Cheque Deposit Machines\nFAQs",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b6",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b5-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 7,
+      "kind": "remark",
+      "text": "【Only applicable to personal cards】Increase the daily local ATM withdrawal limit up to HKD80,000 per card through Hang Seng and HSBC ATMs in Hong Kong, enjoying extra convenience with enhanced self-served banking experience.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b7",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b5-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 8,
+      "kind": "heading",
+      "text": "ATM Cards",
+      "heading_level": 1,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b8",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b8-section",
+      "heading_path": [
+        "ATM Cards"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 9,
+      "kind": "paragraph",
+      "text": "With your Hang Seng ATM Card, you can access up to 3 Hang Seng HKD accounts at over 1,000 Hang Seng Bank and HSBC ATMs across Hong Kong.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b9",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b8-section",
+      "heading_path": [
+        "ATM Cards"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 10,
+      "kind": "paragraph",
+      "text": "Services include cash withdrawal, account enquiry, credit card payment and more. You can also transfer funds between Hang Seng Bank and HSBC accounts as well as pay selected bills through our ATMs.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b10",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b8-section",
+      "heading_path": [
+        "ATM Cards"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 11,
+      "kind": "paragraph",
+      "text": "Outside the Hong Kong Special Administrative Region, you can get cash directly from your accounts at ATMs worldwide through the HSBC and UnionPay ATM networks.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b11",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b8-section",
+      "heading_path": [
+        "ATM Cards"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 12,
+      "kind": "heading",
+      "text": "Service Scope",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b12",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b12-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 13,
+      "kind": "heading",
+      "text": "Apple Pay",
+      "heading_level": 3,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b13",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b13-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "Apple Pay"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 14,
+      "kind": "paragraph",
+      "text": "Hang Seng ATM Card can now provision to Apple Pay. Please click here for details.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b14",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b13-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "Apple Pay"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 15,
+      "kind": "heading",
+      "text": "UnionPay QuickPass",
+      "heading_level": 3,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b15",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b15-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "UnionPay QuickPass"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 16,
+      "kind": "paragraph",
+      "text": "New “UnionPay QuickPass” payment function of Hang Seng ATM card. Please click here for details.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b16",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b15-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "UnionPay QuickPass"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 17,
+      "kind": "heading",
+      "text": "EPS / PPS",
+      "heading_level": 3,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b17",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b17-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "EPS / PPS"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 18,
+      "kind": "heading",
+      "text": "EPS",
+      "heading_level": 4,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b18",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b18-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "EPS / PPS",
+        "EPS"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section",
+        "atm_card_guide-4a4d07065874-p1-b17-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 19,
+      "kind": "paragraph",
+      "text": "Make payments through EPS terminals at participating retailers.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b19",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b18-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "EPS / PPS",
+        "EPS"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section",
+        "atm_card_guide-4a4d07065874-p1-b17-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 20,
+      "kind": "heading",
+      "text": "PPS",
+      "heading_level": 4,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b20",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b20-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "EPS / PPS",
+        "PPS"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section",
+        "atm_card_guide-4a4d07065874-p1-b17-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 21,
+      "kind": "paragraph",
+      "text": "Register for PPS services with your ATM Card at any PPS Registration Terminal to settle Hang Seng Credit Card payments and other bill payments around the clock.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b21",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b20-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "EPS / PPS",
+        "PPS"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section",
+        "atm_card_guide-4a4d07065874-p1-b17-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 22,
+      "kind": "heading",
+      "text": "Cash / Cheque Deposit",
+      "heading_level": 3,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b22",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b22-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "Cash / Cheque Deposit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 23,
+      "kind": "paragraph",
+      "text": "Deposit cash / cheques with your Hang Seng ATM Card or Credit Card via any Hang Seng Quick Cash / Cheque Deposit Machine and your HKD account will be credited instantly. Please click here for details.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b23",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b22-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "Cash / Cheque Deposit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 24,
+      "kind": "heading",
+      "text": "Network",
+      "heading_level": 3,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b24",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b24-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "Network"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 25,
+      "kind": "remark",
+      "text": "1 of 4\n28/11/2026, 6:43 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p1-b25",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b24-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "Network"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 0,
+      "kind": "remark",
+      "text": "ATM card | Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed URL is truncated."
+      ],
+      "id": "atm_card_guide-4a4d07065874-p2-b0",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b24-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "Network"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 1,
+      "kind": "paragraph",
+      "text": "Hong Kong\n恒生銀行\nHANG SENG BANK\nHSBC\n滙豐\nUnionPay\n銀聯",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b1",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b24-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "Network"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 2,
+      "kind": "paragraph",
+      "text": "Worldwide\nHSBC\nUnionPay\n銀聯",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b2",
+      "section_id": "atm_card_guide-4a4d07065874-p1-b24-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Scope",
+        "Network"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p1-b12-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 3,
+      "kind": "heading",
+      "text": "Other information",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b3",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b3-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 4,
+      "kind": "heading",
+      "text": "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+      "heading_level": 3,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b4",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b4-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 5,
+      "kind": "heading",
+      "text": "Withdrawal limit",
+      "heading_level": 4,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b5",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b5-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Withdrawal limit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 6,
+      "kind": "paragraph",
+      "text": "The daily local ATM withdrawal limit and daily overseas withdrawal limit are up to HKD80,000 or equivalent per card.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b6",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b5-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Withdrawal limit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 7,
+      "kind": "paragraph",
+      "text": "You can change the daily local ATM withdrawal limit through Hang Seng and HSBC ATMs in Hong Kong or at our Bank.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b7",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b5-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Withdrawal limit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 8,
+      "kind": "heading",
+      "text": "Transfer limit",
+      "heading_level": 4,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b8",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b8-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Transfer limit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 9,
+      "kind": "paragraph",
+      "text": "Daily transfer limit is up to HKD999,000 for accounts that are linked to the same account card (Please click here to download an Adjust Transfer Limit form)",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b9",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b8-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Transfer limit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 10,
+      "kind": "paragraph",
+      "text": "Daily transfer limit is up to HKD400,000* per customer for transfers to other Hang Seng accounts / HSBC accounts",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [
+        "*"
+      ],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b10",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b8-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Transfer limit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 11,
+      "kind": "paragraph",
+      "text": "You may change daily transfer limit by the following channels:",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b11",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b8-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Transfer limit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 12,
+      "kind": "list",
+      "text": "1. Hang Seng Personal e-Banking\n2. Phone Banking (Phone banking PIN required. For more information, please call (852) 2822 0228)\n3. Any of our branches (Download the Adjust Transfer Limit Form)",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b12",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b8-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Transfer limit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 13,
+      "kind": "paragraph",
+      "text": "If you wish to update other transfer and payment related settings, please visit Manage your banking profile.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b13",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b8-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Transfer limit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 14,
+      "kind": "heading",
+      "text": "Deposit limit",
+      "heading_level": 4,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b14",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b14-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Deposit limit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 15,
+      "kind": "paragraph",
+      "text": "Daily deposit limit is HKD200,000",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b15",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b14-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Deposit limit"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 16,
+      "kind": "heading",
+      "text": "Other limits",
+      "heading_level": 4,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b16",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b16-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Other limits"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 17,
+      "kind": "paragraph",
+      "text": "Daily transaction limit per card for EPS is HKD50,000",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b17",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b16-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Other limits"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 18,
+      "kind": "paragraph",
+      "text": "Daily transaction limit for PPS is HKD100,000",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b18",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b16-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Other limits"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 19,
+      "kind": "paragraph",
+      "text": "Daily bill payment limit is up to HKD500,000^ per customer",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [
+        "^"
+      ],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b19",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b16-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Other limits"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 20,
+      "kind": "note",
+      "text": "* The default daily transfer limit is HKD50,000 and could be adjusted to maximum HKD400,000 by application. The daily transfer limit is also shared by e-Banking and Phone Banking for transfers to non-registered third party accounts.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": "*",
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b20",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b16-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Other limits"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 21,
+      "kind": "note",
+      "text": "^ The daily bill payment limit is shared by e-Banking, Phone Banking and ATM. From 9 Dec 2018, ATM cardholders without Sports & Leisure bill payment limit can daily transfer HKD50,000 to Betting Account at Jockey Club vending terminals. The Sports & Leisure bill payment limit can be adjusted to maximum HKD500,000 by application. (Please click here to download an Adjust Transfer Limit form)",
+      "heading_level": null,
+      "table": null,
+      "note_marker": "^",
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b21",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b16-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Daily Limit (withdrawal/transfer/deposit/overseas withdrawal/EPS/PPS/bill payment)",
+        "Other limits"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section",
+        "atm_card_guide-4a4d07065874-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 22,
+      "kind": "heading",
+      "text": "Lost Card Reporting",
+      "heading_level": 3,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b22",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b22-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Lost Card Reporting"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 23,
+      "kind": "procedure",
+      "text": "Hang Seng Mobile App:\n\"Cards\" > \"My Debit / ATM Cards\" > \"ATM Card\" > \"Manage ATM card\" > \"Report lost / replace damaged card\" > \"Report & replace lost card\"",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b23",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b22-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Lost Card Reporting"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 24,
+      "kind": "procedure",
+      "text": "Personal e-Banking:\n\"Account Services\" > \"Other Related Services\" > \"ATM Services\" > \"Report Lost of ATM Card\"",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b24",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b22-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Lost Card Reporting"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 25,
+      "kind": "remark",
+      "text": "2 of 4\n28/11/2026, 6:43 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p2-b25",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b22-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Lost Card Reporting"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 0,
+      "kind": "paragraph",
+      "text": "ATM card | Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed header URL is truncated; its unseen remainder is not transcribed."
+      ],
+      "id": "atm_card_guide-4a4d07065874-p3-b0",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b22-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Lost Card Reporting"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 1,
+      "kind": "paragraph",
+      "text": "24-hour Card Lost Reporting Hotline: (852) 2836 0838",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b1",
+      "section_id": "atm_card_guide-4a4d07065874-p2-b22-section",
+      "heading_path": [
+        "ATM Cards",
+        "Other information",
+        "Lost Card Reporting"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section",
+        "atm_card_guide-4a4d07065874-p2-b3-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 2,
+      "kind": "heading",
+      "text": "ATM Card Replacement and ATM Card PIN Reset",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b2",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b2-section",
+      "heading_path": [
+        "ATM Cards",
+        "ATM Card Replacement and ATM Card PIN Reset"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 3,
+      "kind": "procedure",
+      "text": "Hang Seng Mobile App:\n\"Cards\" > \"My Debit / ATM Cards\" > \"ATM Card\" > \"Manage ATM card\" > \"Report lost / replace damaged card\" or \"Reset card PIN\"",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b3",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b2-section",
+      "heading_path": [
+        "ATM Cards",
+        "ATM Card Replacement and ATM Card PIN Reset"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 4,
+      "kind": "procedure",
+      "text": "Personal e-Banking:\n\"Account Services\" > \"Other Related Services\" > \"ATM Services\" > \"Request ATM Card Replacement\" or \"Reset card PIN\"",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b4",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b2-section",
+      "heading_path": [
+        "ATM Cards",
+        "ATM Card Replacement and ATM Card PIN Reset"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 5,
+      "kind": "table",
+      "text": "Phone Banking Hotlines",
+      "heading_level": null,
+      "table": {
+        "rows": 4,
+        "columns": 3,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Prestige Banking"
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "24-Hour Prestige Manned Phone Banking Hotline"
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "2998 9188"
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Preferred Banking"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "24-Hour Manned Phone Banking Hotline"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "2822 8228"
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Integrated accounts and deposit accounts[1]"
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "24-Hour Automated Phone Banking Hotline"
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "2912 3456"
+          },
+          {
+            "row": 3,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Other customer or general enquiries"
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Customer Service Hotline"
+          },
+          {
+            "row": 3,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "2822 0228"
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [
+        "[1]"
+      ],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b5",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b2-section",
+      "heading_path": [
+        "ATM Cards",
+        "ATM Card Replacement and ATM Card PIN Reset"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 6,
+      "kind": "note",
+      "text": "For deposit account customers who have activated Phone Banking Service",
+      "heading_level": null,
+      "table": null,
+      "note_marker": "[1]",
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b6",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b2-section",
+      "heading_path": [
+        "ATM Cards",
+        "ATM Card Replacement and ATM Card PIN Reset"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 7,
+      "kind": "paragraph",
+      "text": "You can reset card PIN instantly or request a replacement card at any of our branches. Please note, PIN reset service is not available at MTR station office",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b7",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b2-section",
+      "heading_path": [
+        "ATM Cards",
+        "ATM Card Replacement and ATM Card PIN Reset"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 8,
+      "kind": "paragraph",
+      "text": "If you wish to update other security settings, please visit Manage your banking profile.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b8",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b2-section",
+      "heading_path": [
+        "ATM Cards",
+        "ATM Card Replacement and ATM Card PIN Reset"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 9,
+      "kind": "heading",
+      "text": "Service Charge",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b9",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b9-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Charge"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 10,
+      "kind": "paragraph",
+      "text": "A service charge of HKD50 will apply for lost card replacement.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b10",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b9-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Charge"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 11,
+      "kind": "paragraph",
+      "text": "A service charge of HKD20 will apply for local ATM cash withdrawal using UnionPay network. Please refer to Bank tariff for overseas ATM cash withdrawal service charge.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b11",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b9-section",
+      "heading_path": [
+        "ATM Cards",
+        "Service Charge"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 12,
+      "kind": "heading",
+      "text": "Useful Information",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b12",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b12-section",
+      "heading_path": [
+        "ATM Cards",
+        "Useful Information"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 13,
+      "kind": "paragraph",
+      "text": "Self Service Terminal System Maintenance Schedule",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b13",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b12-section",
+      "heading_path": [
+        "ATM Cards",
+        "Useful Information"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 14,
+      "kind": "heading",
+      "text": "Contact Us",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b14",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b14-section",
+      "heading_path": [
+        "ATM Cards",
+        "Contact Us"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 15,
+      "kind": "paragraph",
+      "text": "Visit our branches",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b15",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b14-section",
+      "heading_path": [
+        "ATM Cards",
+        "Contact Us"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 16,
+      "kind": "list",
+      "text": "About Hang Seng\nHang Seng Subsidiaries\nContact Us\nCareers\nSite Map\nImportant Documents\nImportant Notices\nRegulatory Disclosures\nOnline Terms & Conditions\nPrivacy",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b16",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b14-section",
+      "heading_path": [
+        "ATM Cards",
+        "Contact Us"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 17,
+      "kind": "list",
+      "text": "Security Information Centre\nService Charges\nRates Information\nSystem Maintenance Schedule",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b17",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b14-section",
+      "heading_path": [
+        "ATM Cards",
+        "Contact Us"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 18,
+      "kind": "paragraph",
+      "text": "3 of 4\n28/11/2026, 6:43 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p3-b18",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b14-section",
+      "heading_path": [
+        "ATM Cards",
+        "Contact Us"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 0,
+      "kind": "paragraph",
+      "text": "ATM card | Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed header URL is truncated; its unseen remainder is not transcribed."
+      ],
+      "id": "atm_card_guide-4a4d07065874-p4-b0",
+      "section_id": "atm_card_guide-4a4d07065874-p3-b14-section",
+      "heading_path": [
+        "ATM Cards",
+        "Contact Us"
+      ],
+      "section_ancestor_ids": [
+        "atm_card_guide-4a4d07065874-p1-b8-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 1,
+      "kind": "heading",
+      "text": "Manage your finances on the go",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p4-b1",
+      "section_id": "atm_card_guide-4a4d07065874-p4-b1-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 4,
+      "order": 2,
+      "kind": "list",
+      "text": "Download on the App Store\nGET IT ON Google Play\nDownload for APK File",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p4-b2",
+      "section_id": "atm_card_guide-4a4d07065874-p4-b1-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 4,
+      "order": 3,
+      "kind": "paragraph",
+      "text": "© Hang Seng Bank Limited",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p4-b3",
+      "section_id": "atm_card_guide-4a4d07065874-p4-b1-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 4,
+      "order": 4,
+      "kind": "paragraph",
+      "text": "This website is intended for Hong Kong customers. Cross-border disclaimer",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p4-b4",
+      "section_id": "atm_card_guide-4a4d07065874-p4-b1-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 4,
+      "order": 5,
+      "kind": "paragraph",
+      "text": "4 of 4\n28/11/2026, 6:43 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "atm_card_guide-4a4d07065874-p4-b5",
+      "section_id": "atm_card_guide-4a4d07065874-p4-b1-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    }
+  ]
+}

@@ -11,38 +11,82 @@ Service = Literal[
 class QueryIntent(BaseModel):
     model_config = ConfigDict(extra="forbid")
     route: Literal["structured", "unstructured", "hybrid"]
-    district: str | None
-    branch_name: str | None
-    address: str | None
+    location: str | None
     services: list[Service]
     deposit_currency: str | None
     withdrawal_currency: str | None
     document_question: str | None
     clarification: str | None
+    document_search_terms: list[str] = Field(default_factory=list)
 
 
 class DocumentChunk(BaseModel):
     evidence_id: str
     text: str
     filename: str
-    page_or_section: str
+    passage_key: str = ""
+    section_title: str = ""
+    source_pages: list[int] = Field(default_factory=list)
+    artifact_sha256: str = ""
+    report_sha256: str = ""
+    source_sha256: str = ""
+    text_sha256: str = ""
+    score: float = 0
 
 
 class ConversationDecision(BaseModel):
     model_config = ConfigDict(extra="forbid")
-    action: Literal["search", "clarify", "details", "page", "help"]
+    action: Literal["answer", "search", "clarify", "help"]
     new_search: bool
     intent: QueryIntent | None
     changed_fields: list[Literal[
-        "route", "district", "branch_name", "address", "services",
-        "deposit_currency", "withdrawal_currency", "document_question",
+        "location", "services", "deposit_currency", "withdrawal_currency",
     ]]
     all_locations: bool
     clarification: str | None
-    reference_id: str | None
-    detail_topics: list[Literal["address", "hours", "services", "currencies", "remarks"]]
+    answer: str | None = None
+    evidence_labels: list[str] = Field(default_factory=list)
 
 
 class DocumentResult(BaseModel):
-    status: Literal["documents_not_loaded", "retrieved"]
+    status: Literal["retrieved", "unavailable", "no_approved_passages", "no_matches", "budget_exceeded"]
     chunks: list[DocumentChunk] = Field(default_factory=list)
+    message: str = ""
+    search_terms: list[str] = Field(default_factory=list)
+    queries: list[str] = Field(default_factory=list)
+    query_sql: str | None = None
+    skipped_oversized: int = 0
+
+
+class AnswerClaim(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    text: str
+    evidence_ids: list[str]
+    presentation: Literal["paragraph", "bullet"] = "paragraph"
+
+
+class GeneratedAnswer(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    claims: list[AnswerClaim]
+    unanswered_parts: list[str]
+
+
+class EvidenceQuote(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    evidence_id: str
+    quote: str
+
+
+class GroundingCheck(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    claim_index: int
+    supported: bool
+    reason: str
+    quotes: list[EvidenceQuote]
+
+
+class GroundingResult(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    checks: list[GroundingCheck]
+    coverage_complete: bool
+    coverage_reason: str

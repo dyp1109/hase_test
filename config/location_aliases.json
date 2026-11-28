@@ -1,0 +1,31 @@
+{
+  "regions": {
+    "Hong Kong Island": ["HKI", "HK Island", "H.K. Island"],
+    "Kowloon": ["KLN", "Kln.", "Kowloon Region"],
+    "Kowloon East": ["KLE", "East Kowloon", "Eastern Kowloon"],
+    "Kowloon West": ["KLW", "West Kowloon", "Western Kowloon"],
+    "New Territories": ["NT", "N.T.", "N.T", "New Territory"],
+    "New Territories East": ["NTE", "NT East", "N.T. East", "East New Territories"],
+    "New Territories West": ["NTW", "NT West", "N.T. West", "West New Territories"]
+  },
+  "sub_districts": {
+    "Central & Western": ["Central and Western", "Central & Western District", "Central and Western District", "C&W", "C & W"],
+    "Eastern": ["Eastern District"],
+    "Kowloon City": ["Kowloon City District"],
+    "Kwai Tsing": ["Kwai Tsing District", "Kwai-Tsing"],
+    "Kwun Tong": ["Kwun Tong District"],
+    "North": ["North District", "Northern District"],
+    "Outlying Islands": ["Islands District", "Outlying Islands District"],
+    "Sai Kung": ["Sai Kung District"],
+    "Sham Shui Po": ["SSP", "Sham Shui Po District", "Shamshuipo"],
+    "Shatin": ["Sha Tin", "Sha-Tin", "Sha Tin District", "Shatin District"],
+    "Southern": ["Southern District"],
+    "Tai Po": ["Tai Po District", "Taipo"],
+    "Tsuen Wan": ["Tsuen Wan District", "Tsuenwan"],
+    "Tuen Mun": ["Tuen Mun District", "Tuenmun"],
+    "Wanchai": ["Wan Chai", "Wan-Chai", "Wan Chai District", "Wanchai District"],
+    "Wong Tai Sin": ["WTS", "Wong Tai Sin District", "Wongtaisin"],
+    "Yau Tsim Mong": ["YTM", "Yau Tsim Mong District", "Yau-Tsim-Mong"],
+    "Yuen Long": ["Yuen Long District", "Yuenlong"]
+  }
+}

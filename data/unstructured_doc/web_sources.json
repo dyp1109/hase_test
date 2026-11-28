@@ -1,0 +1,55 @@
+{
+  "capture_method": "Official page main-content HTML preserved with original tables, rowspans/colspans, headings, links and illustrations. Official CSS, fonts and CSS images are embedded as data URLs for offline viewing; service accordions expanded and fixed heights removed. Site navigation excluded. HTML text, table cells/spans and image counts checked against downloaded source. HTML snapshots have no remote scripts.",
+  "sources": [
+    {
+      "filename": "foreign_currency_atm.html",
+      "source_url": "https://www.hangseng.com/en-hk/personal/banking-services/self-service-banking/foreign-currency-atm/",
+      "title": "Foreign Currency ATM - Hang Seng Bank",
+      "captured_at_utc": "2026-11-28T10:37:50.969536+00:00",
+      "bytes": 8518654,
+      "sha256": "790f97eb29cb0d911f42d6fcb05669e9c4eb33f345355db0e163f299d5670534",
+      "tables": 1,
+      "images": 2,
+      "embedded_stylesheets": 6
+    },
+    {
+      "filename": "atm_card_guide.html",
+      "source_url": "https://www.hangseng.com/en-hk/personal/banking-services/self-service-banking/atmcard/",
+      "title": "ATM card | Hang Seng Bank",
+      "captured_at_utc": "2026-11-28T10:37:54.619300+00:00",
+      "bytes": 8477650,
+      "sha256": "5ad619d2c981fdf78b70107460e69950076b50dc6b954865bcaff1527bef3166",
+      "tables": 8,
+      "images": 7,
+      "embedded_stylesheets": 6
+    },
+    {
+      "filename": "quick_cash_cdm_guide.html",
+      "source_url": "https://www.hangseng.com/en-hk/personal/banking-services/self-service-banking/quick-cash-cheque-deposit-machine/",
+      "title": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank",
+      "captured_at_utc": "2026-11-28T10:38:03.188164+00:00",
+      "bytes": 9850416,
+      "sha256": "5819a7b9a6eec1f2b0933aa330fa3d23abc58c7c0ceeb7768ca130631b1ca6f2",
+      "tables": 13,
+      "images": 16,
+      "embedded_stylesheets": 6
+    }
+  ],
+  "unavailable_css_assets": [
+    "https://www.hangseng.com/etc.clientlibs/hase/clientlibs/clientlib-common/resources/css/%22images%2Fui-icons_cc0000_256x240.png%22",
+    "https://www.hangseng.com/etc.clientlibs/hase/clientlibs/clientlib-common/resources/css/%22images%2Fui-icons_777777_256x240.png%22",
+    "https://www.hangseng.com/etc.clientlibs/hase/clientlibs/clientlib-insurance/clientlib-makeAppointment/resources/images/icon-hotline.jpg",
+    "https://www.hangseng.com/1/PA_1_2_S5/content/pws2/theme/images/arrow_expand.png",
+    "https://www.hangseng.com/etc.clientlibs/hase/clientlibs/clientlib-common/resources/css/%22images%2Fui-icons_555555_256x240.png%22",
+    "https://www.hangseng.com/etc.clientlibs/hase/clientlibs/clientlib-common/resources/css/fonts/Roboto-Regular-webfont.woff2",
+    "https://www.hangseng.com/etc.clientlibs/hase/clientlibs/clientlib-common/resources/css/%22images%2Fui-icons_ffffff_256x240.png%22",
+    "https://www.hangseng.com/etc.clientlibs/hase/clientlibs/clientlib-common/resources/css/%22images%2Fui-icons_777620_256x240.png%22",
+    "https://www.hangseng.com/etc.clientlibs/hase/clientlibs/clientlib-common/resources/css/%22images%2Fui-icons_444444_256x240.png%22",
+    "https://www.hangseng.com/etc.clientlibs/hase/clientlibs/resources/images/btn_account_opening.png",
+    "https://www.hangseng.com/etc.clientlibs/hase/clientlibs/resources/images/btn_apply_now.png",
+    "https://www.hangseng.com/content/dam/wpb/hase/en_hk/personal/banking-services/self-service-banking/images/result_top_arrow.png",
+    "https://www.hangseng.com/content/dam/wpb/hase/en_hk/personal/banking-services/self-service-banking/images/result_top_gary_arrow.png"
+  ],
+  "asset_note": "All main-content images were downloaded and embedded. Some URLs in the official shared stylesheets are unavailable upstream; these CSS assets use transparent placeholders. The unavailable URLs are recorded below. Browser rendering could not be visually checked because macOS blocked headless browser startup.",
+  "pipeline_note": "These are HTML source snapshots. The existing parse_pdfs_vlm.py accepts PDFs, so export HTML to PDF before using that parser. No VLM processing or SQLite import was performed."
+}

@@ -1,0 +1,924 @@
+{
+  "source_filename": "foreign_currency_atm.pdf",
+  "source_sha256": "121c1015bd5736547cd72142f3f4a85c1ee8d31c9d786a4da6e99e94a8a4c7ec",
+  "model": "gpt-6.1-sol",
+  "prompt_version": "1",
+  "schema_version": "1",
+  "page_count": 5,
+  "accounted_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "unreadable_pages": [],
+  "blank_pages": [],
+  "section_count": 11,
+  "note_count": 8,
+  "unresolved_notes": [
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b0",
+      "text": "Foreign Currency ATM - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b3",
+      "text": "恒生歡迎你\nWelcome",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b18",
+      "text": "1 of 5\n28/11/2026, 6:44 pm",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p2-b0",
+      "text": "Foreign Currency ATM - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p2-b2",
+      "text": "2 of 5\n28/11/2026, 6:44 pm",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    }
+  ],
+  "assembly_issues": [
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p4-b6",
+      "kind": "heading_boundary",
+      "explanation": "On original PDF page 4, “Foreign Currency Risk” appears in a separate boxed section, not beneath either supplied candidate. The source suggests it belongs under “Foreign Currency ATMs” on original PDF page 1, but that heading’s ID is not among the permitted candidates. A parent cannot be resolved using the supplied IDs."
+    }
+  ],
+  "verification_findings": [
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p1-b17",
+      "kind": "other",
+      "explanation": "The original page shows “Foreign Currency ATM Locations” as a separate heading above the table, at the same visual level as “Other functions”. The extraction preserves those words only as table text and assigns the table to [“Foreign Currency ATMs”, “Other functions”]. The locations heading is not represented as a heading/section, and the continued table on page 2 consequently has the same incorrect section assignment.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "kind": "note_scope",
+      "explanation": "The uncertainty claiming that explanations for location markers * and ^ are absent from the supplied pages is contradicted by original page 4. It prints “* Around 06:00 - midnight 01:00 (Follows Station First/Last Trains Service Hours)” and “^ For details of ATM service hours, please refer to Branch & Self-service Banking Addresses”. The page-1 currency-count note’s table-link evidence repeats this incorrect absence claim. The supplied page-4 cell links provide the supported service-hours associations.",
+      "source_pages": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p1-b9",
+      "kind": "note_scope",
+      "explanation": "The supplied section link targets foreign_currency_atm-121c1015bd57-p1-b15-section, whose heading is “Other functions”. The currency-count condition qualifies the foreign-currency availability listings, not the “Other functions” list. Its evidence describes a locations section that is not represented by the target section assignment. The sentence link and contextual currency-availability table links do not support this broader “Other functions” section scope.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "kind": "other",
+      "explanation": "The continued ATM-location table is assigned to the “Other functions” section. It belongs to the separately printed “Foreign Currency ATM Locations” heading, not to the functions list. The same incorrect section assignment occurs on the continuation block foreign_currency_atm-121c1015bd57-p4-b1 and its service-hours notes foreign_currency_atm-121c1015bd57-p4-b2 and foreign_currency_atm-121c1015bd57-p4-b3.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p1-b9",
+      "kind": "note_scope",
+      "explanation": "The supplied link targets the entire “Other functions” section, which includes unrelated functions and other content. The printed asterisk directly follows “12 currencies notes*” in foreign_currency_atm-121c1015bd57-p1-b8. Although the note also provides context for the table’s 4/8/12 currency columns, that does not support its supplied scope over the entire “Other functions” section. The separate asterisk service-hours links to marked MTR cells are supported by the printed evidence.",
+      "source_pages": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p4-b4",
+      "kind": "other",
+      "explanation": "The two advertisement blocks foreign_currency_atm-121c1015bd57-p4-b4 and foreign_currency_atm-121c1015bd57-p4-b5 are assigned to “Other functions”. They appear as separate promotional panels after the ATM-location service-hours notes and are not content under that heading.",
+      "source_pages": [
+        4
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p4-b12",
+      "kind": "other",
+      "explanation": "“About Hang Seng” and “Security Information Centre” (foreign_currency_atm-121c1015bd57-p4-b13) are separate footer items outside the panel containing “Contact Us” and “Visit our branches”. Their assignment to the “Contact Us” section is unsupported. The physical-page footer in foreign_currency_atm-121c1015bd57-p4-b14 is likewise not Contact Us content.",
+      "source_pages": [
+        4
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p5-b0",
+      "kind": "other",
+      "explanation": "The page title and printed URL are assigned to the “Contact Us” section, but they are browser/print header content, not content under that heading.",
+      "source_pages": [
+        5
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p5-b1",
+      "kind": "other",
+      "explanation": "This navigation list and block foreign_currency_atm-121c1015bd57-p5-b2 are assigned heading_path [“Contact Us”]. On this page, “Contact Us” is a navigation item alongside the other links, not a heading governing these lists. The supplied section assignment is not supported by the page evidence.",
+      "source_pages": [
+        5
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p5-b5",
+      "kind": "other",
+      "explanation": "The copyright, website audience disclaimer (block foreign_currency_atm-121c1015bd57-p5-b6), and printed page number/date (block foreign_currency_atm-121c1015bd57-p5-b7) are assigned to “Manage your finances on the go”. These are website and print footer content, rather than content belonging to the app-download heading.",
+      "source_pages": [
+        5
+      ]
+    }
+  ],
+  "unresolved_links": [
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b1-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“恒生歡迎你\nWelcome” appears within the banner photograph. No explicit printed marker or supported contextual scope links it to either supplied target or establishes it as a section-wide note. Additional small lettering within the banner photograph is not fully legible.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b6",
+      "scope": "block",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The banner photograph text “恒生歡迎你\nWelcome” has no explicit printed marker or supported contextual scope linking it to the supplied navigation list or section. Additional small lettering within the banner photograph is not fully legible.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b18",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b7-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed page counter and timestamp have no explicit marker or supported contextual condition linking them to the supplied target or section.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p2-b0",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b7-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The running title and truncated URL identify the document but provide no explicit marker or supported contextual condition linking this remark to the supplied target or section.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p2-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b7-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed page counter and timestamp have no explicit marker or supported contextual condition linking them to the supplied target or section.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b8",
+      "scope": "sentence",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The target's “12 currencies notes*” refers to the page 1 note “*Some service sites only provide a total of 4 (USD, GBP, AUD, JPY) or 8 currencies notes withdrawal services (AUD,CAD,EUR,GBP,JPY,TWD,THB,USD)”, not the candidate service-hours note. The page 4 “*” marks MTR station locations, which are not supplied targets; no section-wide scope is supported.",
+      "source_pages": [
+        1,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p4-b3",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b8",
+      "scope": "block",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The supplied target has no “^” marker. The page 4 “^” marks “The Hang Seng University of Hong Kong (G/F, S H Ho Academic Building (Block A), The Hang Seng University of Hong Kong)^”, which is not a supplied target. No relationship to the supplied paragraph or section-wide scope is supported.",
+      "source_pages": [
+        1,
+        4
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b9",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b10-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed marker \"*\" appears in \"12 currencies notes*\" in the introductory paragraph, which is not a supplied target. Neither supplied Cash withdrawal paragraph has that marker, and the note does not establish a condition applying to the Cash withdrawal section as a whole.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b9",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b14",
+      "scope": "block",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed * marker appears in “withdraw up to 12 currencies notes*”, which is not a supplied target. Neither the supplied paragraph nor the supplied Daily Withdrawal Limit section has a matching marker or contextual scope supporting this note about available currencies.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p1-b18",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“1 of 5\n28/11/2026, 6:44 pm” is a printed page footer. No marker or contextual condition supports its attachment to a supplied target or the section.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p2-b0",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The printed document title and truncated URL are page-header content. No marker or contextual condition supports their attachment to a supplied target or the section.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "foreign_currency_atm-121c1015bd57-p2-b2",
+      "target_id": "foreign_currency_atm-121c1015bd57-p1-b15-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“2 of 5\n28/11/2026, 6:44 pm” is a printed page footer. No marker or contextual condition supports its attachment to a supplied target or the section.",
+      "source_pages": [
+        1,
+        2
+      ]
+    }
+  ],
+  "extraction_uncertainties": [
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p1-b0",
+      "page": 1,
+      "issues": [
+        "The printed URL is truncated."
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p1-b3",
+      "page": 1,
+      "issues": [
+        "Additional small lettering within the banner photograph is not fully legible."
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p2-b0",
+      "page": 2,
+      "issues": [
+        "The printed URL is truncated."
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p2-b1",
+      "page": 2,
+      "issues": [
+        "Explanations for the location markers * and ^ are not present on the supplied pages; the * note on page 1 describes currency service counts and is not explicitly linked to these location markers.",
+        "The Yau Tsim Mong district cell reaches the bottom page boundary; its span is recorded only for the 12 rows visible on this page."
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p3-b0",
+      "page": 3,
+      "issues": [
+        "The printed URL is truncated."
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p3-b1",
+      "page": 3,
+      "issues": [
+        "Column headings and any table caption are not visible on this page. The first district cell is blank in this continuation; no previous-page text has been copied."
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p4-b0",
+      "page": 4,
+      "issues": [
+        "The printed URL is truncated."
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p4-b1",
+      "page": 4,
+      "issues": [
+        "Column headings and any table caption are not visible on this page. The district cell spanning the first two rows is blank in this continuation; no previous-page text has been copied."
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p4-b4",
+      "page": 4,
+      "issues": [
+        "The advertisement's logo lettering and bottom terms line are very small; their transcription is less certain than the main advertisement text."
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p4-b5",
+      "page": 4,
+      "issues": [
+        "The advertisement's bottom risk and terms lines are very small."
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p5-b0",
+      "page": 5,
+      "issues": [
+        "The printed URL is truncated."
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p5-b1",
+      "page": 5,
+      "issues": [
+        "The first item is partially clipped in the page image; its wording is available in the supplied parsed text."
+      ]
+    },
+    {
+      "block_id": "foreign_currency_atm-121c1015bd57-p5-b2",
+      "page": 5,
+      "issues": [
+        "The first item is partially clipped in the page image; its wording is available in the supplied parsed text."
+      ]
+    }
+  ],
+  "review_sections": [
+    "foreign_currency_atm-121c1015bd57-p1-b0-preamble",
+    "foreign_currency_atm-121c1015bd57-p1-b1-section",
+    "foreign_currency_atm-121c1015bd57-p1-b5-section",
+    "foreign_currency_atm-121c1015bd57-p1-b7-section",
+    "foreign_currency_atm-121c1015bd57-p1-b10-section",
+    "foreign_currency_atm-121c1015bd57-p1-b13-section",
+    "foreign_currency_atm-121c1015bd57-p1-b15-section",
+    "foreign_currency_atm-121c1015bd57-p4-b6-section",
+    "foreign_currency_atm-121c1015bd57-p4-b10-section",
+    "foreign_currency_atm-121c1015bd57-p5-b3-section"
+  ],
+  "review_required": true,
+  "calls": [
+    {
+      "stage": "extract",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 7588,
+        "input_tokens_details": {
+          "cache_write_tokens": 7585,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5608,
+        "output_tokens_details": {
+          "reasoning_tokens": 161
+        },
+        "total_tokens": 13196
+      }
+    },
+    {
+      "stage": "extract",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 11326,
+        "input_tokens_details": {
+          "cache_write_tokens": 11323,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7273,
+        "output_tokens_details": {
+          "reasoning_tokens": 255
+        },
+        "total_tokens": 18599
+      }
+    },
+    {
+      "stage": "extract",
+      "pages": [
+        4,
+        5
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 7239,
+        "input_tokens_details": {
+          "cache_write_tokens": 7236,
+          "cached_tokens": 0
+        },
+        "output_tokens": 591,
+        "output_tokens_details": {
+          "reasoning_tokens": 51
+        },
+        "total_tokens": 7830
+      }
+    },
+    {
+      "stage": "heading_boundary",
+      "pages": [
+        1
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 3740,
+        "input_tokens_details": {
+          "cache_write_tokens": 3737,
+          "cached_tokens": 0
+        },
+        "output_tokens": 248,
+        "output_tokens_details": {
+          "reasoning_tokens": 156
+        },
+        "total_tokens": 3988
+      }
+    },
+    {
+      "stage": "table_continuation",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 13319,
+        "input_tokens_details": {
+          "cache_write_tokens": 13316,
+          "cached_tokens": 0
+        },
+        "output_tokens": 154,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 13473
+      }
+    },
+    {
+      "stage": "table_continuation",
+      "pages": [
+        2,
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 18577,
+        "input_tokens_details": {
+          "cache_write_tokens": 18574,
+          "cached_tokens": 0
+        },
+        "output_tokens": 260,
+        "output_tokens_details": {
+          "reasoning_tokens": 121
+        },
+        "total_tokens": 18837
+      }
+    },
+    {
+      "stage": "table_continuation",
+      "pages": [
+        3,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 15993,
+        "input_tokens_details": {
+          "cache_write_tokens": 15990,
+          "cached_tokens": 0
+        },
+        "output_tokens": 194,
+        "output_tokens_details": {
+          "reasoning_tokens": 49
+        },
+        "total_tokens": 16187
+      }
+    },
+    {
+      "stage": "heading_boundary",
+      "pages": [
+        1,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 7347,
+        "input_tokens_details": {
+          "cache_write_tokens": 7344,
+          "cached_tokens": 0
+        },
+        "output_tokens": 148,
+        "output_tokens_details": {
+          "reasoning_tokens": 37
+        },
+        "total_tokens": 7495
+      }
+    },
+    {
+      "stage": "heading_boundary",
+      "pages": [
+        1,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 7303,
+        "input_tokens_details": {
+          "cache_write_tokens": 7300,
+          "cached_tokens": 0
+        },
+        "output_tokens": 129,
+        "output_tokens_details": {
+          "reasoning_tokens": 29
+        },
+        "total_tokens": 7432
+      }
+    },
+    {
+      "stage": "heading_boundary",
+      "pages": [
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 3986,
+        "input_tokens_details": {
+          "cache_write_tokens": 3983,
+          "cached_tokens": 0
+        },
+        "output_tokens": 96,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4082
+      }
+    },
+    {
+      "stage": "heading_boundary",
+      "pages": [
+        4,
+        5
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 6991,
+        "input_tokens_details": {
+          "cache_write_tokens": 6988,
+          "cached_tokens": 0
+        },
+        "output_tokens": 99,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 7090
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 4196,
+        "input_tokens_details": {
+          "cache_write_tokens": 4193,
+          "cached_tokens": 0
+        },
+        "output_tokens": 132,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4328
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 4128,
+        "input_tokens_details": {
+          "cache_write_tokens": 4125,
+          "cached_tokens": 0
+        },
+        "output_tokens": 125,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4253
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 8110,
+        "input_tokens_details": {
+          "cache_write_tokens": 8107,
+          "cached_tokens": 0
+        },
+        "output_tokens": 547,
+        "output_tokens_details": {
+          "reasoning_tokens": 92
+        },
+        "total_tokens": 8657
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 7728,
+        "input_tokens_details": {
+          "cache_write_tokens": 7725,
+          "cached_tokens": 0
+        },
+        "output_tokens": 318,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8046
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 4311,
+        "input_tokens_details": {
+          "cache_write_tokens": 4308,
+          "cached_tokens": 0
+        },
+        "output_tokens": 211,
+        "output_tokens_details": {
+          "reasoning_tokens": 75
+        },
+        "total_tokens": 4522
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 4150,
+        "input_tokens_details": {
+          "cache_write_tokens": 4147,
+          "cached_tokens": 0
+        },
+        "output_tokens": 128,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4278
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 13972,
+        "input_tokens_details": {
+          "cache_write_tokens": 13969,
+          "cached_tokens": 0
+        },
+        "output_tokens": 730,
+        "output_tokens_details": {
+          "reasoning_tokens": 119
+        },
+        "total_tokens": 14702
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1,
+        2,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 17071,
+        "input_tokens_details": {
+          "cache_write_tokens": 17068,
+          "cached_tokens": 0
+        },
+        "output_tokens": 2368,
+        "output_tokens_details": {
+          "reasoning_tokens": 82
+        },
+        "total_tokens": 19439
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 24164,
+        "input_tokens_details": {
+          "cache_write_tokens": 24161,
+          "cached_tokens": 0
+        },
+        "output_tokens": 706,
+        "output_tokens_details": {
+          "reasoning_tokens": 164
+        },
+        "total_tokens": 24870
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        3,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 17064,
+        "input_tokens_details": {
+          "cache_write_tokens": 17061,
+          "cached_tokens": 0
+        },
+        "output_tokens": 2257,
+        "output_tokens_details": {
+          "reasoning_tokens": 87
+        },
+        "total_tokens": 19321
+      }
+    },
+    {
+      "stage": "verify",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 37672,
+        "input_tokens_details": {
+          "cache_write_tokens": 37669,
+          "cached_tokens": 0
+        },
+        "output_tokens": 481,
+        "output_tokens_details": {
+          "reasoning_tokens": 79
+        },
+        "total_tokens": 38153
+      }
+    },
+    {
+      "stage": "verify",
+      "pages": [
+        1,
+        3,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 27801,
+        "input_tokens_details": {
+          "cache_write_tokens": 27798,
+          "cached_tokens": 0
+        },
+        "output_tokens": 718,
+        "output_tokens_details": {
+          "reasoning_tokens": 212
+        },
+        "total_tokens": 28519
+      }
+    },
+    {
+      "stage": "verify",
+      "pages": [
+        5
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 4533,
+        "input_tokens_details": {
+          "cache_write_tokens": 4530,
+          "cached_tokens": 0
+        },
+        "output_tokens": 356,
+        "output_tokens_details": {
+          "reasoning_tokens": 66
+        },
+        "total_tokens": 4889
+      }
+    }
+  ],
+  "verification_is_model_assisted": true,
+  "review_guidance": "Compare important ticks, fees and conditions with original pages. Model verification is not independent proof of correctness."
+}

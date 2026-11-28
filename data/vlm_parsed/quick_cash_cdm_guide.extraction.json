@@ -1,0 +1,5086 @@
+{
+  "document_id": "quick_cash_cdm_guide-f4ae8d4dec11",
+  "source_sha256": "f4ae8d4dec110abdfda417960e63d14d6dd114f518e4169c5b34562b3e52e721",
+  "pages": [
+    {
+      "page": 1,
+      "status": "content",
+      "explanation": "",
+      "blocks": [
+        {
+          "page": 1,
+          "order": 1,
+          "kind": "remark",
+          "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The printed URL is truncated."
+          ]
+        },
+        {
+          "page": 1,
+          "order": 2,
+          "kind": "heading",
+          "text": "Self-service Banking",
+          "heading_level": 1,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 3,
+          "kind": "paragraph",
+          "text": "Manage your day-to-day finances easily",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 4,
+          "kind": "remark",
+          "text": "自助理財中心 Automated Banking Centre\n恒生歡迎你\nWelcome\nCash Deposit\nATM",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "Additional small labels on the machines in the banner photograph are not reliably legible."
+          ]
+        },
+        {
+          "page": 1,
+          "order": 5,
+          "kind": "paragraph",
+          "text": "Personal > Banking Services > Self Service Banking > Quick Cash Deposit Machines/ Quick Cheque Deposit Machines",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 6,
+          "kind": "heading",
+          "text": "Self-service Banking",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 7,
+          "kind": "list",
+          "text": "ATM Cards\nOverseas ATM withdrawal limit\nATMs\nRMB ATMs\nForeign Currency ATMs\nVoice Navigation ATMs\nQuick Cash Deposit Machines/ Quick Cheque Deposit Machines\nFAQs",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 8,
+          "kind": "heading",
+          "text": "Quick Cash/Cheque Deposit Machines",
+          "heading_level": 1,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 9,
+          "kind": "heading",
+          "text": "Quick Cash Deposit Machine (CDM)",
+          "heading_level": 2,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 10,
+          "kind": "paragraph",
+          "text": "Funds can be deposited into the Hang Seng Bank or HSBC Hong Kong dollar savings/ current deposit account under the customer's name or used to pay credit card accounts",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 11,
+          "kind": "paragraph",
+          "text": "Accept bulk deposit of up to 150 notes each time",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 12,
+          "kind": "paragraph",
+          "text": "Deposit daily limit of HKD200,000 (Including $100,000 by using ATM Card or Credit Card and $100,000 by keying in the account number, i.e. without inserting the card)",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 13,
+          "kind": "paragraph",
+          "text": "Accept notes in the denominations of HKD100, HKD500 and HKD1,000",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 14,
+          "kind": "heading",
+          "text": "Quick Cheque Deposit Machine (CQM)",
+          "heading_level": 2,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 15,
+          "kind": "paragraph",
+          "text": "Support deposit of Hong Kong dollar cheques, gift cheques and cashier's orders",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 16,
+          "kind": "paragraph",
+          "text": "Accept bulk deposit of up to 30 cheques each time",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 17,
+          "kind": "paragraph",
+          "text": "The cheque(s) can be deposited to your HKD savings / current account with us or can be used to settle any outstanding balance of your Hang Seng Credit Card",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 18,
+          "kind": "heading",
+          "text": "CDM user guide",
+          "heading_level": 2,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 19,
+          "kind": "heading",
+          "text": "Quick Cash Deposit Machine - a fast and easy self-service",
+          "heading_level": 3,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 20,
+          "kind": "paragraph",
+          "text": "Accept notes denominations of HKD100, HKD500 and HKD1,000",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 21,
+          "kind": "paragraph",
+          "text": "Accept deposit of up to 150 notes each time",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 22,
+          "kind": "paragraph",
+          "text": "Make deposits with ATM Card/Credit Card or by keying in account number",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 23,
+          "kind": "paragraph",
+          "text": "Funds can be deposited into the Hang Seng Bank or HSBC Hong Kong dollar savings/ current deposit account under the customer's name or used to pay credit card accounts",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 24,
+          "kind": "list",
+          "text": "Upon acceptance by the banking system ：\n- Cash is credited to the savings/current account instantly\n- Cash deposited to the credit card account will be credited on the next working day",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 25,
+          "kind": "heading",
+          "text": "Important notes",
+          "heading_level": 3,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 26,
+          "kind": "note",
+          "text": "DO NOT deposit notes with any one of the following:\n- Coins\n- Clips/staples\n- Rubber bands",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 1,
+          "order": 27,
+          "kind": "note",
+          "text": "DO NOT deposit notes with any one of the following\n硬幣\nCoins\n文件夾/釘書針\nClips/Staples\n橡皮圈\nRubber bands\n摺疊紙幣\nFolded notes\n每日存入鈔票上限：\nDaily Maximum Cash Deposit Amount :",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The small Chinese sentence in the red banner is not reliably legible.",
+            "Each of the four illustrated prohibited items has a red cross symbol.",
+            "The daily maximum cash deposit amount details continue on physical PDF page 2."
+          ]
+        },
+        {
+          "page": 1,
+          "order": 28,
+          "kind": "remark",
+          "text": "1 of 5\n28/11/2026, 6:43 pm",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "status": "content",
+      "explanation": "",
+      "blocks": [
+        {
+          "page": 2,
+          "order": 1,
+          "kind": "remark",
+          "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The printed URL is truncated."
+          ]
+        },
+        {
+          "page": 2,
+          "order": 2,
+          "kind": "note",
+          "text": "- Folded notes",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 3,
+          "kind": "note",
+          "text": "• HK$100,000 (per ATM Card / Credit Card) and\n• HK$100,000 (per account number directly keyed in)",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": [
+            "The small Chinese text alongside these amounts is not reliably legible."
+          ]
+        },
+        {
+          "page": 2,
+          "order": 4,
+          "kind": "heading",
+          "text": "How to use the Quick Cash Deposit Machine?",
+          "heading_level": 3,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 5,
+          "kind": "heading",
+          "text": "By Hang Seng/ HSBC ATM Card/ Credit Card",
+          "heading_level": 4,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 6,
+          "kind": "procedure",
+          "text": "1.Insert Card\n2.Remove Card",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 7,
+          "kind": "paragraph",
+          "text": "Please take CARD to proceed\n請取回卡 並繼續操作",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 8,
+          "kind": "procedure",
+          "text": "3.Select deposit account",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 9,
+          "kind": "table",
+          "text": "Please select\naccount to be deposited",
+          "heading_level": null,
+          "table": {
+            "rows": 3,
+            "columns": 2,
+            "header_rows": [],
+            "cells": [
+              {
+                "row": 0,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "002-339***-001"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "118-262***-833"
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              },
+              {
+                "row": 2,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              }
+            ]
+          },
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The bottom blank row is only partially shown in the screen illustration."
+          ]
+        },
+        {
+          "page": 2,
+          "order": 10,
+          "kind": "paragraph",
+          "text": "OR",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 11,
+          "kind": "heading",
+          "text": "By keying in Hang Seng/ HSBC account number",
+          "heading_level": 4,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 12,
+          "kind": "procedure",
+          "text": "1.Press \"ENTER\"\n2.Select language",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 13,
+          "kind": "table",
+          "text": "Please select language\n請選擇語言",
+          "heading_level": null,
+          "table": {
+            "rows": 3,
+            "columns": 2,
+            "header_rows": [],
+            "cells": [
+              {
+                "row": 0,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "English"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "繁體"
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              },
+              {
+                "row": 2,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              }
+            ]
+          },
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 14,
+          "kind": "procedure",
+          "text": "3.Key in account number and press “ENTER”",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 15,
+          "kind": "paragraph",
+          "text": "Please enter bank or credit card account of\nHSBC / Hang Seng",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 16,
+          "kind": "list",
+          "text": "Press CANCEL to terminate the transaction\nPress CLEAR to correct\nPress ENTER to confirm",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 17,
+          "kind": "table",
+          "text": "",
+          "heading_level": null,
+          "table": {
+            "rows": 4,
+            "columns": 4,
+            "header_rows": [],
+            "cells": [
+              {
+                "row": 0,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "7"
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "8"
+              },
+              {
+                "row": 0,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "9"
+              },
+              {
+                "row": 0,
+                "column": 3,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "Cancel\n取消"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "4"
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              },
+              {
+                "row": 1,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "6"
+              },
+              {
+                "row": 1,
+                "column": 3,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "Clear\n更正"
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "1"
+              },
+              {
+                "row": 2,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              },
+              {
+                "row": 2,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "3"
+              },
+              {
+                "row": 2,
+                "column": 3,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "Enter\n輸入"
+              },
+              {
+                "row": 3,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "0"
+              },
+              {
+                "row": 3,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              },
+              {
+                "row": 3,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              },
+              {
+                "row": 3,
+                "column": 3,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              }
+            ]
+          },
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The illustrated hand obscures the middle-column keypad labels below 8; empty transcription cells at those positions do not establish blank keys.",
+            "Small Chinese keypad labels are difficult to distinguish at the supplied resolution."
+          ]
+        },
+        {
+          "page": 2,
+          "order": 18,
+          "kind": "procedure",
+          "text": "4.Insert notes into the slot when the green light is on",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 19,
+          "kind": "paragraph",
+          "text": "Deposit Account Number: 002-339***-001\nPlease unfold and insert your note(s)\nvertically into the slot",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 20,
+          "kind": "note",
+          "text": "Please DO NOT deposit notes with any one of the following:\n× Coins\n× Clips\n× Staples\n× Rubber bands\n× Advice slip\n× Folded notes",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 2,
+          "order": 21,
+          "kind": "paragraph",
+          "text": "Up to\n150 notes\neach time\n$20",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "Additional tiny text on the machine screen within the illustration is not reliably legible."
+          ]
+        },
+        {
+          "page": 2,
+          "order": 22,
+          "kind": "remark",
+          "text": "2 of 5\n28/11/2026, 6:43 pm",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "status": "content",
+      "explanation": "",
+      "blocks": [
+        {
+          "page": 3,
+          "order": 1,
+          "kind": "remark",
+          "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The printed URL is truncated."
+          ]
+        },
+        {
+          "page": 3,
+          "order": 2,
+          "kind": "procedure",
+          "text": "5.Check the deposit amount and press “CONFIRM”",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 3,
+          "kind": "paragraph",
+          "text": "You have deposited the following amount\nPlease press CONFIRM to confirm the transaction Or press MORE NOTES\nto continue to insert notes or press CANCEL to cancel it\nDeposit Account Number: 002-339***-001",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 4,
+          "kind": "table",
+          "text": "No. of notes accepted",
+          "heading_level": null,
+          "table": {
+            "rows": 5,
+            "columns": 5,
+            "header_rows": [],
+            "cells": [
+              {
+                "row": 0,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "HKD 1000"
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "x"
+              },
+              {
+                "row": 0,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "0"
+              },
+              {
+                "row": 0,
+                "column": 3,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "="
+              },
+              {
+                "row": 0,
+                "column": 4,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "0"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "HKD 500"
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "x"
+              },
+              {
+                "row": 1,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "0"
+              },
+              {
+                "row": 1,
+                "column": 3,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "="
+              },
+              {
+                "row": 1,
+                "column": 4,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "0"
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "HKD 100"
+              },
+              {
+                "row": 2,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "x"
+              },
+              {
+                "row": 2,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "0"
+              },
+              {
+                "row": 2,
+                "column": 3,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "="
+              },
+              {
+                "row": 2,
+                "column": 4,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "0"
+              },
+              {
+                "row": 3,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "HKD 50"
+              },
+              {
+                "row": 3,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "x"
+              },
+              {
+                "row": 3,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "0"
+              },
+              {
+                "row": 3,
+                "column": 3,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "="
+              },
+              {
+                "row": 3,
+                "column": 4,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "0"
+              },
+              {
+                "row": 4,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "HKD 20"
+              },
+              {
+                "row": 4,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "x"
+              },
+              {
+                "row": 4,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "1"
+              },
+              {
+                "row": 4,
+                "column": 3,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "="
+              },
+              {
+                "row": 4,
+                "column": 4,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "20"
+              }
+            ]
+          },
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 5,
+          "kind": "paragraph",
+          "text": "MORE NOTES\nTotal: HKD 20\nCONFIRM",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 6,
+          "kind": "procedure",
+          "text": "6.Transaction completed. Please take customer advice slip.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 7,
+          "kind": "heading",
+          "text": "CQM user guide",
+          "heading_level": 1,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 8,
+          "kind": "heading",
+          "text": "Quick Cheque Deposit Machine - a fast and easy self-service",
+          "heading_level": 2,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 9,
+          "kind": "paragraph",
+          "text": "Deposit Hong Kong Dollar Cheques, Gift Cheques and Cashier’s Orders",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 10,
+          "kind": "paragraph",
+          "text": "Accept deposit of up to 30 cheques each time",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 11,
+          "kind": "paragraph",
+          "text": "Make deposits with ATM Card/Credit Card or by keying in account number",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 12,
+          "kind": "paragraph",
+          "text": "Deposit cheque to HKD savings/current account or make payment for Hang Seng Credit Card",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 13,
+          "kind": "paragraph",
+          "text": "The cheque clearing time is the same as cheque deposited at branch counter*",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [
+            "*"
+          ],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 14,
+          "kind": "paragraph",
+          "text": "Print customer advice slip with cheque image",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 15,
+          "kind": "paragraph",
+          "text": "Input customer reference and have it printed on customer advice slip and statement",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 16,
+          "kind": "note",
+          "text": "* Cheque deposit made after cut-off time will be processed on the next business day",
+          "heading_level": null,
+          "table": null,
+          "note_marker": "*",
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 17,
+          "kind": "heading",
+          "text": "Important notes",
+          "heading_level": 2,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 18,
+          "kind": "paragraph",
+          "text": "DO NOT deposit cheques with any one of the following:",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 19,
+          "kind": "list",
+          "text": "- Clips/staples\n- Rubber bands\n- Folded cheques\n- Perforated cheques",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 20,
+          "kind": "remark",
+          "text": "Clips/staples\nRubber bands\nFolded cheques\nPerforated cheques",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "These labels are repeated beneath illustrations, each marked with a red cross."
+          ]
+        },
+        {
+          "page": 3,
+          "order": 21,
+          "kind": "heading",
+          "text": "How to use the Quick Cheque Deposit Machine?",
+          "heading_level": 2,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 22,
+          "kind": "paragraph",
+          "text": "By Hang Seng ATM Card/ Credit Card",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 23,
+          "kind": "paragraph",
+          "text": "OR",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 24,
+          "kind": "paragraph",
+          "text": "By keying in Hang Seng account number",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 25,
+          "kind": "procedure",
+          "text": "1.Insert Card",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 26,
+          "kind": "procedure",
+          "text": "1.Press \"ENTER\"",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 3,
+          "order": 27,
+          "kind": "remark",
+          "text": "3 of 5\n28/11/2026, 6:43 pm",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "status": "content",
+      "explanation": "",
+      "blocks": [
+        {
+          "page": 4,
+          "order": 1,
+          "kind": "remark",
+          "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The printed URL is truncated."
+          ]
+        },
+        {
+          "page": 4,
+          "order": 2,
+          "kind": "procedure",
+          "text": "2.Remove Card",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 3,
+          "kind": "paragraph",
+          "text": "Please collect your card and proceed.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 4,
+          "kind": "procedure",
+          "text": "2.Select language",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 5,
+          "kind": "paragraph",
+          "text": "Please select language\n請選擇語言\nEnglish\n中文",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 6,
+          "kind": "procedure",
+          "text": "3.Select deposit account",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 7,
+          "kind": "paragraph",
+          "text": "Please select the account to be credited:\nCredit card (payment)\n000-0-000000\n111-1-111111\nX Cancel",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 8,
+          "kind": "procedure",
+          "text": "3.Key in deposit account number and press “CONFIRM”",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 9,
+          "kind": "paragraph",
+          "text": "Please enter the account number:\nX Cancel\nClear\n✓ Confirm",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The small symbol preceding “Clear” is not clearly legible. The account-number entry field is blank."
+          ]
+        },
+        {
+          "page": 4,
+          "order": 10,
+          "kind": "table",
+          "text": "",
+          "heading_level": null,
+          "table": {
+            "rows": 4,
+            "columns": 3,
+            "header_rows": [],
+            "cells": [
+              {
+                "row": 0,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "7"
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "8"
+              },
+              {
+                "row": 0,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "9"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "4"
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "5"
+              },
+              {
+                "row": 1,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "6"
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "1"
+              },
+              {
+                "row": 2,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "2"
+              },
+              {
+                "row": 2,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "3"
+              },
+              {
+                "row": 3,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "0"
+              },
+              {
+                "row": 3,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": ""
+              },
+              {
+                "row": 3,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "00"
+              }
+            ]
+          },
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 11,
+          "kind": "procedure",
+          "text": "4.Key in the total deposit amount",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 12,
+          "kind": "paragraph",
+          "text": "Please enter the total deposit amount:\nHKD\nAccount number\n000-0-000000\nX Cancel\nClear\n✓ Confirm",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The small symbol preceding “Clear” is not clearly legible. The total-deposit-amount entry field is blank."
+          ]
+        },
+        {
+          "page": 4,
+          "order": 13,
+          "kind": "table",
+          "text": "",
+          "heading_level": null,
+          "table": {
+            "rows": 4,
+            "columns": 3,
+            "header_rows": [],
+            "cells": [
+              {
+                "row": 0,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "7"
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "8"
+              },
+              {
+                "row": 0,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "9"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "4"
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "5"
+              },
+              {
+                "row": 1,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "6"
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "1"
+              },
+              {
+                "row": 2,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "2"
+              },
+              {
+                "row": 2,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "3"
+              },
+              {
+                "row": 3,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "0"
+              },
+              {
+                "row": 3,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "."
+              },
+              {
+                "row": 3,
+                "column": 2,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "00"
+              }
+            ]
+          },
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 14,
+          "kind": "procedure",
+          "text": "5.Insert cheque(s) into the slot",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 15,
+          "kind": "paragraph",
+          "text": "Please insert cheque(s),\nyour cheque(s) will be processed today.\n(Insert up to 30 cheques each time)\nAccount Name: CHAN TAI MAN\nAccount Number: 200-000024-001\nAmount: HKD 1,523.78\nCustomer Reference: 012345678\nX Cancel",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The small example account details are low-resolution; the account number, amount and customer reference readings are uncertain.",
+            "Very small text on the illustrated machine is not clearly legible."
+          ]
+        },
+        {
+          "page": 4,
+          "order": 16,
+          "kind": "procedure",
+          "text": "6.Check the total cheque deposit amount and select the type of customer advice slip",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 17,
+          "kind": "paragraph",
+          "text": "Cheque deposit summary\nYour transaction has been accepted.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 18,
+          "kind": "table",
+          "text": "",
+          "heading_level": null,
+          "table": {
+            "rows": 4,
+            "columns": 2,
+            "header_rows": [],
+            "cells": [
+              {
+                "row": 0,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "Account number:"
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "000-0-000000"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "Number of cheque(s):"
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "1"
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "Customer reference:"
+              },
+              {
+                "row": 2,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "T"
+              },
+              {
+                "row": 3,
+                "column": 0,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "Total deposit amount:"
+              },
+              {
+                "row": 3,
+                "column": 1,
+                "row_span": 1,
+                "column_span": 1,
+                "text": "3.00"
+              }
+            ]
+          },
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 19,
+          "kind": "paragraph",
+          "text": "Please select an advice.\nPrint advice\n(with cheque image)\nPrint advice\n(without cheque image)\nExit without advice",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 4,
+          "order": 20,
+          "kind": "remark",
+          "text": "4 of 5\n28/11/2026, 6:43 pm",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "status": "content",
+      "explanation": "",
+      "blocks": [
+        {
+          "page": 5,
+          "order": 0,
+          "kind": "paragraph",
+          "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": [
+            "The URL is visibly truncated in the printed page header."
+          ]
+        },
+        {
+          "page": 5,
+          "order": 1,
+          "kind": "procedure",
+          "text": "7.Transaction completed. Please take customer advice slip.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": true,
+          "uncertainties": []
+        },
+        {
+          "page": 5,
+          "order": 2,
+          "kind": "paragraph",
+          "text": "Find your nearest CDM / CQM, please click here for the addresses.",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 5,
+          "order": 3,
+          "kind": "heading",
+          "text": "Useful Information",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 5,
+          "order": 4,
+          "kind": "paragraph",
+          "text": "Self Service Terminal System Maintenance Schedule",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 5,
+          "order": 5,
+          "kind": "heading",
+          "text": "Contact Us",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 5,
+          "order": 6,
+          "kind": "paragraph",
+          "text": "Visit our branches",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 5,
+          "order": 7,
+          "kind": "list",
+          "text": "About Hang Seng\nHang Seng Subsidiaries\nContact Us\nCareers\nSite Map\nImportant Documents\nImportant Notices\nRegulatory Disclosures\nOnline Terms & Conditions\nPrivacy",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 5,
+          "order": 8,
+          "kind": "list",
+          "text": "Security Information Centre\nService Charges\nRates Information\nSystem Maintenance Schedule",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 5,
+          "order": 9,
+          "kind": "heading",
+          "text": "Manage your finances on the go",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 5,
+          "order": 10,
+          "kind": "list",
+          "text": "Download on the\nApp Store\n\nGET IT ON\nGoogle Play\n\nDownload for\nAPK File",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 5,
+          "order": 11,
+          "kind": "paragraph",
+          "text": "© Hang Seng Bank Limited\nThis website is intended for Hong Kong customers. Cross-border disclaimer",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        },
+        {
+          "page": 5,
+          "order": 12,
+          "kind": "paragraph",
+          "text": "5 of 5\n28/11/2026, 6:43 pm",
+          "heading_level": null,
+          "table": null,
+          "note_marker": null,
+          "note_refs": [],
+          "continued": false,
+          "uncertainties": []
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "page": 1,
+      "order": 1,
+      "kind": "remark",
+      "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed URL is truncated."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b1",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b1-preamble",
+      "heading_path": [
+        "Preamble"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 2,
+      "kind": "heading",
+      "text": "Self-service Banking",
+      "heading_level": 1,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b2",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b2-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 3,
+      "kind": "paragraph",
+      "text": "Manage your day-to-day finances easily",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b3",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b2-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 4,
+      "kind": "remark",
+      "text": "自助理財中心 Automated Banking Centre\n恒生歡迎你\nWelcome\nCash Deposit\nATM",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "Additional small labels on the machines in the banner photograph are not reliably legible."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b4",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b2-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 5,
+      "kind": "paragraph",
+      "text": "Personal > Banking Services > Self Service Banking > Quick Cash Deposit Machines/ Quick Cheque Deposit Machines",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b5",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b2-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 6,
+      "kind": "heading",
+      "text": "Self-service Banking",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b6",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b6-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 7,
+      "kind": "list",
+      "text": "ATM Cards\nOverseas ATM withdrawal limit\nATMs\nRMB ATMs\nForeign Currency ATMs\nVoice Navigation ATMs\nQuick Cash Deposit Machines/ Quick Cheque Deposit Machines\nFAQs",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b7",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b6-section",
+      "heading_path": [
+        "Self-service Banking"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 8,
+      "kind": "heading",
+      "text": "Quick Cash/Cheque Deposit Machines",
+      "heading_level": 1,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 9,
+      "kind": "heading",
+      "text": "Quick Cash Deposit Machine (CDM)",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b9",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b9-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "Quick Cash Deposit Machine (CDM)"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 10,
+      "kind": "paragraph",
+      "text": "Funds can be deposited into the Hang Seng Bank or HSBC Hong Kong dollar savings/ current deposit account under the customer's name or used to pay credit card accounts",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b10",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b9-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "Quick Cash Deposit Machine (CDM)"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 11,
+      "kind": "paragraph",
+      "text": "Accept bulk deposit of up to 150 notes each time",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b11",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b9-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "Quick Cash Deposit Machine (CDM)"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 12,
+      "kind": "paragraph",
+      "text": "Deposit daily limit of HKD200,000 (Including $100,000 by using ATM Card or Credit Card and $100,000 by keying in the account number, i.e. without inserting the card)",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b12",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b9-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "Quick Cash Deposit Machine (CDM)"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 13,
+      "kind": "paragraph",
+      "text": "Accept notes in the denominations of HKD100, HKD500 and HKD1,000",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b13",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b9-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "Quick Cash Deposit Machine (CDM)"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 14,
+      "kind": "heading",
+      "text": "Quick Cheque Deposit Machine (CQM)",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b14",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b14-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "Quick Cheque Deposit Machine (CQM)"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 15,
+      "kind": "paragraph",
+      "text": "Support deposit of Hong Kong dollar cheques, gift cheques and cashier's orders",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b15",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b14-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "Quick Cheque Deposit Machine (CQM)"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 16,
+      "kind": "paragraph",
+      "text": "Accept bulk deposit of up to 30 cheques each time",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b16",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b14-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "Quick Cheque Deposit Machine (CQM)"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 17,
+      "kind": "paragraph",
+      "text": "The cheque(s) can be deposited to your HKD savings / current account with us or can be used to settle any outstanding balance of your Hang Seng Credit Card",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b17",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b14-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "Quick Cheque Deposit Machine (CQM)"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 18,
+      "kind": "heading",
+      "text": "CDM user guide",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 19,
+      "kind": "heading",
+      "text": "Quick Cash Deposit Machine - a fast and easy self-service",
+      "heading_level": 3,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b19",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b19-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Quick Cash Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 20,
+      "kind": "paragraph",
+      "text": "Accept notes denominations of HKD100, HKD500 and HKD1,000",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b20",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b19-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Quick Cash Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 21,
+      "kind": "paragraph",
+      "text": "Accept deposit of up to 150 notes each time",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b21",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b19-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Quick Cash Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 22,
+      "kind": "paragraph",
+      "text": "Make deposits with ATM Card/Credit Card or by keying in account number",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b22",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b19-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Quick Cash Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 23,
+      "kind": "paragraph",
+      "text": "Funds can be deposited into the Hang Seng Bank or HSBC Hong Kong dollar savings/ current deposit account under the customer's name or used to pay credit card accounts",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b23",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b19-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Quick Cash Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 24,
+      "kind": "list",
+      "text": "Upon acceptance by the banking system ：\n- Cash is credited to the savings/current account instantly\n- Cash deposited to the credit card account will be credited on the next working day",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b24",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b19-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Quick Cash Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 25,
+      "kind": "heading",
+      "text": "Important notes",
+      "heading_level": 3,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b25",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b25-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Important notes"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 26,
+      "kind": "note",
+      "text": "DO NOT deposit notes with any one of the following:\n- Coins\n- Clips/staples\n- Rubber bands",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b26",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b25-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Important notes"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 27,
+      "kind": "note",
+      "text": "DO NOT deposit notes with any one of the following\n硬幣\nCoins\n文件夾/釘書針\nClips/Staples\n橡皮圈\nRubber bands\n摺疊紙幣\nFolded notes\n每日存入鈔票上限：\nDaily Maximum Cash Deposit Amount :",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The small Chinese sentence in the red banner is not reliably legible.",
+        "Each of the four illustrated prohibited items has a red cross symbol.",
+        "The daily maximum cash deposit amount details continue on physical PDF page 2."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b27",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b25-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Important notes"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 28,
+      "kind": "remark",
+      "text": "1 of 5\n28/11/2026, 6:43 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b28",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b25-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Important notes"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 1,
+      "kind": "remark",
+      "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed URL is truncated."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b1",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b25-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Important notes"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 2,
+      "kind": "note",
+      "text": "- Folded notes",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b2",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b25-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Important notes"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 3,
+      "kind": "note",
+      "text": "• HK$100,000 (per ATM Card / Credit Card) and\n• HK$100,000 (per account number directly keyed in)",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [
+        "The small Chinese text alongside these amounts is not reliably legible."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b3",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b25-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "Important notes"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 4,
+      "kind": "heading",
+      "text": "How to use the Quick Cash Deposit Machine?",
+      "heading_level": 3,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 5,
+      "kind": "heading",
+      "text": "By Hang Seng/ HSBC ATM Card/ Credit Card",
+      "heading_level": 4,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b5",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b5-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By Hang Seng/ HSBC ATM Card/ Credit Card"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 6,
+      "kind": "procedure",
+      "text": "1.Insert Card\n2.Remove Card",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b6",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b5-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By Hang Seng/ HSBC ATM Card/ Credit Card"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 7,
+      "kind": "paragraph",
+      "text": "Please take CARD to proceed\n請取回卡 並繼續操作",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b7",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b5-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By Hang Seng/ HSBC ATM Card/ Credit Card"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 8,
+      "kind": "procedure",
+      "text": "3.Select deposit account",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b8",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b5-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By Hang Seng/ HSBC ATM Card/ Credit Card"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 9,
+      "kind": "table",
+      "text": "Please select\naccount to be deposited",
+      "heading_level": null,
+      "table": {
+        "rows": 3,
+        "columns": 2,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "002-339***-001"
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "118-262***-833"
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The bottom blank row is only partially shown in the screen illustration."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b9",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b5-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By Hang Seng/ HSBC ATM Card/ Credit Card"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 10,
+      "kind": "paragraph",
+      "text": "OR",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b10",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b5-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By Hang Seng/ HSBC ATM Card/ Credit Card"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 11,
+      "kind": "heading",
+      "text": "By keying in Hang Seng/ HSBC account number",
+      "heading_level": 4,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 12,
+      "kind": "procedure",
+      "text": "1.Press \"ENTER\"\n2.Select language",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b12",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 13,
+      "kind": "table",
+      "text": "Please select language\n請選擇語言",
+      "heading_level": null,
+      "table": {
+        "rows": 3,
+        "columns": 2,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "English"
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "繁體"
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b13",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 14,
+      "kind": "procedure",
+      "text": "3.Key in account number and press “ENTER”",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b14",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 15,
+      "kind": "paragraph",
+      "text": "Please enter bank or credit card account of\nHSBC / Hang Seng",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b15",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 16,
+      "kind": "list",
+      "text": "Press CANCEL to terminate the transaction\nPress CLEAR to correct\nPress ENTER to confirm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b16",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 17,
+      "kind": "table",
+      "text": "",
+      "heading_level": null,
+      "table": {
+        "rows": 4,
+        "columns": 4,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "7"
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "8"
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "9"
+          },
+          {
+            "row": 0,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Cancel\n取消"
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "4"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "6"
+          },
+          {
+            "row": 1,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Clear\n更正"
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "1"
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "3"
+          },
+          {
+            "row": 2,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Enter\n輸入"
+          },
+          {
+            "row": 3,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "0"
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The illustrated hand obscures the middle-column keypad labels below 8; empty transcription cells at those positions do not establish blank keys.",
+        "Small Chinese keypad labels are difficult to distinguish at the supplied resolution."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b17",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 18,
+      "kind": "procedure",
+      "text": "4.Insert notes into the slot when the green light is on",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b18",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 19,
+      "kind": "paragraph",
+      "text": "Deposit Account Number: 002-339***-001\nPlease unfold and insert your note(s)\nvertically into the slot",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b19",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 20,
+      "kind": "note",
+      "text": "Please DO NOT deposit notes with any one of the following:\n× Coins\n× Clips\n× Staples\n× Rubber bands\n× Advice slip\n× Folded notes",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b20",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 21,
+      "kind": "paragraph",
+      "text": "Up to\n150 notes\neach time\n$20",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "Additional tiny text on the machine screen within the illustration is not reliably legible."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b21",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 22,
+      "kind": "remark",
+      "text": "2 of 5\n28/11/2026, 6:43 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b22",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 1,
+      "kind": "remark",
+      "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed URL is truncated."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b1",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 2,
+      "kind": "procedure",
+      "text": "5.Check the deposit amount and press “CONFIRM”",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b2",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 3,
+      "kind": "paragraph",
+      "text": "You have deposited the following amount\nPlease press CONFIRM to confirm the transaction Or press MORE NOTES\nto continue to insert notes or press CANCEL to cancel it\nDeposit Account Number: 002-339***-001",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b3",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 4,
+      "kind": "table",
+      "text": "No. of notes accepted",
+      "heading_level": null,
+      "table": {
+        "rows": 5,
+        "columns": 5,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "HKD 1000"
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "x"
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "0"
+          },
+          {
+            "row": 0,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "="
+          },
+          {
+            "row": 0,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "0"
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "HKD 500"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "x"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "0"
+          },
+          {
+            "row": 1,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "="
+          },
+          {
+            "row": 1,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "0"
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "HKD 100"
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "x"
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "0"
+          },
+          {
+            "row": 2,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "="
+          },
+          {
+            "row": 2,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "0"
+          },
+          {
+            "row": 3,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "HKD 50"
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "x"
+          },
+          {
+            "row": 3,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "0"
+          },
+          {
+            "row": 3,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "="
+          },
+          {
+            "row": 3,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "0"
+          },
+          {
+            "row": 4,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "HKD 20"
+          },
+          {
+            "row": 4,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "x"
+          },
+          {
+            "row": 4,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "1"
+          },
+          {
+            "row": 4,
+            "column": 3,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "="
+          },
+          {
+            "row": 4,
+            "column": 4,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "20"
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b4",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 5,
+      "kind": "paragraph",
+      "text": "MORE NOTES\nTotal: HKD 20\nCONFIRM",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b5",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 6,
+      "kind": "procedure",
+      "text": "6.Transaction completed. Please take customer advice slip.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b6",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "heading_path": [
+        "Quick Cash/Cheque Deposit Machines",
+        "CDM user guide",
+        "How to use the Quick Cash Deposit Machine?",
+        "By keying in Hang Seng/ HSBC account number"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b8-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p1-b18-section",
+        "quick_cash_cdm_guide-f4ae8d4dec11-p2-b4-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 7,
+      "kind": "heading",
+      "text": "CQM user guide",
+      "heading_level": 1,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section",
+      "heading_path": [
+        "CQM user guide"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 3,
+      "order": 8,
+      "kind": "heading",
+      "text": "Quick Cheque Deposit Machine - a fast and easy self-service",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b8",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b8-section",
+      "heading_path": [
+        "CQM user guide",
+        "Quick Cheque Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 9,
+      "kind": "paragraph",
+      "text": "Deposit Hong Kong Dollar Cheques, Gift Cheques and Cashier’s Orders",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b9",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b8-section",
+      "heading_path": [
+        "CQM user guide",
+        "Quick Cheque Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 10,
+      "kind": "paragraph",
+      "text": "Accept deposit of up to 30 cheques each time",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b10",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b8-section",
+      "heading_path": [
+        "CQM user guide",
+        "Quick Cheque Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 11,
+      "kind": "paragraph",
+      "text": "Make deposits with ATM Card/Credit Card or by keying in account number",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b11",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b8-section",
+      "heading_path": [
+        "CQM user guide",
+        "Quick Cheque Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 12,
+      "kind": "paragraph",
+      "text": "Deposit cheque to HKD savings/current account or make payment for Hang Seng Credit Card",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b12",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b8-section",
+      "heading_path": [
+        "CQM user guide",
+        "Quick Cheque Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 13,
+      "kind": "paragraph",
+      "text": "The cheque clearing time is the same as cheque deposited at branch counter*",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [
+        "*"
+      ],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b13",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b8-section",
+      "heading_path": [
+        "CQM user guide",
+        "Quick Cheque Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 14,
+      "kind": "paragraph",
+      "text": "Print customer advice slip with cheque image",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b14",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b8-section",
+      "heading_path": [
+        "CQM user guide",
+        "Quick Cheque Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 15,
+      "kind": "paragraph",
+      "text": "Input customer reference and have it printed on customer advice slip and statement",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b15",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b8-section",
+      "heading_path": [
+        "CQM user guide",
+        "Quick Cheque Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 16,
+      "kind": "note",
+      "text": "* Cheque deposit made after cut-off time will be processed on the next business day",
+      "heading_level": null,
+      "table": null,
+      "note_marker": "*",
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b16",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b8-section",
+      "heading_path": [
+        "CQM user guide",
+        "Quick Cheque Deposit Machine - a fast and easy self-service"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 17,
+      "kind": "heading",
+      "text": "Important notes",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b17",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b17-section",
+      "heading_path": [
+        "CQM user guide",
+        "Important notes"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 18,
+      "kind": "paragraph",
+      "text": "DO NOT deposit cheques with any one of the following:",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b18",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b17-section",
+      "heading_path": [
+        "CQM user guide",
+        "Important notes"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 19,
+      "kind": "list",
+      "text": "- Clips/staples\n- Rubber bands\n- Folded cheques\n- Perforated cheques",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b19",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b17-section",
+      "heading_path": [
+        "CQM user guide",
+        "Important notes"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 20,
+      "kind": "remark",
+      "text": "Clips/staples\nRubber bands\nFolded cheques\nPerforated cheques",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "These labels are repeated beneath illustrations, each marked with a red cross."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b20",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b17-section",
+      "heading_path": [
+        "CQM user guide",
+        "Important notes"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 21,
+      "kind": "heading",
+      "text": "How to use the Quick Cheque Deposit Machine?",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 22,
+      "kind": "paragraph",
+      "text": "By Hang Seng ATM Card/ Credit Card",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b22",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 23,
+      "kind": "paragraph",
+      "text": "OR",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b23",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 24,
+      "kind": "paragraph",
+      "text": "By keying in Hang Seng account number",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b24",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 25,
+      "kind": "procedure",
+      "text": "1.Insert Card",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b25",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 26,
+      "kind": "procedure",
+      "text": "1.Press \"ENTER\"",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b26",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 27,
+      "kind": "remark",
+      "text": "3 of 5\n28/11/2026, 6:43 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b27",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 1,
+      "kind": "remark",
+      "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The printed URL is truncated."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b1",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 2,
+      "kind": "procedure",
+      "text": "2.Remove Card",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b2",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 3,
+      "kind": "paragraph",
+      "text": "Please collect your card and proceed.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b3",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 4,
+      "kind": "procedure",
+      "text": "2.Select language",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b4",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 5,
+      "kind": "paragraph",
+      "text": "Please select language\n請選擇語言\nEnglish\n中文",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b5",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 6,
+      "kind": "procedure",
+      "text": "3.Select deposit account",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b6",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 7,
+      "kind": "paragraph",
+      "text": "Please select the account to be credited:\nCredit card (payment)\n000-0-000000\n111-1-111111\nX Cancel",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b7",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 8,
+      "kind": "procedure",
+      "text": "3.Key in deposit account number and press “CONFIRM”",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b8",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 9,
+      "kind": "paragraph",
+      "text": "Please enter the account number:\nX Cancel\nClear\n✓ Confirm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The small symbol preceding “Clear” is not clearly legible. The account-number entry field is blank."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b9",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 10,
+      "kind": "table",
+      "text": "",
+      "heading_level": null,
+      "table": {
+        "rows": 4,
+        "columns": 3,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "7"
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "8"
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "9"
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "4"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "5"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "6"
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "1"
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "2"
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "3"
+          },
+          {
+            "row": 3,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "0"
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "00"
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b10",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 11,
+      "kind": "procedure",
+      "text": "4.Key in the total deposit amount",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b11",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 12,
+      "kind": "paragraph",
+      "text": "Please enter the total deposit amount:\nHKD\nAccount number\n000-0-000000\nX Cancel\nClear\n✓ Confirm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The small symbol preceding “Clear” is not clearly legible. The total-deposit-amount entry field is blank."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b12",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 13,
+      "kind": "table",
+      "text": "",
+      "heading_level": null,
+      "table": {
+        "rows": 4,
+        "columns": 3,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "7"
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "8"
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "9"
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "4"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "5"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "6"
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "1"
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "2"
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "3"
+          },
+          {
+            "row": 3,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "0"
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "."
+          },
+          {
+            "row": 3,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "00"
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b13",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 14,
+      "kind": "procedure",
+      "text": "5.Insert cheque(s) into the slot",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b14",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 15,
+      "kind": "paragraph",
+      "text": "Please insert cheque(s),\nyour cheque(s) will be processed today.\n(Insert up to 30 cheques each time)\nAccount Name: CHAN TAI MAN\nAccount Number: 200-000024-001\nAmount: HKD 1,523.78\nCustomer Reference: 012345678\nX Cancel",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The small example account details are low-resolution; the account number, amount and customer reference readings are uncertain.",
+        "Very small text on the illustrated machine is not clearly legible."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b15",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 16,
+      "kind": "procedure",
+      "text": "6.Check the total cheque deposit amount and select the type of customer advice slip",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b16",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 17,
+      "kind": "paragraph",
+      "text": "Cheque deposit summary\nYour transaction has been accepted.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b17",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 18,
+      "kind": "table",
+      "text": "",
+      "heading_level": null,
+      "table": {
+        "rows": 4,
+        "columns": 2,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Account number:"
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "000-0-000000"
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Number of cheque(s):"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "1"
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Customer reference:"
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "T"
+          },
+          {
+            "row": 3,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Total deposit amount:"
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "3.00"
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b18",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 19,
+      "kind": "paragraph",
+      "text": "Please select an advice.\nPrint advice\n(with cheque image)\nPrint advice\n(without cheque image)\nExit without advice",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b19",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 4,
+      "order": 20,
+      "kind": "remark",
+      "text": "4 of 5\n28/11/2026, 6:43 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b20",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 5,
+      "order": 0,
+      "kind": "paragraph",
+      "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [
+        "The URL is visibly truncated in the printed page header."
+      ],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b0",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 5,
+      "order": 1,
+      "kind": "procedure",
+      "text": "7.Transaction completed. Please take customer advice slip.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b1",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 5,
+      "order": 2,
+      "kind": "paragraph",
+      "text": "Find your nearest CDM / CQM, please click here for the addresses.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b2",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "heading_path": [
+        "CQM user guide",
+        "How to use the Quick Cheque Deposit Machine?"
+      ],
+      "section_ancestor_ids": [
+        "quick_cash_cdm_guide-f4ae8d4dec11-p3-b7-section"
+      ]
+    },
+    {
+      "page": 5,
+      "order": 3,
+      "kind": "heading",
+      "text": "Useful Information",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b3",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b3-section",
+      "heading_path": [
+        "Useful Information"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 4,
+      "kind": "paragraph",
+      "text": "Self Service Terminal System Maintenance Schedule",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b4",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b3-section",
+      "heading_path": [
+        "Useful Information"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 5,
+      "kind": "heading",
+      "text": "Contact Us",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b5",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b5-section",
+      "heading_path": [
+        "Contact Us"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 6,
+      "kind": "paragraph",
+      "text": "Visit our branches",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b6",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b5-section",
+      "heading_path": [
+        "Contact Us"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 7,
+      "kind": "list",
+      "text": "About Hang Seng\nHang Seng Subsidiaries\nContact Us\nCareers\nSite Map\nImportant Documents\nImportant Notices\nRegulatory Disclosures\nOnline Terms & Conditions\nPrivacy",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b7",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b5-section",
+      "heading_path": [
+        "Contact Us"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 8,
+      "kind": "list",
+      "text": "Security Information Centre\nService Charges\nRates Information\nSystem Maintenance Schedule",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b8",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b5-section",
+      "heading_path": [
+        "Contact Us"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 9,
+      "kind": "heading",
+      "text": "Manage your finances on the go",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b9",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b9-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 10,
+      "kind": "list",
+      "text": "Download on the\nApp Store\n\nGET IT ON\nGoogle Play\n\nDownload for\nAPK File",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b10",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b9-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 11,
+      "kind": "paragraph",
+      "text": "© Hang Seng Bank Limited\nThis website is intended for Hong Kong customers. Cross-border disclaimer",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b11",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b9-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 5,
+      "order": 12,
+      "kind": "paragraph",
+      "text": "5 of 5\n28/11/2026, 6:43 pm",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b12",
+      "section_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b9-section",
+      "heading_path": [
+        "Manage your finances on the go"
+      ],
+      "section_ancestor_ids": []
+    }
+  ]
+}

@@ -23,7 +23,7 @@ def trace_turn(function):
         token = turn_id.set(uuid4().hex)
         try:
             log_event("turn_started", question=kwargs.get("question", args[1] if len(args) > 1 else None),
-                      retry=kwargs.get("retry", False), more=kwargs.get("more", False))
+                      retry=kwargs.get("retry", False))
             reply = function(*args, **kwargs)
             log_event("turn_finished", status=reply.get("status"), message=reply.get("content"))
             return reply

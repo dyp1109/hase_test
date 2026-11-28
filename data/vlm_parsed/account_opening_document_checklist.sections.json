@@ -1,0 +1,1696 @@
+{
+  "document_id": "account_opening_document_checklist-ced4af4f8470",
+  "sections": [
+    {
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b0-preamble",
+      "heading_id": null,
+      "title": "Preamble",
+      "level": 1,
+      "path": [
+        "Preamble"
+      ],
+      "ancestor_ids": [],
+      "block_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b0"
+      ],
+      "pages": [
+        1
+      ],
+      "review_required": false
+    },
+    {
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b1-section",
+      "heading_id": "account_opening_document_checklist-ced4af4f8470-p1-b1",
+      "title": "Application channel for Opening Personal Account",
+      "level": 1,
+      "path": [
+        "Application channel for Opening Personal Account"
+      ],
+      "ancestor_ids": [],
+      "block_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b1",
+        "account_opening_document_checklist-ced4af4f8470-p1-b2",
+        "account_opening_document_checklist-ced4af4f8470-p1-b3",
+        "account_opening_document_checklist-ced4af4f8470-p1-b4",
+        "account_opening_document_checklist-ced4af4f8470-p1-b5"
+      ],
+      "pages": [
+        1
+      ],
+      "review_required": false
+    },
+    {
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "heading_id": "account_opening_document_checklist-ced4af4f8470-p1-b6",
+      "title": "Documents and Information Required",
+      "level": 1,
+      "path": [
+        "Documents and Information Required"
+      ],
+      "ancestor_ids": [],
+      "block_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6",
+        "account_opening_document_checklist-ced4af4f8470-p1-b7",
+        "account_opening_document_checklist-ced4af4f8470-p1-b8"
+      ],
+      "pages": [
+        1
+      ],
+      "review_required": true
+    },
+    {
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b9-section",
+      "heading_id": "account_opening_document_checklist-ced4af4f8470-p1-b9",
+      "title": "I. Identification proof",
+      "level": 2,
+      "path": [
+        "Documents and Information Required",
+        "I. Identification proof"
+      ],
+      "ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section"
+      ],
+      "block_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b9",
+        "account_opening_document_checklist-ced4af4f8470-p1-b10",
+        "account_opening_document_checklist-ced4af4f8470-p1-b11",
+        "account_opening_document_checklist-ced4af4f8470-p1-b12",
+        "account_opening_document_checklist-ced4af4f8470-p2-b0"
+      ],
+      "pages": [
+        1,
+        2
+      ],
+      "review_required": true
+    },
+    {
+      "id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "heading_id": "account_opening_document_checklist-ced4af4f8470-p2-b1",
+      "title": "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:",
+      "level": 2,
+      "path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:"
+      ],
+      "ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section"
+      ],
+      "block_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p2-b1",
+        "account_opening_document_checklist-ced4af4f8470-p2-b2",
+        "account_opening_document_checklist-ced4af4f8470-p2-b3",
+        "account_opening_document_checklist-ced4af4f8470-p2-b4",
+        "account_opening_document_checklist-ced4af4f8470-p3-b0"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "review_required": true
+    },
+    {
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b1-section",
+      "heading_id": "account_opening_document_checklist-ced4af4f8470-p3-b1",
+      "title": "Remarks:",
+      "level": 3,
+      "path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:",
+        "Remarks:"
+      ],
+      "ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+        "account_opening_document_checklist-ced4af4f8470-p2-b1-section"
+      ],
+      "block_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p3-b1",
+        "account_opening_document_checklist-ced4af4f8470-p3-b2",
+        "account_opening_document_checklist-ced4af4f8470-p3-b3",
+        "account_opening_document_checklist-ced4af4f8470-p3-b4",
+        "account_opening_document_checklist-ced4af4f8470-p3-b5",
+        "account_opening_document_checklist-ced4af4f8470-p3-b6"
+      ],
+      "pages": [
+        3
+      ],
+      "review_required": true
+    },
+    {
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b7-section",
+      "heading_id": "account_opening_document_checklist-ced4af4f8470-p3-b7",
+      "title": "III. Others",
+      "level": 1,
+      "path": [
+        "III. Others"
+      ],
+      "ancestor_ids": [],
+      "block_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p3-b7",
+        "account_opening_document_checklist-ced4af4f8470-p3-b8",
+        "account_opening_document_checklist-ced4af4f8470-p3-b9",
+        "account_opening_document_checklist-ced4af4f8470-p3-b10",
+        "account_opening_document_checklist-ced4af4f8470-p3-b11",
+        "account_opening_document_checklist-ced4af4f8470-p3-b12"
+      ],
+      "pages": [
+        3
+      ],
+      "review_required": true
+    }
+  ],
+  "blocks": [
+    {
+      "page": 1,
+      "order": 0,
+      "kind": "paragraph",
+      "text": "恒生銀行\nHANG SENG BANK",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b0",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b0-preamble",
+      "heading_path": [
+        "Preamble"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 1,
+      "kind": "heading",
+      "text": "Application channel for Opening Personal Account",
+      "heading_level": 1,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b1",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b1-section",
+      "heading_path": [
+        "Application channel for Opening Personal Account"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 2,
+      "kind": "list",
+      "text": "• Use Hang Seng Mobile App (for people meet below requirements);",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b2",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b1-section",
+      "heading_path": [
+        "Application channel for Opening Personal Account"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 3,
+      "kind": "table",
+      "text": "",
+      "heading_level": null,
+      "table": {
+        "rows": 2,
+        "columns": 2,
+        "header_rows": [
+          0
+        ],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Hong Kong residents"
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Mainland China residents"
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "• Aged 18 or above;\n• Currently in Hong Kong;\n• Have a residential address in Hong Kong; and\n• Holding a valid HKID"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "• Aged 18 or above;\n• Currently in Hong Kong;\n• Have a residential address in Mainland China; and\n• Holding a valid Exit-Entry Permit for Travelling to and from Hong Kong and Macau (\"Exit-Entry Permit\")\n• Holding a valid Exit-Entry Record"
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b3",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b1-section",
+      "heading_path": [
+        "Application channel for Opening Personal Account"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 4,
+      "kind": "paragraph",
+      "text": "or",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b4",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b1-section",
+      "heading_path": [
+        "Application channel for Opening Personal Account"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 5,
+      "kind": "list",
+      "text": "• Visit any of our branches in Hong Kong (or designed branches in Mainland China)",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b5",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b1-section",
+      "heading_path": [
+        "Application channel for Opening Personal Account"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 6,
+      "kind": "heading",
+      "text": "Documents and Information Required",
+      "heading_level": 1,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b6",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "heading_path": [
+        "Documents and Information Required"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 7,
+      "kind": "paragraph",
+      "text": "Please prepare the original copy of the following documents and Mobile phone (require mobile telecommunication service to receive “One-Time Password” via SMS) for account application. The collection of the following document(s) and/or information enables us to understand each of the relationship that we build and is part of our due diligence process. In accordance with regulatory requirements and the HSBC Group policy, three types of document(s) and/or information may be required:",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b7",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "heading_path": [
+        "Documents and Information Required"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 8,
+      "kind": "list",
+      "text": "• Section I. Identification proof(s) for the purpose of verifying customer’s identity\n• Section II. Residential address proof for the purpose of verifying customer’s address (if applicable)\n• Section III. Others (e.g. employment information, purpose of account) for the purpose of having a fuller understanding of our customers",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b8",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "heading_path": [
+        "Documents and Information Required"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 1,
+      "order": 9,
+      "kind": "heading",
+      "text": "I. Identification proof",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b9",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b9-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "I. Identification proof"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 10,
+      "kind": "table",
+      "text": "",
+      "heading_level": null,
+      "table": {
+        "rows": 3,
+        "columns": 3,
+        "header_rows": [
+          0
+        ],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Type of identification proof"
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Remote via Hang Seng Mobile App"
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Via other channels"
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Hong Kong Residents\nHong Kong Identity Card or Certificate of Exemption issued by Hong Kong Government"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔\nAvailable for Hong Kong new smart identity card (introduced in Nov 2018)"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔"
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Mainland China Residents\n• Exit-Entry Permit for Travelling to and from Hong Kong and Macau / Exit-Entry Permit for Travelling to and from Hong Kong and Macau for Official Purposes, and\n• PRC Identity Card / Temporary PRC Identity Card"
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔\nAvailable for Exit-Entry Permit holders physically in Hong Kong"
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔"
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b10",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b9-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "I. Identification proof"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 11,
+      "kind": "remark",
+      "text": "Member HSBC Group",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b11",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b9-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "I. Identification proof"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section"
+      ]
+    },
+    {
+      "page": 1,
+      "order": 12,
+      "kind": "remark",
+      "text": "PUBLIC",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p1-b12",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b9-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "I. Identification proof"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 0,
+      "kind": "table",
+      "text": "",
+      "heading_level": null,
+      "table": {
+        "rows": 4,
+        "columns": 3,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Macau SAR Residents\n• Macau Identity card, and\n• Landing slip issued by Hong Kong Immigration Department or Macau SAR Residents Visit Permit to Hong Kong SAR"
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔"
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Other Countries / Regions\nValid passport or Seaman's Identity Book with valid record of entry to Hong Kong"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔"
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 3,
+            "text": "Other required documents (application via branches only)"
+          },
+          {
+            "row": 3,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 3,
+            "text": "• Valid non-US passport (for non-Hong Kong Permanent Residents activating US securities services)\n• Landing slip issued by Hong Kong Immigration Department (for non-Hong Kong residents’ application of insurance related services only)"
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p2-b0",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p1-b9-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "I. Identification proof"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 1,
+      "kind": "heading",
+      "text": "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:",
+      "heading_level": 2,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p2-b1",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 2,
+      "kind": "table",
+      "text": "",
+      "heading_level": null,
+      "table": {
+        "rows": 12,
+        "columns": 3,
+        "header_rows": [
+          0
+        ],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Document type"
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Printed electronic documents ( a )"
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "1"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "A recent utility bill issued within the last 3 months"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔"
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "2"
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Phone (including mobile phone), internet service or subscription television statement issued within the last 3 months"
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔"
+          },
+          {
+            "row": 3,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "3"
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "Recent correspondence from a Hong Kong or offshore Government department or agency (e.g. tax demand note or Government rates demand note) issued within the last 3 months"
+          },
+          {
+            "row": 3,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔"
+          },
+          {
+            "row": 4,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "4"
+          },
+          {
+            "row": 4,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "A statement or an advice issued by a bank, a licensed corporation or an insurance company within the last 3 months"
+          },
+          {
+            "row": 4,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔"
+          },
+          {
+            "row": 5,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "5"
+          },
+          {
+            "row": 5,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "A letter issued by a Hong Kong university or college within the last 12 months (e.g. Notice of tuition fee or letter of admission) that confirms residence at a stated address"
+          },
+          {
+            "row": 5,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔"
+          },
+          {
+            "row": 6,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "6"
+          },
+          {
+            "row": 6,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "A letter issued by an immediate family member within the last 3 months confirming that you live at that address in Hong Kong, setting out the relationship between you and the immediate family member, together with evidence that the immediate family member resides at the same address (for persons such as students and housewives who are unable to provide proof of address of their own name)"
+          },
+          {
+            "row": 6,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔"
+          },
+          {
+            "row": 7,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "7"
+          },
+          {
+            "row": 7,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "For Mainland China Residents, a current and valid Household Register or Residence Permit issued by Public Security Bureaus\nRelevant documents can be retrieved by logging into the “National Government Service Platform” under “WeChat mini program”."
+          },
+          {
+            "row": 7,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "✔"
+          },
+          {
+            "row": 8,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "8"
+          },
+          {
+            "row": 8,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "A letter from a Hong Kong nursing or residential home for the elderly or disabled issued within the last 3 months confirming the residence of you"
+          },
+          {
+            "row": 8,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 9,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "9"
+          },
+          {
+            "row": 9,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "A Hong Kong tenancy agreement which has been duly signed stamped by the Inland Revenue Department issued within the last 24 months"
+          },
+          {
+            "row": 9,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 10,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "10"
+          },
+          {
+            "row": 10,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "A Lawyer’s confirmation of property purchase, or legal document recognizing title to property issued within the last 3 months"
+          },
+          {
+            "row": 10,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 11,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "11"
+          },
+          {
+            "row": 11,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "A letter from a Hong Kong employer issued within the last 3 months together with proof of employment that confirms residence at a stated address in Hong Kong"
+          },
+          {
+            "row": 11,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [
+        "a"
+      ],
+      "continued": false,
+      "uncertainties": [
+        "The header contains note marker ( a ), but no corresponding note text is visible on the supplied pages."
+      ],
+      "id": "account_opening_document_checklist-ced4af4f8470-p2-b2",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 3,
+      "kind": "remark",
+      "text": "Member HSBC Group",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p2-b3",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section"
+      ]
+    },
+    {
+      "page": 2,
+      "order": 4,
+      "kind": "remark",
+      "text": "PUBLIC",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p2-b4",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 0,
+      "kind": "table",
+      "text": "",
+      "heading_level": null,
+      "table": {
+        "rows": 4,
+        "columns": 3,
+        "header_rows": [],
+        "cells": [
+          {
+            "row": 0,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "12"
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "A current Hong Kong domestic helper employment contract stamped by an appropriate Consulate issued within the last 24 months and a copy of your visa within validity date"
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "13"
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "For non-Hong Kong residents, a valid government-issued photographic driving license or national identity card containing the current residential address or bank statements issued by a bank"
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "14"
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "An acknowledgement of receipt duly signed by you in response to a letter sent by our bank within the last 3 months to the address provided by you"
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          },
+          {
+            "row": 3,
+            "column": 0,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "15"
+          },
+          {
+            "row": 3,
+            "column": 1,
+            "row_span": 1,
+            "column_span": 1,
+            "text": "A record of a visit to the residential address by our bank officer within the last 3 months"
+          },
+          {
+            "row": 3,
+            "column": 2,
+            "row_span": 1,
+            "column_span": 1,
+            "text": ""
+          }
+        ]
+      },
+      "note_marker": null,
+      "note_refs": [],
+      "continued": true,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b0",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 1,
+      "kind": "heading",
+      "text": "Remarks:",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b1",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p3-b1-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:",
+        "Remarks:"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+        "account_opening_document_checklist-ced4af4f8470-p2-b1-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 2,
+      "kind": "remark",
+      "text": "a) We accept a printout of item 1-6 electronic document (electronic statement / notification) stated above as the address proof. However, you are required to sign on the said document to declare that such printout is a true electronic copy.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": "a)",
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b2",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p3-b1-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:",
+        "Remarks:"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+        "account_opening_document_checklist-ced4af4f8470-p2-b1-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 3,
+      "kind": "remark",
+      "text": "b) If your address proof is not in English or Chinese, a certified translation by a professional third party (e.g. lawyers, notaries, actuaries, CPA, persons or institutions who provide company secretarial service, consulates) should be provided.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": "b)",
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b3",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p3-b1-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:",
+        "Remarks:"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+        "account_opening_document_checklist-ced4af4f8470-p2-b1-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 4,
+      "kind": "remark",
+      "text": "c) Address proof with a \"c/o company address\", \"c/o personal address\", commercial address or PO box is not acceptable.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": "c)",
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b4",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p3-b1-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:",
+        "Remarks:"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+        "account_opening_document_checklist-ced4af4f8470-p2-b1-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 5,
+      "kind": "remark",
+      "text": "d) Address printed on envelopes is not acceptable.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": "d)",
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b5",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p3-b1-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:",
+        "Remarks:"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+        "account_opening_document_checklist-ced4af4f8470-p2-b1-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 6,
+      "kind": "remark",
+      "text": "e) Personal account(s) should only be used for personal banking services only. If you have any commercial purpose, please contact our Hang Seng 24-hour Business Partner Direct hotline 2198 8000 / visit one of our Business Banking Centers to further understand business account opening procedures.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": "e)",
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b6",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p3-b1-section",
+      "heading_path": [
+        "Documents and Information Required",
+        "II. Residential address proof with bearing your name (for application of accounts with investment elements only), for example:",
+        "Remarks:"
+      ],
+      "section_ancestor_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+        "account_opening_document_checklist-ced4af4f8470-p2-b1-section"
+      ]
+    },
+    {
+      "page": 3,
+      "order": 7,
+      "kind": "heading",
+      "text": "III. Others",
+      "heading_level": 1,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b7",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p3-b7-section",
+      "heading_path": [
+        "III. Others"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 3,
+      "order": 8,
+      "kind": "paragraph",
+      "text": "We may also ask you to provide the following information where appropriate:",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b8",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p3-b7-section",
+      "heading_path": [
+        "III. Others"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 3,
+      "order": 9,
+      "kind": "list",
+      "text": "• Employment information including occupation, employer/business and monthly salary\n• If applicant is student: Proof of student status such as a letter from a Hong Kong university/college or student card\n• Purpose of account\n• Reasons for setting up account in Hong Kong\n• Initial and ongoing sources of wealth and/or income\n• Level of activity anticipated in terms of transaction amount and number of transactions\n• Source and description of account opening fund\n• Types of banking services to be used\n• Jurisdiction of Residence (that is the place where the applicant is liable to taxation by reason of residence) and Taxpayer Identification Number or its Functional Equivalent (TIN)\n• All residential address(es) held within 1 year",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b9",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p3-b7-section",
+      "heading_path": [
+        "III. Others"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 3,
+      "order": 10,
+      "kind": "paragraph",
+      "text": "The above list may not be comprehensive and we may request you for other documents or information not contained in the list for account opening. We may also need to take a copy of your identification document and address proof if considered as appropriate. If you are not able to provide such document or information, your application may be delayed or rejected. If you have any questions about the list, or about our account opening procedures, please call our customer services hotline at 2822 0228 or visit any of our branches for enquiries.",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b10",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p3-b7-section",
+      "heading_path": [
+        "III. Others"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 3,
+      "order": 11,
+      "kind": "paragraph",
+      "text": "Member HSBC Group",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b11",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p3-b7-section",
+      "heading_path": [
+        "III. Others"
+      ],
+      "section_ancestor_ids": []
+    },
+    {
+      "page": 3,
+      "order": 12,
+      "kind": "paragraph",
+      "text": "PUBLIC",
+      "heading_level": null,
+      "table": null,
+      "note_marker": null,
+      "note_refs": [],
+      "continued": false,
+      "uncertainties": [],
+      "id": "account_opening_document_checklist-ced4af4f8470-p3-b12",
+      "section_id": "account_opening_document_checklist-ced4af4f8470-p3-b7-section",
+      "heading_path": [
+        "III. Others"
+      ],
+      "section_ancestor_ids": []
+    }
+  ],
+  "table_groups": [
+    {
+      "block_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p1-b10",
+        "account_opening_document_checklist-ced4af4f8470-p2-b0"
+      ],
+      "header_source_id": "account_opening_document_checklist-ced4af4f8470-p1-b10",
+      "decisions": [
+        {
+          "previous_id": "account_opening_document_checklist-ced4af4f8470-p1-b10",
+          "current_id": "account_opening_document_checklist-ced4af4f8470-p2-b0",
+          "status": "continuation",
+          "inherit_headers": true,
+          "explanation": "The table at the top of physical PDF page 2 visibly continues the identification-proof table on physical PDF page 1: matching column boundaries and styling carry into further resident categories, with checkmarks in the same channel column. No new heading or column headers intervene. The missing headers are inherited from page 1; the full-width 'Other required documents (application via branches only)' rows remain within this continued table."
+        }
+      ]
+    },
+    {
+      "block_ids": [
+        "account_opening_document_checklist-ced4af4f8470-p2-b2",
+        "account_opening_document_checklist-ced4af4f8470-p3-b0"
+      ],
+      "header_source_id": "account_opening_document_checklist-ced4af4f8470-p2-b2",
+      "decisions": [
+        {
+          "previous_id": "account_opening_document_checklist-ced4af4f8470-p2-b2",
+          "current_id": "account_opening_document_checklist-ced4af4f8470-p3-b0",
+          "status": "continuation",
+          "inherit_headers": true,
+          "explanation": "On original PDF page 2, the residential address proof table ends with item 11; at the top of original PDF page 3, items 12–15 continue with the same aligned columns and green grid styling, without a new heading or repeated headers. The current table visibly inherits the previous table’s headers, including the blank first header cell. Blank third-column cells remain blank."
+        }
+      ]
+    }
+  ],
+  "note_links": [
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p1-b11",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“Member HSBC Group” is printed in the page footer. No explicit marker or supported contextual scope links it to the supplied section or target blocks.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p1-b12",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“PUBLIC” is printed in the page footer. No explicit marker or supported contextual scope links it to the supplied section or target blocks.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p2-b3",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“Member HSBC Group” is repeated in the page footer. No explicit marker or supported contextual scope links it to the supplied section or target blocks.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p2-b4",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“PUBLIC” is repeated in the page footer. No explicit marker or supported contextual scope links it to the supplied section or target blocks.",
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b2",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The note explicitly refers to \"item 1-6 electronic document (electronic statement / notification) stated above\". Those items are not supplied targets. The reference does not support applying this item-specific provision to the entire supplied section.",
+      "source_pages": [
+        1,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b3",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "linked",
+      "evidence": "\"If your address proof is not in English or Chinese\" establishes a conditional requirement for residential address proof within \"Documents and Information Required\". The supplied section includes \"Section II. Residential address proof for the purpose of verifying customer’s address (if applicable)\". This is a section-level condition limited to address proof, not a qualification of a particular sentence.",
+      "source_pages": [
+        1,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b4",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "linked",
+      "evidence": "\"Address proof with a \"c/o company address\", \"c/o personal address\", commercial address or PO box is not acceptable.\" governs residential address proof within the supplied section, which expressly includes Section II. Its contextual scope is address proof, not every document type or an individual sentence.",
+      "source_pages": [
+        1,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b5",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "linked",
+      "evidence": "\"Address printed on envelopes is not acceptable.\" establishes an address-proof restriction within the supplied section, which expressly includes Section II. The restriction has section-level contextual scope limited to address proof.",
+      "source_pages": [
+        1,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b6",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b6-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "linked",
+      "evidence": "\"Personal account(s) should only be used for personal banking services only.\" and the following commercial-purpose condition concern the personal-account application covered by \"Documents and Information Required\" generally. They do not identify a particular document, list item, or sentence.",
+      "source_pages": [
+        1,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p1-b11",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b9-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“Member HSBC Group” appears as a page footer. No explicit printed marker or supported contextual scope links it to the supplied identification-proof targets or section.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p1-b12",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p1-b9-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“PUBLIC” appears as a page footer. No explicit printed marker or supported contextual scope links it to the supplied identification-proof targets or section.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p2-b3",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“Member HSBC Group” is footer text; no printed marker or contextual condition supports a relationship to the supplied address-proof targets.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p2-b4",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“PUBLIC” is footer text; no printed marker or contextual condition supports a relationship to the supplied address-proof targets.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b2",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b2",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 0,
+      "column": 2,
+      "status": "linked",
+      "evidence": "The printed header “Printed electronic documents ( a )” explicitly references “a)”. The note states “item 1-6”; the ✔ printed for item 7 does not extend that stated range.",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b2",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b2",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 1,
+      "column": 2,
+      "status": "linked",
+      "evidence": "“We accept a printout of item 1-6 electronic document (electronic statement / notification) stated above as the address proof.” Item 1 has ✔ under “Printed electronic documents ( a )”. “However, you are required to sign on the said document to declare that such printout is a true electronic copy.”",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b2",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b2",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 2,
+      "column": 2,
+      "status": "linked",
+      "evidence": "“We accept a printout of item 1-6 electronic document (electronic statement / notification) stated above as the address proof.” Item 2 has ✔ under “Printed electronic documents ( a )”. “However, you are required to sign on the said document to declare that such printout is a true electronic copy.”",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b2",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b2",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 3,
+      "column": 2,
+      "status": "linked",
+      "evidence": "“We accept a printout of item 1-6 electronic document (electronic statement / notification) stated above as the address proof.” Item 3 has ✔ under “Printed electronic documents ( a )”. “However, you are required to sign on the said document to declare that such printout is a true electronic copy.”",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b2",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b2",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 4,
+      "column": 2,
+      "status": "linked",
+      "evidence": "“We accept a printout of item 1-6 electronic document (electronic statement / notification) stated above as the address proof.” Item 4 has ✔ under “Printed electronic documents ( a )”. “However, you are required to sign on the said document to declare that such printout is a true electronic copy.”",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b2",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b2",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 5,
+      "column": 2,
+      "status": "linked",
+      "evidence": "“We accept a printout of item 1-6 electronic document (electronic statement / notification) stated above as the address proof.” Item 5 has ✔ under “Printed electronic documents ( a )”. “However, you are required to sign on the said document to declare that such printout is a true electronic copy.”",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b2",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b2",
+      "scope": "cell",
+      "sentence_quote": null,
+      "row": 6,
+      "column": 2,
+      "status": "linked",
+      "evidence": "“We accept a printout of item 1-6 electronic document (electronic statement / notification) stated above as the address proof.” Item 6 has ✔ under “Printed electronic documents ( a )”. “However, you are required to sign on the said document to declare that such printout is a true electronic copy.”",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b3",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "linked",
+      "evidence": "“b) If your address proof is not in English or Chinese, a certified translation by a professional third party (e.g. lawyers, notaries, actuaries, CPA, persons or institutions who provide company secretarial service, consulates) should be provided.” This condition refers to address proof generally within the residential-address-proof Remarks, not to an individual item.",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b4",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "linked",
+      "evidence": "“c) Address proof with a \"c/o company address\", \"c/o personal address\", commercial address or PO box is not acceptable.” This restriction refers to address proof generally within the residential-address-proof Remarks, not to an individual item.",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b5",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "linked",
+      "evidence": "“d) Address printed on envelopes is not acceptable.” This restriction concerns acceptable address proof within the residential-address-proof Remarks, without identifying an individual item.",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p3-b6",
+      "target_id": "account_opening_document_checklist-ced4af4f8470-p2-b1-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“e) Personal account(s) should only be used for personal banking services only.” The note concerns personal-account use and business account opening procedures, rather than residential address proof. No printed reference or supported contextual scope connects it to a supplied target; placement under Remarks alone does not establish that relationship.",
+      "source_pages": [
+        2,
+        3
+      ]
+    }
+  ],
+  "unresolved_notes": [
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p1-b11",
+      "text": "Member HSBC Group",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p1-b12",
+      "text": "PUBLIC",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p2-b3",
+      "text": "Member HSBC Group",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "account_opening_document_checklist-ced4af4f8470-p2-b4",
+      "text": "PUBLIC",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    }
+  ]
+}

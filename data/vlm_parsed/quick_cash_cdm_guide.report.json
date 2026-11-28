@@ -1,0 +1,742 @@
+{
+  "source_filename": "quick_cash_cdm_guide.pdf",
+  "source_sha256": "f4ae8d4dec110abdfda417960e63d14d6dd114f518e4169c5b34562b3e52e721",
+  "model": "gpt-6.1-sol",
+  "prompt_version": "1",
+  "schema_version": "1",
+  "page_count": 5,
+  "accounted_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "unreadable_pages": [],
+  "blank_pages": [],
+  "section_count": 19,
+  "note_count": 16,
+  "unresolved_notes": [
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b1",
+      "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b4",
+      "text": "自助理財中心 Automated Banking Centre\n恒生歡迎你\nWelcome\nCash Deposit\nATM",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b26",
+      "text": "DO NOT deposit notes with any one of the following:\n- Coins\n- Clips/staples\n- Rubber bands",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b27",
+      "text": "DO NOT deposit notes with any one of the following\n硬幣\nCoins\n文件夾/釘書針\nClips/Staples\n橡皮圈\nRubber bands\n摺疊紙幣\nFolded notes\n每日存入鈔票上限：\nDaily Maximum Cash Deposit Amount :",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b28",
+      "text": "1 of 5\n28/11/2026, 6:43 pm",
+      "page": 1,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b1",
+      "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b2",
+      "text": "- Folded notes",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b3",
+      "text": "• HK$100,000 (per ATM Card / Credit Card) and\n• HK$100,000 (per account number directly keyed in)",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b22",
+      "text": "2 of 5\n28/11/2026, 6:43 pm",
+      "page": 2,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b1",
+      "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "page": 3,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b27",
+      "text": "3 of 5\n28/11/2026, 6:43 pm",
+      "page": 3,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b1",
+      "text": "Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...",
+      "page": 4,
+      "reason": "No accepted relationship; retain the original note for review"
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b20",
+      "text": "4 of 5\n28/11/2026, 6:43 pm",
+      "page": 4,
+      "reason": "No accepted relationship; retain the original note for review"
+    }
+  ],
+  "assembly_issues": [],
+  "verification_findings": [
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b10",
+      "kind": "other",
+      "explanation": "“OR” is positioned between the two alternative method headings and connects them. Its assignment to the “By Hang Seng/ HSBC ATM Card/ Credit Card” subsection incorrectly places the connector within only the card method; it belongs at the enclosing “How to use the Quick Cash Deposit Machine?” level.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b18",
+      "kind": "other",
+      "explanation": "Step “4.Insert notes into the slot when the green light is on” appears below both alternative columns as a shared step. Blocks p2-b18 through p2-b21, including its deposit-screen illustration and warning, are assigned exclusively to “By keying in Hang Seng/ HSBC account number”. The original layout supports their assignment to the enclosing “How to use the Quick Cash Deposit Machine?” section, applying after either method.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b20",
+      "kind": "note_scope",
+      "explanation": "The supplied link targets only the “By keying in Hang Seng/ HSBC account number” section. The warning is inside the illustration accompanying shared step 4, below both method columns, so that target improperly restricts its scope to the cardless method. The evidence supports association with the shared deposit step under “How to use the Quick Cash Deposit Machine?”, not exclusively with the account-number subsection.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b2",
+      "kind": "other",
+      "explanation": "Blocks p3-b2 through p3-b6 are assigned exclusively to “By keying in Hang Seng/ HSBC account number”. The original layout merges the two alternative entry methods into common cash-deposit steps; steps 5 and 6 and the accompanying confirmation screen apply to both methods, not only the keyed-account-number branch.",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b20",
+      "kind": "note_scope",
+      "explanation": "The supplied note link targets only the “By keying in Hang Seng/ HSBC account number” section. The prohibition appears in the illustration accompanying common step 4, after the card and keyed-account-number branches merge. Its scope is therefore not restricted to the keyed-account-number method.",
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b22",
+      "kind": "other",
+      "explanation": "“By Hang Seng ATM Card/ Credit Card” is the left-hand method heading in the original two-column procedure, but it is extracted as a paragraph without a method subsection. Consequently, p3-b25 and p4-b2, p4-b3, p4-b6 and p4-b7 lack their card-method section assignment.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b24",
+      "kind": "other",
+      "explanation": "“By keying in Hang Seng account number” is the right-hand method heading in the original two-column procedure, but it is extracted as a paragraph without a method subsection. Consequently, p3-b26 and p4-b4, p4-b5 and p4-b8 through p4-b10 lack their keyed-account-number method section assignment. Steps 4–6 below the branch divider are common to both methods.",
+      "source_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b0",
+      "kind": "other",
+      "explanation": "The printed page header is assigned to “CQM user guide” / “How to use the Quick Cheque Deposit Machine?”. It is a running document title and URL, not content within that procedure section.",
+      "source_pages": [
+        5
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b7",
+      "kind": "other",
+      "explanation": "The footer navigation list is assigned to the boxed “Contact Us” section. In the original page, that section contains “Visit our branches”; the navigation list appears separately below the box.",
+      "source_pages": [
+        5
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b8",
+      "kind": "other",
+      "explanation": "The footer navigation list beginning “Security Information Centre” is assigned to the boxed “Contact Us” section, although it appears separately below that box.",
+      "source_pages": [
+        5
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b11",
+      "kind": "other",
+      "explanation": "The copyright and Hong Kong customer disclaimer are assigned to “Manage your finances on the go”. They are separate legal footer content, not part of the app-download section.",
+      "source_pages": [
+        5
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b12",
+      "kind": "other",
+      "explanation": "The printed page count and timestamp are assigned to “Manage your finances on the go”. They are print-footer metadata, not content within that section.",
+      "source_pages": [
+        5
+      ]
+    }
+  ],
+  "unresolved_links": [
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b4",
+      "target_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b2-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The candidate note contains labels within the banner photograph. No explicit printed marker or supported contextual scope links these labels to either supplied paragraph or establishes a section-wide condition. Additional small labels on the machines are not reliably legible.",
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b22",
+      "target_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“2 of 5” and “28/11/2026, 6:43 pm” are printed footer content. No printed marker or contextual condition supports linking them to a supplied target or the section.",
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b1",
+      "target_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "The document title and truncated URL are printed header content. No printed marker or contextual condition supports a note relationship to a supplied target or the section.",
+      "source_pages": [
+        3
+      ]
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b27",
+      "target_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“3 of 5\n28/11/2026, 6:43 pm” is a printed page footer. No explicit marker or contextual condition supports a link to the supplied targets or section.",
+      "source_pages": [
+        3
+      ]
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b1",
+      "target_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“Quick Cash / Cheque Deposit Machine - Hang Seng Bank\nhttps://www.hangseng.com/en-hk/personal/banking-services/self-servic...” is a printed page header with a truncated URL. No explicit marker or contextual condition supports a link to the supplied targets or section.",
+      "source_pages": [
+        4
+      ]
+    },
+    {
+      "note_id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b20",
+      "target_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+      "scope": "section",
+      "sentence_quote": null,
+      "row": null,
+      "column": null,
+      "status": "unresolved",
+      "evidence": "“4 of 5\n28/11/2026, 6:43 pm” is a printed page footer. No explicit marker or contextual condition supports a link to the supplied targets or section.",
+      "source_pages": [
+        4
+      ]
+    }
+  ],
+  "extraction_uncertainties": [
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b1",
+      "page": 1,
+      "issues": [
+        "The printed URL is truncated."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b4",
+      "page": 1,
+      "issues": [
+        "Additional small labels on the machines in the banner photograph are not reliably legible."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p1-b27",
+      "page": 1,
+      "issues": [
+        "The small Chinese sentence in the red banner is not reliably legible.",
+        "Each of the four illustrated prohibited items has a red cross symbol.",
+        "The daily maximum cash deposit amount details continue on physical PDF page 2."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b1",
+      "page": 2,
+      "issues": [
+        "The printed URL is truncated."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b3",
+      "page": 2,
+      "issues": [
+        "The small Chinese text alongside these amounts is not reliably legible."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b9",
+      "page": 2,
+      "issues": [
+        "The bottom blank row is only partially shown in the screen illustration."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b17",
+      "page": 2,
+      "issues": [
+        "The illustrated hand obscures the middle-column keypad labels below 8; empty transcription cells at those positions do not establish blank keys.",
+        "Small Chinese keypad labels are difficult to distinguish at the supplied resolution."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p2-b21",
+      "page": 2,
+      "issues": [
+        "Additional tiny text on the machine screen within the illustration is not reliably legible."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b1",
+      "page": 3,
+      "issues": [
+        "The printed URL is truncated."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p3-b20",
+      "page": 3,
+      "issues": [
+        "These labels are repeated beneath illustrations, each marked with a red cross."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b1",
+      "page": 4,
+      "issues": [
+        "The printed URL is truncated."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b9",
+      "page": 4,
+      "issues": [
+        "The small symbol preceding “Clear” is not clearly legible. The account-number entry field is blank."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b12",
+      "page": 4,
+      "issues": [
+        "The small symbol preceding “Clear” is not clearly legible. The total-deposit-amount entry field is blank."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p4-b15",
+      "page": 4,
+      "issues": [
+        "The small example account details are low-resolution; the account number, amount and customer reference readings are uncertain.",
+        "Very small text on the illustrated machine is not clearly legible."
+      ]
+    },
+    {
+      "block_id": "quick_cash_cdm_guide-f4ae8d4dec11-p5-b0",
+      "page": 5,
+      "issues": [
+        "The URL is visibly truncated in the printed page header."
+      ]
+    }
+  ],
+  "review_sections": [
+    "quick_cash_cdm_guide-f4ae8d4dec11-p1-b1-preamble",
+    "quick_cash_cdm_guide-f4ae8d4dec11-p1-b2-section",
+    "quick_cash_cdm_guide-f4ae8d4dec11-p1-b25-section",
+    "quick_cash_cdm_guide-f4ae8d4dec11-p2-b5-section",
+    "quick_cash_cdm_guide-f4ae8d4dec11-p2-b11-section",
+    "quick_cash_cdm_guide-f4ae8d4dec11-p3-b17-section",
+    "quick_cash_cdm_guide-f4ae8d4dec11-p3-b21-section",
+    "quick_cash_cdm_guide-f4ae8d4dec11-p5-b5-section",
+    "quick_cash_cdm_guide-f4ae8d4dec11-p5-b9-section"
+  ],
+  "review_required": true,
+  "calls": [
+    {
+      "stage": "extract",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 7232,
+        "input_tokens_details": {
+          "cache_write_tokens": 7229,
+          "cached_tokens": 0
+        },
+        "output_tokens": 3969,
+        "output_tokens_details": {
+          "reasoning_tokens": 149
+        },
+        "total_tokens": 11201
+      }
+    },
+    {
+      "stage": "extract",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 10050,
+        "input_tokens_details": {
+          "cache_write_tokens": 10047,
+          "cached_tokens": 0
+        },
+        "output_tokens": 4358,
+        "output_tokens_details": {
+          "reasoning_tokens": 239
+        },
+        "total_tokens": 14408
+      }
+    },
+    {
+      "stage": "extract",
+      "pages": [
+        4,
+        5
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 6882,
+        "input_tokens_details": {
+          "cache_write_tokens": 6879,
+          "cached_tokens": 0
+        },
+        "output_tokens": 821,
+        "output_tokens_details": {
+          "reasoning_tokens": 55
+        },
+        "total_tokens": 7703
+      }
+    },
+    {
+      "stage": "heading_boundary",
+      "pages": [
+        1
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 3845,
+        "input_tokens_details": {
+          "cache_write_tokens": 3842,
+          "cached_tokens": 0
+        },
+        "output_tokens": 123,
+        "output_tokens_details": {
+          "reasoning_tokens": 41
+        },
+        "total_tokens": 3968
+      }
+    },
+    {
+      "stage": "heading_boundary",
+      "pages": [
+        3,
+        5
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 6913,
+        "input_tokens_details": {
+          "cache_write_tokens": 6910,
+          "cached_tokens": 0
+        },
+        "output_tokens": 137,
+        "output_tokens_details": {
+          "reasoning_tokens": 30
+        },
+        "total_tokens": 7050
+      }
+    },
+    {
+      "stage": "heading_boundary",
+      "pages": [
+        3,
+        5
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 6886,
+        "input_tokens_details": {
+          "cache_write_tokens": 6883,
+          "cached_tokens": 0
+        },
+        "output_tokens": 105,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6991
+      }
+    },
+    {
+      "stage": "heading_boundary",
+      "pages": [
+        5
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 3645,
+        "input_tokens_details": {
+          "cache_write_tokens": 3642,
+          "cached_tokens": 0
+        },
+        "output_tokens": 92,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3737
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        1
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 4336,
+        "input_tokens_details": {
+          "cache_write_tokens": 4333,
+          "cached_tokens": 0
+        },
+        "output_tokens": 172,
+        "output_tokens_details": {
+          "reasoning_tokens": 39
+        },
+        "total_tokens": 4508
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        2,
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 12347,
+        "input_tokens_details": {
+          "cache_write_tokens": 12344,
+          "cached_tokens": 0
+        },
+        "output_tokens": 456,
+        "output_tokens_details": {
+          "reasoning_tokens": 93
+        },
+        "total_tokens": 12803
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 5094,
+        "input_tokens_details": {
+          "cache_write_tokens": 5091,
+          "cached_tokens": 0
+        },
+        "output_tokens": 141,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5235
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        3
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 4233,
+        "input_tokens_details": {
+          "cache_write_tokens": 4230,
+          "cached_tokens": 0
+        },
+        "output_tokens": 228,
+        "output_tokens_details": {
+          "reasoning_tokens": 90
+        },
+        "total_tokens": 4461
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        3,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 12267,
+        "input_tokens_details": {
+          "cache_write_tokens": 12264,
+          "cached_tokens": 0
+        },
+        "output_tokens": 448,
+        "output_tokens_details": {
+          "reasoning_tokens": 67
+        },
+        "total_tokens": 12715
+      }
+    },
+    {
+      "stage": "link_notes",
+      "pages": [
+        3,
+        4,
+        5
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 10868,
+        "input_tokens_details": {
+          "cache_write_tokens": 10865,
+          "cached_tokens": 0
+        },
+        "output_tokens": 462,
+        "output_tokens_details": {
+          "reasoning_tokens": 58
+        },
+        "total_tokens": 11330
+      }
+    },
+    {
+      "stage": "verify",
+      "pages": [
+        1,
+        2
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 17875,
+        "input_tokens_details": {
+          "cache_write_tokens": 17872,
+          "cached_tokens": 0
+        },
+        "output_tokens": 525,
+        "output_tokens_details": {
+          "reasoning_tokens": 172
+        },
+        "total_tokens": 18400
+      }
+    },
+    {
+      "stage": "verify",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 26256,
+        "input_tokens_details": {
+          "cache_write_tokens": 26253,
+          "cached_tokens": 0
+        },
+        "output_tokens": 610,
+        "output_tokens_details": {
+          "reasoning_tokens": 163
+        },
+        "total_tokens": 26866
+      }
+    },
+    {
+      "stage": "verify",
+      "pages": [
+        5
+      ],
+      "cached": false,
+      "attempt": 1,
+      "usage": {
+        "input_tokens": 5359,
+        "input_tokens_details": {
+          "cache_write_tokens": 5356,
+          "cached_tokens": 0
+        },
+        "output_tokens": 487,
+        "output_tokens_details": {
+          "reasoning_tokens": 122
+        },
+        "total_tokens": 5846
+      }
+    }
+  ],
+  "verification_is_model_assisted": true,
+  "review_guidance": "Compare important ticks, fees and conditions with original pages. Model verification is not independent proof of correctness."
+}
