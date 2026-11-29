@@ -1,11 +1,9 @@
-import sqlite3
+from urllib.parse import urlencode
 
 import streamlit as st
 
 from branch_finder.attachments import source_attachments
 from branch_finder.conversation import ConversationState, submit
-from branch_finder.database import district_names
-from branch_finder.documents import SQLiteDocumentRetriever
 from branch_finder.retrieval import SERVICE_PREDICATES
 
 st.set_page_config(page_title="Branch Finder Chat", layout="wide")
@@ -46,30 +44,9 @@ def display_value(name, value):
         return "Not available"
     return value
 
-with st.sidebar:
-    if st.button("New chat"):
-        st.session_state.conversation = ConversationState()
-        st.rerun()
-    st.subheader("Try a conversation")
-    st.write("Find cash deposit machines in Central & Western.")
-    st.write("Find branches near Sheung Shui.")
-    st.write("Only staffed branches.")
-    st.write("What about Wanchai?")
-    st.write("What are the first one's hours?")
-    st.write("What identification documents are required to open an account?")
-    st.write("Find account-opening branches in Central and explain what to bring.")
-    readiness = SQLiteDocumentRetriever().readiness()
-    if not readiness["available"]:
-        st.caption("Document evidence is unavailable. Build the document database to enable banking guidance.")
-    elif not readiness["approved"]:
-        st.caption("No reviewed document evidence is available yet. Relevant passages need review and approval before answers can use them.")
-    else:
-        st.caption(f"Reviewed document evidence: {readiness['approved']} passages available.")
-    try:
-        with st.expander("Supported districts"):
-            st.write(", ".join(district_names()))
-    except sqlite3.Error:
-        st.error("Database unavailable. Follow the README setup instructions.")
+if st.button("New chat"):
+    st.session_state.conversation = ConversationState()
+    st.rerun()
 
 
 def render_message(message):
@@ -114,8 +91,15 @@ def render_message(message):
                     if column == "atm_type_name" and not value:
                         value = row["atm_type_code"]
                     displayed[LABELS[column]] = display_value(column, value)
+                    if column == "site_address_en":
+                        displayed["Google Maps"] = (
+                            "https://www.google.com/maps/search/?" + urlencode({"api": 1, "query": f"Hang Seng Bank {value}"})
+                            if value and value.strip() else None
+                        )
                 table.append(displayed)
-            st.dataframe(table, hide_index=True)
+            st.dataframe(table, hide_index=True, column_config={
+                "Google Maps": st.column_config.LinkColumn(display_text="Open in Google Maps"),
+            })
         if result and result.get("evidence_sources"):
             with st.expander("Answer sources"):
                 for source in result["evidence_sources"]:

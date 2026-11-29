@@ -1,8 +1,10 @@
+import json
 import shutil
 import sqlite3
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import Mock
+from urllib.parse import parse_qs, urlsplit
 
 import pytest
 
@@ -227,6 +229,42 @@ def test_streamlit_smoke(monkeypatch):
     assert not app.exception
     assert not app.error
     assert len(app.dataframe[0].value) == 17
+    table = app.dataframe[0].value
+    assert list(table.columns).index("Google Maps") == list(table.columns).index("Address") + 1
+    for address, link in zip(table["Address"], table["Google Maps"]):
+        assert parse_qs(urlsplit(link).query) == {"api": ["1"], "query": [f"Hang Seng Bank {address}"]}
+
+
+def test_ui_maps_links_encode_addresses_and_skip_missing_addresses(database):
+    from streamlit.testing.v1 import AppTest
+    from branch_finder.conversation import ConversationState
+
+    addresses = ["142 Johnston Road", "Shop #2, A&B / 香港道?", None, "", " \t "]
+    with sqlite3.connect(database) as db:
+        for location_id, address in enumerate(addresses, 1):
+            db.execute("UPDATE locations SET site_name_en=?, site_address_en=? WHERE id=?",
+                       (f"Maps Fixture {location_id}", address, location_id))
+    result = answer(intent(location="Maps Fixture"), database)
+    original_result = json.dumps(result, ensure_ascii=False)
+    state = ConversationState(messages=[dict(id="maps-links", role="assistant", content=result["message"],
+                                            status=result["status"], result=result)])
+    app = AppTest.from_file(Path(__file__).resolve().parents[1] / "app.py", default_timeout=15).run()
+    app.session_state["conversation"] = state
+    app.run()
+    assert not app.exception
+    table = app.dataframe[0].value
+    assert table["Google Maps"][:2].tolist() == [
+        "https://www.google.com/maps/search/?api=1&query=Hang+Seng+Bank+142+Johnston+Road",
+        "https://www.google.com/maps/search/?api=1&query=Hang+Seng+Bank+Shop+%232%2C+A%26B+%2F+%E9%A6%99%E6%B8%AF%E9%81%93%3F",
+    ]
+    assert table["Google Maps"][2:].isna().all()
+    for address, link in zip(addresses[:2], table["Google Maps"][:2]):
+        assert parse_qs(urlsplit(link).query) == {"api": ["1"], "query": [f"Hang Seng Bank {address}"]}
+    config = json.loads(app.dataframe[0].proto.columns)
+    assert config["Google Maps"]["type_config"] == {
+        "type": "link", "display_text": "Open in Google Maps",
+    }
+    assert json.dumps(result, ensure_ascii=False) == original_result
 
 
 @pytest.mark.parametrize("conversational", [False, True])

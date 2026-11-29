@@ -99,6 +99,8 @@ def test_generation_and_verification_log_usage_and_duration(monkeypatch):
     assert generation.kwargs["input_tokens"] == 100
     assert generation.kwargs["output_tokens"] == 25
     assert generation.kwargs["total_tokens"] == 125
+    assert generation.kwargs["output"] == responses[0].output_parsed.model_dump(mode="json")
+    assert verification.kwargs["output"] == responses[1].output_parsed.model_dump(mode="json")
     for field in ("input_tokens", "output_tokens", "total_tokens"):
         assert verification.kwargs[field] is None
 

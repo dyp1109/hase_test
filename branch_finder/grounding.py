@@ -46,6 +46,10 @@ from each cited evidence label needed to support the claim. Quotes must be exact
 the provided evidence text, including table text if needed. Quote SQL values from the provided
 serialized SQL evidence. State coverage_complete only if the supported claims address the whole
 document question; otherwise explain the remaining gap in coverage_reason.
+For each check with supported=true, set reason to the empty string ""; keep the supporting
+quotes. For supported=false, provide a brief reason explaining the failure.
+When coverage_complete=true, set coverage_reason to the empty string "". When
+coverage_complete=false, briefly explain the remaining gap in coverage_reason.
 The default answer is a concise summary, with source documents supplied for further reading.
 Do not mark coverage incomplete solely because optional background, secondary procedures or
 unrequested document variants are omitted. Still reject omissions that make any stated claim
@@ -68,7 +72,8 @@ def _call(client, schema, prompt, payload):
               duration_ms=duration_ms,
               input_tokens=getattr(usage, "input_tokens", None),
               output_tokens=getattr(usage, "output_tokens", None),
-              total_tokens=getattr(usage, "total_tokens", None))
+              total_tokens=getattr(usage, "total_tokens", None),
+              output=response.output_parsed.model_dump(mode="json") if response.output_parsed is not None else None)
     if getattr(response, "status", "completed") != "completed" or response.output_parsed is None:
         raise ValueError("The model did not return a complete grounded answer. Retry the request.")
     return schema.model_validate(response.output_parsed)
