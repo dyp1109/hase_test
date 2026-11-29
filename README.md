@@ -51,6 +51,10 @@ The app does not automatically load `.env`; export variables in your shell.
 - **Hybrid:** “Find account-opening branches in Central and tell me what identification I need.”
 - **Follow-up:** After a branch search, ask “What are the first one's published hours?”
 
+### Demo
+
+https://github.com/user-attachments/assets/38c35c81-087a-4577-ab6c-a0c31e9eaa0f
+
 ### Unstructured retrieval
 
 Document answers include citations and source PDFs for checking the guidance.
